@@ -15,28 +15,46 @@ th{background:#f6f6f6}
 </head>
 <body>
 <h1>가면 키우기 개인정보처리방침</h1>
-<p>시행일: 2026년 11월 29일 · 대상 패키지: com.exchip.maskidle</p>
+<p>시행일: 2026년 12월 1일 · 대상 패키지: com.exchip.maskidle</p>
 
 <h2>1. 계정과 로그인</h2>
-<p>가면 키우기(이하 "게임")는 기기를 바꿔도 진행을 이어갈 수 있도록 로그인을 사용합니다. 로그인은 Sign in with Apple(iOS), Google Play Games(Android), Unity 계정 중 하나로 합니다. 로그인 기능이 없는 이전 버전은 로그인 없이 기기 안에만 저장합니다.</p>
-<p>개발자는 이름, 이메일, 전화번호, 주소, 위치 정보를 직접 수집해 자체 서버에 저장하지 않습니다. Sign in with Apple은 이름과 이메일을 요청하지 않으며, 게임은 다른 로그인 방식에서도 이메일을 받거나 저장하지 않습니다.</p>
+<p>가면 키우기(이하 "게임")는 기기를 바꿔도 진행을 이어갈 수 있도록 로그인을 지원합니다. iOS에서는 Sign in with Apple과 Google 로그인을, Android에서는 Google Play 게임즈를 사용합니다. 로그인 기능이 없는 이전 버전은 기기 안에만 저장합니다.</p>
+<p>개발자는 이름, 이메일, 전화번호, 주소, 정밀 위치 정보를 직접 수집해 자체 서버에 저장하지 않습니다. Sign in with Apple은 이름과 이메일을 요청하지 않으며 게임은 Google 로그인에서도 이메일이나 프로필 이름을 저장하지 않습니다.</p>
 
 <h2>2. 기기와 클라우드에 저장하는 정보</h2>
-<p>게임 진행 상황(보유한 가면, 몸통, 무기, 펫, 재화, 스테이지, 구매 반영 기록)은 기기 안 앱 전용 저장 공간에 저장합니다. 이 파일은 앱을 삭제하면 함께 지워집니다.</p>
-<p>로그인하면 같은 진행 기록을 Unity Cloud Save에도 저장합니다. 저장 항목은 Unity가 발급한 플레이어 ID, 선택한 로그인 서비스의 연동 ID, 게임 진행 데이터(스테이지, 재화, 보유 장비와 도감, 뽑기 천장, 일일 진행, 누적 플레이 시간, 마지막 저장 시각), 두 기기의 진행이 다를 때 남기는 직전 백업 1건입니다.</p>
+<p>게임 진행 상황(보유한 가면, 몸통, 무기, 펫, 재화, 스테이지, 무한 탑, 각성, 구매 반영 기록)은 기기 안 앱 전용 저장 공간에 저장합니다. 이 파일은 앱을 삭제하면 함께 지워집니다.</p>
+<p>로그인하면 같은 진행 기록을 Unity Cloud Save에도 저장합니다. 저장 항목은 Unity가 발급한 플레이어 ID, 선택한 로그인 서비스의 연동 ID, 게임 진행 데이터(스테이지, 무한 탑, 재화, 보유 장비와 도감, 뽑기 천장과 위시리스트, 일일 진행, 누적 플레이 시간, 마지막 저장 시각, 알림 설정), 두 기기의 진행이 다를 때 남기는 직전 백업 1건입니다.</p>
 
 <h2>3. 제3자 SDK가 처리하는 정보</h2>
-<p>로그인과 클라우드 저장, 인앱 결제, 보상형 광고를 제공하기 위해 아래 외부 서비스를 사용합니다. 각 서비스의 데이터 처리는 해당 사업자의 개인정보처리방침을 따릅니다.</p>
+<p>로그인, 클라우드 저장, 플레이 데이터 분석, 오류·성능 진단, 원격 설정, 인앱 결제, 보상형 광고를 제공하려고 아래 외부 서비스를 사용합니다. 각 서비스의 데이터 처리는 해당 사업자의 개인정보처리방침을 따릅니다.</p>
 <table>
 <thead>
 <tr><th>서비스</th><th>처리 목적</th><th>처리 항목</th><th>정책</th></tr>
 </thead>
 <tbody>
 <tr>
-<td>Unity Gaming Services (Unity Authentication, Unity Cloud Save)</td>
+<td>Unity Technologies (Unity Authentication, Unity Cloud Save)</td>
 <td>로그인, 기기 간 진행 저장과 복원</td>
-<td>플레이어 ID, 로그인 서비스 연동 ID, 게임 진행 데이터</td>
-<td><a href="https://unity.com/legal/privacy-policy">unity.com/legal/privacy-policy</a></td>
+<td>익명 Unity 플레이어 ID, 로그인 공급자 연동 ID, 게임 진행 데이터, IP 기반 대략적 위치</td>
+<td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></td>
+</tr>
+<tr>
+<td>Unity Technologies (Unity Analytics)</td>
+<td>튜토리얼·스테이지·무한 탑 밸런스 개선, 뽑기·광고·결제 이용 통계 분석(타사 앱·웹 데이터와 결합하지 않는 1차 분석)</td>
+<td>익명 분석 사용자 ID·설치 ID·세션 ID, 공급업체 기기 식별자(iOS IDFV), 플레이 이벤트(세션 시작, 튜토리얼, 스테이지·무한 탑 결과, 카드 선택, 뽑기, 보상형 광고, 결제 상품 ID, 가면 각성), 기기·OS·앱 버전, IP 기반 대략적 위치(국가/지역)</td>
+<td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></td>
+</tr>
+<tr>
+<td>Unity Technologies (Unity Diagnostics / Engine Diagnostics)</td>
+<td>비정상 종료(크래시)·예외·응답 없음(Android ANR) 원인 파악, 세션·메모리 성능과 응답성 진단, 앱 안정성 개선</td>
+<td>설치 ID, 세션 ID, 세션 시작·종료 시각·지속 시간·이벤트 타임라인, 크래시·예외·ANR 스택 트레이스, 이슈 직전 이벤트(브레드크럼)와 앱 로그(심각도·시각·메시지), 세션별 메모리 사용량 등 성능·응답성 지표, 기기 모델·OS·CPU·GPU·앱·엔진 버전, 비식별 게임 상태 메타데이터(모드·스테이지·장착 가면 ID·언어)</td>
+<td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></td>
+</tr>
+<tr>
+<td>Unity Technologies (Unity Remote Config)</td>
+<td>앱 업데이트 없이 이벤트 배율·일일 횟수 제한·기능 켜기/끄기 적용(뽑기 확률·천장 제외)</td>
+<td>익명 사용자 ID·설치 ID, 앱 버전·플랫폼, IP 기반 대략적 위치, 설정 적용 기록</td>
+<td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></td>
 </tr>
 <tr>
 <td>Google Play 결제 / Apple App Store</td>
@@ -51,26 +69,31 @@ th{background:#f6f6f6}
 <td><a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></td>
 </tr>
 <tr>
-<td>Google AdMob (Google Mobile Ads SDK)</td>
-<td>선택형 보상 광고 표시, 부정 클릭 방지, 광고 성과 측정</td>
-<td>광고 ID(AD_ID), 기기·OS 정보, IP 주소 기반 대략적 위치, 광고 노출·클릭·진단 기록</td>
+<td>Google AdMob (Google Mobile Ads SDK · Google UMP)</td>
+<td>선택형 보상 광고 표시, 부정 클릭 방지, 광고 성과 측정, 규제 지역 동의 관리</td>
+<td>광고 ID(Android AD_ID), 기기·OS 정보, IP 주소 기반 대략적 위치, 광고 노출·클릭·진단 기록</td>
 <td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td>
 </tr>
 </tbody>
 </table>
-<p>결제와 광고가 꺼진 무결제 내부 테스트 빌드(LD_NO_MONETIZE)에서는 위 제3자 SDK를 초기화하거나 호출하지 않습니다.</p>
+<p>결제와 광고가 꺼진 무결제 내부 테스트 빌드(LD_NO_MONETIZE)에서는 위 결제·광고 SDK를 초기화하거나 호출하지 않습니다.</p>
 
-<h2>4. 광고 ID 관리</h2>
-<p>이용자는 기기 설정에서 광고 ID를 재설정하거나 맞춤 광고를 제한할 수 있습니다. Android에서는 설정 › Google › 광고 메뉴에서 변경합니다.</p>
+<h2>4. 광고 ID와 플레이 데이터 분석 관리</h2>
+<p>Android에서는 기기 설정 › Google › 광고 메뉴에서 광고 ID를 재설정하거나 맞춤 광고를 제한할 수 있습니다. iOS에서는 앱 추적 투명성(ATT) 권한을 요청하지 않으며 IDFA를 수집하지 않습니다.</p>
+<p>유럽경제지역(EEA)·영국·스위스 등 규제 지역 이용자는 첫 실행 동의 양식(Google UMP)에서 허용한 경우에만 보상형 광고를 표시하고 플레이 데이터 분석을 수집합니다. 게임 안 계정 설정 › 개인정보 · 안내 › 광고 동의 설정에서 언제든 동의를 바꿀 수 있습니다.</p>
+<p>한국 등 그 밖의 지역 이용자는 이 방침의 고지 기준으로 플레이 데이터 분석을 수집합니다. 게임 안 계정 설정 › 플레이 데이터 분석 토글을 끄면 수집을 바로 중단합니다.</p>
+<p>오류·성능 진단(Unity Diagnostics / Engine Diagnostics)과 원격 설정(Unity Remote Config)은 앱 안정성과 서비스 운영에 필요한 기술 정보만 처리하므로 분석 토글과 별개로 동작합니다.</p>
 
 <h2>5. 권한</h2>
-<p>타격 피드백용 진동 권한(VIBRATE), 로그인·클라우드 저장·결제·광고 통신용 네트워크 권한(INTERNET, ACCESS_NETWORK_STATE), 광고 제공용 광고 ID 권한(AD_ID)을 사용합니다. 진동은 게임 설정에서 끌 수 있습니다.</p>
+<p>타격 피드백용 진동 권한(VIBRATE), 로그인·클라우드 저장·분석·진단·원격 설정·결제·광고 통신용 네트워크 권한(INTERNET, ACCESS_NETWORK_STATE), 광고 제공용 광고 ID 권한(Android AD_ID)을 사용합니다. 1-1 스테이지 완료 뒤 동의한 경우에만 기기 안 로컬 알림(방치 상자·행동력·일일 초기화)을 예약하려고 알림 권한(Android POST_NOTIFICATIONS, iOS 알림)을 요청합니다. 원격 푸시 토큰은 수집하지 않습니다. 진동과 알림은 게임 안 계정 설정에서 끌 수 있습니다.</p>
 
 <h2>6. 아동 및 미성년자</h2>
 <p>게임은 아동을 대상으로 설계하지 않았습니다. 미성년자가 법정대리인 동의 없이 결제한 경우 스토어 환불 절차에 따라 본인이나 법정대리인이 취소를 요청할 수 있습니다.</p>
 
 <h2>7. 보유 기간과 삭제</h2>
-<p>기기에 저장한 진행 기록은 앱 삭제 시 즉시 지워집니다. 클라우드에 저장한 계정과 진행 기록은 이용자가 삭제할 때까지 보관합니다. 게임 메인 화면의 계정(구름) 버튼에서 휴지통 아이콘을 누르고 두 번 확인하면 Unity 계정, 클라우드 저장 기록, 기기 저장 기록이 바로 영구 삭제됩니다. RevenueCat과 Google AdMob이 보유한 익명 거래·광고 기록의 보유 기간과 삭제 절차는 각 사업자 정책을 따릅니다. 구매·광고 기록 삭제를 원하면 아래 문의 이메일로 요청해 주세요. 요청을 받으면 해당 사업자의 삭제 절차를 안내하고 처리합니다.</p>
+<p>기기에 저장한 진행 기록은 앱 삭제 시 즉시 지워집니다. 클라우드에 저장한 계정과 진행 기록은 이용자가 삭제할 때까지 보관합니다.</p>
+<p>게임 메인 화면의 계정(구름) 버튼을 눌러 계정 설정을 열고 계정 삭제(빨간 휴지통)를 누른 뒤 두 번 확인하면 클라우드 저장 기록, Unity Analytics 분석 데이터(삭제 요청 전송), Unity 계정, 기기 저장 기록이 바로 삭제됩니다.</p>
+<p>Unity Diagnostics(Engine Diagnostics)의 크래시·세션·성능 진단 기록은 이름이나 이메일을 포함하지 않으며 Unity 보관 정책 기준 기본 90일 뒤 자동 파기됩니다. RevenueCat·Google AdMob·Unity에 남은 익명 거래·광고·진단 기록 삭제를 원하면 아래 문의 이메일로 요청해 주세요. 요청을 받으면 각 사업자 절차에 따라 처리합니다.</p>
 
 <h2>8. 변경</h2>
 <p>새 외부 서비스를 추가하거나 수집 항목이 바뀌면 이 방침을 고치고 시행일을 갱신합니다.</p>
@@ -78,30 +101,48 @@ th{background:#f6f6f6}
 <h2>9. 문의</h2>
 <p>문의 이메일: <a href="mailto:wogus5357@gmail.com">wogus5357@gmail.com</a></p>
 
-<div class="en">
+<div class="en" lang="en">
 <h1>Mask Keeper Privacy Policy</h1>
-<p>Effective date: November 29, 2026 · Package: com.exchip.maskidle</p>
+<p>Effective date: December 1, 2026 · Package: com.exchip.maskidle</p>
 
 <h2>1. Accounts and sign-in</h2>
-<p>Mask Keeper ("the game") uses sign-in so you can keep your progress when you change devices. You sign in with Sign in with Apple (iOS), Google Play Games (Android), or a Unity account. Earlier versions without sign-in keep progress on the device only.</p>
-<p>We do not directly collect your name, email address, phone number, street address, or precise location on our own servers. Sign in with Apple does not request your name or email, and the game does not receive or store your email with any sign-in method.</p>
+<p>Mask Keeper ("the game") uses sign-in so you can keep your progress when you switch devices. On iOS, you can sign in with Sign in with Apple or Google Sign-In. On Android, you sign in with Google Play Games. Earlier versions without sign-in keep progress on the device only.</p>
+<p>We do not directly collect your name, email address, phone number, street address, or precise location on our own servers. Sign in with Apple requests neither your name nor your email, and the game does not store your email or profile name from Google Sign-In.</p>
 
 <h2>2. Data stored on your device and in the cloud</h2>
-<p>Your game progress (masks, bodies, weapons, pets, currencies, cleared stages, and local purchase grant records) stays in the app's private storage on your device. Uninstalling the app deletes this file.</p>
-<p>When you sign in, the same progress is also saved to Unity Cloud Save. This includes a Unity-assigned player ID, the linked ID from your sign-in provider, your gameplay data (stage progress, in-game currencies, inventory and codex, summon pity counters, daily progress, total play time, last saved time), and one backup kept when two devices disagree.</p>
+<p>Your game progress (masks, bodies, weapons, pets, currencies, stages, Endless Tower, awakening, and local purchase grant records) stays in the app's private storage on your device. Uninstalling the app deletes this file.</p>
+<p>When you sign in, the same progress is also saved to Unity Cloud Save. This includes a Unity-assigned player ID, the linked ID from your sign-in provider, your gameplay data (stages, Endless Tower, currencies, inventory and codex, summon pity and wishlist, daily progress, total play time, last saved time, and notification preferences), and one backup kept when two devices disagree.</p>
 
 <h2>3. Third-party services</h2>
-<p>The game uses the services below for sign-in and cloud saves, in-app purchases, and optional rewarded ads. Each provider handles data under its own privacy policy.</p>
+<p>The game uses the services below for sign-in, cloud saves, gameplay analytics, crash and performance diagnostics, remote configuration, in-app purchases, and optional rewarded ads. Each provider handles data under its own privacy policy.</p>
 <table>
 <thead>
 <tr><th>Provider</th><th>Purpose</th><th>Data processed</th><th>Policy</th></tr>
 </thead>
 <tbody>
 <tr>
-<td>Unity Gaming Services (Unity Authentication, Unity Cloud Save)</td>
+<td>Unity Technologies (Unity Authentication, Unity Cloud Save)</td>
 <td>Sign-in, saving and restoring progress across devices</td>
-<td>Player ID, linked sign-in provider ID, gameplay save data</td>
-<td><a href="https://unity.com/legal/privacy-policy">unity.com/legal/privacy-policy</a></td>
+<td>Anonymous Unity Player ID, linked sign-in provider ID, gameplay save data, approximate location from IP</td>
+<td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></td>
+</tr>
+<tr>
+<td>Unity Technologies (Unity Analytics)</td>
+<td>Measuring tutorial, stage, Endless Tower balance, summon, ad, and store usage (first-party analytics only; not combined with third-party apps or websites)</td>
+<td>Anonymous analytics user ID, installation ID, session ID, iOS vendor ID (IDFV), gameplay events (session start, tutorial, stage and tower outcomes, card picks, summons, rewarded ads, IAP product IDs, mask awakening), device/OS/app version, approximate location (country/region) from IP</td>
+<td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></td>
+</tr>
+<tr>
+<td>Unity Technologies (Unity Diagnostics / Engine Diagnostics)</td>
+<td>Diagnosing crashes, unhandled exceptions, Android ANRs, session stability, memory performance, and responsiveness</td>
+<td>Installation ID, session ID, session start/end times, duration, event timelines, crash/exception/ANR stack traces, pre-issue breadcrumbs and app logs (severity, timestamp, message), per-session memory usage and performance/responsiveness telemetry, device model, OS, CPU, GPU, app and engine version, non-identifying gameplay metadata (mode, stage, equipped mask ID, language)</td>
+<td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></td>
+</tr>
+<tr>
+<td>Unity Technologies (Unity Remote Config)</td>
+<td>Updating event multipliers, daily limits, and feature switches without an app update (summon rates and pity are excluded)</td>
+<td>Anonymous user and installation ID, app version and platform, approximate location from IP, config assignment records</td>
+<td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></td>
 </tr>
 <tr>
 <td>Google Play Billing / Apple App Store</td>
@@ -116,26 +157,31 @@ th{background:#f6f6f6}
 <td><a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></td>
 </tr>
 <tr>
-<td>Google AdMob (Google Mobile Ads SDK)</td>
-<td>Serving optional rewarded ads, fraud prevention, ad measurement</td>
-<td>Advertising ID (AD_ID), device and OS info, approximate location from IP, ad interaction and diagnostic data</td>
+<td>Google AdMob (Google Mobile Ads SDK &amp; Google UMP)</td>
+<td>Serving optional rewarded ads, fraud prevention, ad measurement, regional consent management</td>
+<td>Advertising ID (Android AD_ID), device and OS info, approximate location from IP, ad interaction and diagnostic data</td>
 <td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td>
 </tr>
 </tbody>
 </table>
 <p>Internal test builds compiled with monetization disabled (LD_NO_MONETIZE) do not initialize or call these payment and ad SDKs.</p>
 
-<h2>4. Advertising ID controls</h2>
-<p>You can reset your Advertising ID or limit personalized ads in your device settings. On Android, open Settings &gt; Google &gt; Ads.</p>
+<h2>4. Advertising ID and analytics controls</h2>
+<p>On Android, you can reset your Advertising ID or limit personalized ads in Settings &gt; Google &gt; Ads. On iOS, this app does not request App Tracking Transparency (ATT) permission and does not collect IDFA.</p>
+<p>In the EEA, UK, Switzerland, and other regulated regions, rewarded ads and gameplay analytics run only after you grant consent in the startup Google UMP consent form. You can change your choice anytime in Account Settings &gt; Privacy &amp; Info &gt; Ad Privacy Options.</p>
+<p>In Korea and other regions, gameplay analytics runs under this notice, and you can stop it anytime by turning off Account Settings &gt; Gameplay Analytics.</p>
+<p>Crash and performance diagnostics (Unity Diagnostics / Engine Diagnostics) and remote configuration (Unity Remote Config) operate separately from the analytics toggle to keep the app stable and running.</p>
 
 <h2>5. Permissions</h2>
-<p>The app requests vibration (VIBRATE) for combat feedback, network access (INTERNET, ACCESS_NETWORK_STATE) for sign-in, cloud saves, billing, and ads, and Advertising ID (AD_ID) for Google AdMob. You can disable vibration in the in-game settings.</p>
+<p>The app requests vibration (VIBRATE) for combat feedback, network access (INTERNET, ACCESS_NETWORK_STATE) for sign-in, cloud saves, analytics, diagnostics, remote config, billing, and ads, and Advertising ID (Android AD_ID) for Google AdMob. After you clear Stage 1-1, the app optionally asks for notification permission (Android POST_NOTIFICATIONS, iOS UserNotifications) to schedule on-device local reminders for the Idle Chest, Stamina, and daily resets. No remote push tokens are collected. You can turn off vibration and notifications in Account Settings.</p>
 
 <h2>6. Children and minors</h2>
 <p>The game is not directed at children under 13 (or the minimum age required in your region). Purchases by minors follow Google Play and Apple App Store parental controls and refund rules.</p>
 
 <h2>7. Retention and deletion</h2>
-<p>Local save files are removed when you uninstall the game. Your account and cloud saves are kept until you delete them. Tap the account (cloud) button on the main screen, tap the trash icon, and confirm twice to permanently delete your Unity account, cloud saves, and local save right away. Retention and deletion of anonymous purchase or ad records processed by RevenueCat and Google AdMob follow each provider's policy. To request deletion of purchase or ad records, email us at the address below. We will forward the request through each provider's deletion process.</p>
+<p>Local save files are removed when you uninstall the game. Your account and cloud saves are kept until you delete them.</p>
+<p>Tap the account (cloud) button on the main screen, open Account Settings, tap Delete Account (red trash icon), and confirm twice. This deletes your Cloud Save data, turns off analytics and submits a Unity Analytics deletion request (RequestDataDeletion), deletes your Unity Authentication account, and resets your local save.</p>
+<p>Unity Diagnostics (Engine Diagnostics) crash, session, and performance records contain no name or email and are retained by default for 90 days under Unity's policy before automatic deletion. Retention and deletion of anonymous purchase, ad, or diagnostics records held by RevenueCat, Google AdMob, and Unity follow each provider's policy. Email us at the address below to request deletion, and we will process it under each provider's deletion procedure.</p>
 
 <h2>8. Changes</h2>
 <p>If we add third-party services or change what we collect, we will update this policy and its effective date.</p>
