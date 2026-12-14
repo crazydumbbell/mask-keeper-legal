@@ -19,84 +19,90 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 </head>
 <body>
 <h1>가면 키우기 확률형 아이템 안내</h1>
-<p class="note">대상 패키지: com.exchip.maskidle · 버전: 1.1.0 (1.0.1 이후 동일) · 시행일: 2026년 12월 11일 · 생성 기준: GachaRates.BuildTable() / Gacha.cs / GachaExtRules.cs / ShopCatalog.cs / ShopDaily.cs (게임 안 확률 팝업 및 실제 추첨과 동일 상수·함수 사용)</p>
+<p class="note">대상 패키지: com.exchip.maskidle · 버전: 1.2.0 (가면 50종 확장 반영) · 시행일: 2026년 12월 14일 · 생성 기준: GachaRates.BuildTable() / Gacha.cs / GachaExtRules.cs / ShopCatalog.cs / ShopDaily.cs (게임 안 확률 팝업 및 실제 추첨과 동일 상수·함수 사용)</p>
 
 <h2>1. 가면 뽑기 등급별 기본 확률</h2>
-<p>보석(1회 300, 10회 2,700) 또는 하루 2회 무료 보상형 광고로 가면 45종 중 하나를 뽑습니다. 모든 표기 확률은 소수점 다섯째 자리에서 반올림한 값입니다. 등급 내 균등(1/N)은 주간 지역 픽업과 지정 전설 픽업이 모두 비활성인 기본 상태 기준이며, 라이브 주간 지역 픽업 적용 시 B/A/S 등급은 2-2절의 1.8× 가중 확률을 따릅니다.</p>
+<p>보석(1회 300, 10회 2,700) 또는 하루 2회 무료 보상형 광고로 가면 50종 중 하나를 뽑습니다. 모든 표기 확률은 소수점 다섯째 자리에서 반올림한 값입니다. 등급 내 균등(1/N)은 주간 지역 픽업과 지정 전설 픽업이 모두 비활성인 기본 상태 기준이며, 라이브 주간 지역 픽업 적용 시 B/A/S 등급은 2-2절의 1.8× 가중 확률을 따릅니다.</p>
 <table>
 <thead><tr><th>등급</th><th class="num">종류</th><th class="num">등급 확률</th><th class="num">개별 1종 확률 (기본 균등)</th></tr></thead>
 <tbody>
-<tr><td>B 일반</td><td class="num">14종</td><td class="num">70.0000%</td><td class="num">5.0000%</td></tr>
-<tr><td>A 희귀</td><td class="num">14종</td><td class="num">25.0000%</td><td class="num">1.7857%</td></tr>
-<tr><td>S 영웅</td><td class="num">10종</td><td class="num">4.5000%</td><td class="num">0.4500%</td></tr>
-<tr><td>SS 전설</td><td class="num">7종</td><td class="num">0.5000%</td><td class="num">0.0714%</td></tr>
-<tr><th>합계</th><th class="num">45종</th><th class="num">100.0000%</th><th class="num">-</th></tr>
+<tr><td>B 일반</td><td class="num">16종</td><td class="num">70.0000%</td><td class="num">4.3750%</td></tr>
+<tr><td>A 희귀</td><td class="num">15종</td><td class="num">25.0000%</td><td class="num">1.6667%</td></tr>
+<tr><td>S 영웅</td><td class="num">11종</td><td class="num">4.5000%</td><td class="num">0.4091%</td></tr>
+<tr><td>SS 전설</td><td class="num">8종</td><td class="num">0.5000%</td><td class="num">0.0625%</td></tr>
+<tr><th>합계</th><th class="num">50종</th><th class="num">100.0000%</th><th class="num">-</th></tr>
 </tbody></table>
 
-<h2>2. 개별 가면 45종 획득 확률 (위시리스트·주간 픽업 미적용 기본 균등)</h2>
+<h2>2. 개별 가면 50종 획득 확률 (위시리스트·주간 픽업 미적용 기본 균등)</h2>
 <table>
 <thead><tr><th>등급</th><th>가면 이름</th><th class="num">기본 확률</th><th class="num">10회 S+ 보장 시</th><th class="num">100회 천장 시</th></tr></thead>
 <tbody>
-<tr data-mask-id="hahoe"><td>B 일반</td><td>하회 양반탈</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="kitsune"><td>B 일반</td><td>여우 가면</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="hyottoko"><td>B 일반</td><td>횻토코 가면</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="khon"><td>B 일반</td><td>콘 원숭이 가면</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="topeng"><td>B 일반</td><td>토펭 가면</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="phitakhon"><td>B 일반</td><td>피타콘 가면</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="arlecchino"><td>B 일반</td><td>아를레키노</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="gille"><td>B 일반</td><td>뱅슈 질 가면</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="careto"><td>B 일반</td><td>카레토 가면</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="luchador"><td>B 일반</td><td>루차 가면</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="jaguar"><td>B 일반</td><td>재규어 가면</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="marimonda"><td>B 일반</td><td>마리몬다 가면</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="jomon"><td>B 일반</td><td>조몬 차광기 토면</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="humbaba"><td>B 일반</td><td>훔바바 점토 가면</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="jingju"><td>A 희귀</td><td>경극 얼굴</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="chwibari"><td>A 희귀</td><td>봉산 취발이탈</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="cheoyong"><td>A 희귀</td><td>신라 처용탈</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="barong"><td>A 희귀</td><td>바롱</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="masskara"><td>A 희귀</td><td>마스카라 가면</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="garuda"><td>A 희귀</td><td>발리 가루다 가면</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="plague"><td>A 희귀</td><td>역병 의사</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="kukeri"><td>A 희귀</td><td>쿠케리</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="greenman"><td>A 희귀</td><td>그린맨 잎가면</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="calavera"><td>A 희귀</td><td>칼라베라</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="venado"><td>A 희귀</td><td>사슴 춤 가면</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="mardigras"><td>A 희귀</td><td>마디그라 광대 가면</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="comedy"><td>A 희귀</td><td>희극 가면</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="hippika"><td>A 희귀</td><td>로마 기병 투구가면</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="liondance"><td>S 영웅</td><td>사자춤 머리</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="nuo"><td>S 영웅</td><td>나희 목각 가면</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="raksha"><td>S 영웅</td><td>락샤</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="pecha"><td>S 영웅</td><td>벵골 부엉이 가면</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="krampus"><td>S 영웅</td><td>크람푸스</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="mamuthone"><td>S 영웅</td><td>사르데냐 마무토네</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="diablada"><td>S 영웅</td><td>디아블라다</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="ayahuma"><td>S 영웅</td><td>아야 우마 가면</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="phoenicia"><td>S 영웅</td><td>페니키아 유리 가면</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="agamemnon"><td>S 영웅</td><td>미케네 황금 가면</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id="tengu"><td>SS 전설</td><td>대텐구 가면</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
-<tr data-mask-id="chhau"><td>SS 전설</td><td>푸룰리아 차우 가면</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
-<tr data-mask-id="bauta"><td>SS 전설</td><td>베네치아 바우타</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
-<tr data-mask-id="quetzal"><td>SS 전설</td><td>케찰코아틀 깃털 가면</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
-<tr data-mask-id="pharaoh"><td>SS 전설</td><td>황금 장례 가면</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
-<tr data-mask-id="tezcatl"><td>SS 전설</td><td>터키석 해골 가면</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
-<tr data-mask-id="sanxingdui"><td>SS 전설</td><td>청동 눈 가면</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
+<tr data-mask-id="hahoe"><td>B 일반</td><td>하회 양반탈</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="kitsune"><td>B 일반</td><td>여우 가면</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="hyottoko"><td>B 일반</td><td>횻토코 가면</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="gaksi"><td>B 일반</td><td>하회 각시탈</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="khon"><td>B 일반</td><td>콘 원숭이 가면</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="topeng"><td>B 일반</td><td>토펭 가면</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="phitakhon"><td>B 일반</td><td>피타콘 가면</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="arlecchino"><td>B 일반</td><td>아를레키노</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="gille"><td>B 일반</td><td>뱅슈 질 가면</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="careto"><td>B 일반</td><td>카레토 가면</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="pulcinella"><td>B 일반</td><td>나폴리 풀치넬라</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="luchador"><td>B 일반</td><td>루차 가면</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="jaguar"><td>B 일반</td><td>재규어 가면</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="marimonda"><td>B 일반</td><td>마리몬다 가면</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="jomon"><td>B 일반</td><td>조몬 차광기 토면</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="humbaba"><td>B 일반</td><td>훔바바 점토 가면</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="jingju"><td>A 희귀</td><td>경극 얼굴</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="chwibari"><td>A 희귀</td><td>봉산 취발이탈</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="cheoyong"><td>A 희귀</td><td>신라 처용탈</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="barong"><td>A 희귀</td><td>바롱</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="masskara"><td>A 희귀</td><td>마스카라 가면</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="garuda"><td>A 희귀</td><td>발리 가루다 가면</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="plague"><td>A 희귀</td><td>역병 의사</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="kukeri"><td>A 희귀</td><td>쿠케리</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="greenman"><td>A 희귀</td><td>그린맨 잎가면</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="calavera"><td>A 희귀</td><td>칼라베라</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="venado"><td>A 희귀</td><td>사슴 춤 가면</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="mardigras"><td>A 희귀</td><td>마디그라 광대 가면</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="tlaloc"><td>A 희귀</td><td>테오티우아칸 비신탈</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="comedy"><td>A 희귀</td><td>희극 가면</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="hippika"><td>A 희귀</td><td>로마 기병 투구가면</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="liondance"><td>S 영웅</td><td>사자춤 머리</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="nuo"><td>S 영웅</td><td>나희 목각 가면</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="raksha"><td>S 영웅</td><td>락샤</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="pecha"><td>S 영웅</td><td>벵골 부엉이 가면</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="rangda_ward"><td>S 영웅</td><td>발리 바롱 수호탈</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="krampus"><td>S 영웅</td><td>크람푸스</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="mamuthone"><td>S 영웅</td><td>사르데냐 마무토네</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="diablada"><td>S 영웅</td><td>디아블라다</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="ayahuma"><td>S 영웅</td><td>아야 우마 가면</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="phoenicia"><td>S 영웅</td><td>페니키아 유리 가면</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="agamemnon"><td>S 영웅</td><td>미케네 황금 가면</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id="tengu"><td>SS 전설</td><td>대텐구 가면</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id="chhau"><td>SS 전설</td><td>푸룰리아 차우 가면</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id="bauta"><td>SS 전설</td><td>베네치아 바우타</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id="quetzal"><td>SS 전설</td><td>케찰코아틀 깃털 가면</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id="pharaoh"><td>SS 전설</td><td>황금 장례 가면</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id="tezcatl"><td>SS 전설</td><td>터키석 해골 가면</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id="sanxingdui"><td>SS 전설</td><td>청동 눈 가면</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id="khepri"><td>SS 전설</td><td>태양 풍뎅이 가면</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
 </tbody></table>
 
 <h2>2-1. 지정 전설 픽업(위시리스트) 적용 시 SS 전설 확률</h2>
-<p>뽑기 탭에서 SS(전설) 가면 1종을 지정하면 등급 합계 확률(기본 SS 0.5000%)은 변하지 않으며 비천장 SS 출현 시 지정 전설 비중 50%(기본 0.2500%) · 나머지 6종 각 0.0417%, 100회 천장 시 지정 전설 100%(100.0000%)가 적용됩니다. 아래는 첫 전설을 지정한 예시이며 어느 SS 가면을 지정해도 지정 1종과 비지정 6종 확률은 같습니다.</p>
+<p>뽑기 탭에서 SS(전설) 가면 1종을 지정하면 등급 합계 확률(기본 SS 0.5000%)은 변하지 않으며 비천장 SS 출현 시 지정 전설 비중 50%(기본 0.2500%) · 나머지 7종 각 0.0357%, 100회 천장 시 지정 전설 100%(100.0000%)가 적용됩니다. 아래는 첫 전설을 지정한 예시이며 어느 SS 가면을 지정해도 지정 1종과 비지정 7종 확률은 같습니다.</p>
 <table>
 <thead><tr><th>구분</th><th>예시 가면</th><th class="num">기본 확률</th><th class="num">10회 S+ 보장 시</th><th class="num">100회 천장 시</th></tr></thead>
 <tbody>
 <tr data-wish-mask-id="tengu" class="pick"><td>지정 전설 (1종)</td><td>대텐구 가면</td><td class="num">0.2500%</td><td class="num">0.2500%</td><td class="num">100.0000%</td></tr>
-<tr data-wish-mask-id="chhau"><td>비지정 전설</td><td>푸룰리아 차우 가면</td><td class="num">0.0417%</td><td class="num">0.0417%</td><td class="num">0.0000%</td></tr>
-<tr data-wish-mask-id="bauta"><td>비지정 전설</td><td>베네치아 바우타</td><td class="num">0.0417%</td><td class="num">0.0417%</td><td class="num">0.0000%</td></tr>
-<tr data-wish-mask-id="quetzal"><td>비지정 전설</td><td>케찰코아틀 깃털 가면</td><td class="num">0.0417%</td><td class="num">0.0417%</td><td class="num">0.0000%</td></tr>
-<tr data-wish-mask-id="pharaoh"><td>비지정 전설</td><td>황금 장례 가면</td><td class="num">0.0417%</td><td class="num">0.0417%</td><td class="num">0.0000%</td></tr>
-<tr data-wish-mask-id="tezcatl"><td>비지정 전설</td><td>터키석 해골 가면</td><td class="num">0.0417%</td><td class="num">0.0417%</td><td class="num">0.0000%</td></tr>
-<tr data-wish-mask-id="sanxingdui"><td>비지정 전설</td><td>청동 눈 가면</td><td class="num">0.0417%</td><td class="num">0.0417%</td><td class="num">0.0000%</td></tr>
-<tr><th>SS 합계</th><th>7종</th><th class="num">0.5000%</th><th class="num">0.5000%</th><th class="num">100.0000%</th></tr>
+<tr data-wish-mask-id="chhau"><td>비지정 전설</td><td>푸룰리아 차우 가면</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr data-wish-mask-id="bauta"><td>비지정 전설</td><td>베네치아 바우타</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr data-wish-mask-id="quetzal"><td>비지정 전설</td><td>케찰코아틀 깃털 가면</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr data-wish-mask-id="pharaoh"><td>비지정 전설</td><td>황금 장례 가면</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr data-wish-mask-id="tezcatl"><td>비지정 전설</td><td>터키석 해골 가면</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr data-wish-mask-id="sanxingdui"><td>비지정 전설</td><td>청동 눈 가면</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr data-wish-mask-id="khepri"><td>비지정 전설</td><td>태양 풍뎅이 가면</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr><th>SS 합계</th><th>8종</th><th class="num">0.5000%</th><th class="num">0.5000%</th><th class="num">100.0000%</th></tr>
 </tbody></table>
 
 <h2>2-2. 주간 지역 픽업 (B/A/S 등급 내 1.8× 가중치)</h2>
@@ -105,25 +111,33 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <table>
 <thead><tr><th>활성 주간 지역</th><th>등급 (총 N종)</th><th class="num">픽업 k종 (각 확률)</th><th class="num">비픽업 N-k종 (각 확률)</th><th class="num">등급 합계</th></tr></thead>
 <tbody>
-<tr><td rowspan="4">동아시아 · 남아시아 · 유럽 · 아메리카<br><span class="note">(B 3종 · A 3종 · S 2종)</span></td><td>B 일반 (14종)</td><td class="num">3종 각 7.6829%</td><td class="num">11종 각 4.2683%</td><td class="num">70.0000%</td></tr>
-<tr><td>A 희귀 (14종)</td><td class="num">3종 각 2.7439%</td><td class="num">11종 각 1.5244%</td><td class="num">25.0000%</td></tr>
-<tr><td>S 영웅 (10종)</td><td class="num">2종 각 0.6983%</td><td class="num">8종 각 0.3879%</td><td class="num">4.5000%</td></tr>
-<tr><td>S 영웅 (10회 S+ 보장 시)</td><td class="num">2종 각 15.4397%</td><td class="num">8종 각 8.5776%</td><td class="num">99.5000%</td></tr>
-<tr><td rowspan="4">고대<br><span class="note">(B 2종 · A 2종 · S 2종)</span></td><td>B 일반 (14종)</td><td class="num">2종 각 8.0769%</td><td class="num">12종 각 4.4872%</td><td class="num">70.0000%</td></tr>
-<tr><td>A 희귀 (14종)</td><td class="num">2종 각 2.8846%</td><td class="num">12종 각 1.6026%</td><td class="num">25.0000%</td></tr>
-<tr><td>S 영웅 (10종)</td><td class="num">2종 각 0.6983%</td><td class="num">8종 각 0.3879%</td><td class="num">4.5000%</td></tr>
-<tr><td>S 영웅 (10회 S+ 보장 시)</td><td class="num">2종 각 15.4397%</td><td class="num">8종 각 8.5776%</td><td class="num">99.5000%</td></tr>
-<tr><td>모든 주간 공통</td><td>SS 전설 (7종)</td><td class="num" colspan="2">주간 픽업 미적용 (미지정 각 0.0714% / 지정 0.2500% · 외 6종 각 0.0417%)</td><td class="num">0.5000%</td></tr>
+<tr><td rowspan="4">동아시아 · 유럽<br><span class="note">(B 4종 · A 3종 · S 2종)</span></td><td>B 일반 (16종)</td><td class="num">4종 각 6.5625%</td><td class="num">12종 각 3.6458%</td><td class="num">70.0000%</td></tr>
+<tr><td>A 희귀 (15종)</td><td class="num">3종 각 2.5862%</td><td class="num">12종 각 1.4368%</td><td class="num">25.0000%</td></tr>
+<tr><td>S 영웅 (11종)</td><td class="num">2종 각 0.6429%</td><td class="num">9종 각 0.3571%</td><td class="num">4.5000%</td></tr>
+<tr><td>S 영웅 (10회 S+ 보장 시)</td><td class="num">2종 각 14.2143%</td><td class="num">9종 각 7.8968%</td><td class="num">99.5000%</td></tr>
+<tr><td rowspan="4">남아시아<br><span class="note">(B 3종 · A 3종 · S 3종)</span></td><td>B 일반 (16종)</td><td class="num">3종 각 6.8478%</td><td class="num">13종 각 3.8043%</td><td class="num">70.0000%</td></tr>
+<tr><td>A 희귀 (15종)</td><td class="num">3종 각 2.5862%</td><td class="num">12종 각 1.4368%</td><td class="num">25.0000%</td></tr>
+<tr><td>S 영웅 (11종)</td><td class="num">3종 각 0.6045%</td><td class="num">8종 각 0.3358%</td><td class="num">4.5000%</td></tr>
+<tr><td>S 영웅 (10회 S+ 보장 시)</td><td class="num">3종 각 13.3657%</td><td class="num">8종 각 7.4254%</td><td class="num">99.5000%</td></tr>
+<tr><td rowspan="4">아메리카<br><span class="note">(B 3종 · A 4종 · S 2종)</span></td><td>B 일반 (16종)</td><td class="num">3종 각 6.8478%</td><td class="num">13종 각 3.8043%</td><td class="num">70.0000%</td></tr>
+<tr><td>A 희귀 (15종)</td><td class="num">4종 각 2.4725%</td><td class="num">11종 각 1.3736%</td><td class="num">25.0000%</td></tr>
+<tr><td>S 영웅 (11종)</td><td class="num">2종 각 0.6429%</td><td class="num">9종 각 0.3571%</td><td class="num">4.5000%</td></tr>
+<tr><td>S 영웅 (10회 S+ 보장 시)</td><td class="num">2종 각 14.2143%</td><td class="num">9종 각 7.8968%</td><td class="num">99.5000%</td></tr>
+<tr><td rowspan="4">고대<br><span class="note">(B 2종 · A 2종 · S 2종)</span></td><td>B 일반 (16종)</td><td class="num">2종 각 7.1591%</td><td class="num">14종 각 3.9773%</td><td class="num">70.0000%</td></tr>
+<tr><td>A 희귀 (15종)</td><td class="num">2종 각 2.7108%</td><td class="num">13종 각 1.5060%</td><td class="num">25.0000%</td></tr>
+<tr><td>S 영웅 (11종)</td><td class="num">2종 각 0.6429%</td><td class="num">9종 각 0.3571%</td><td class="num">4.5000%</td></tr>
+<tr><td>S 영웅 (10회 S+ 보장 시)</td><td class="num">2종 각 14.2143%</td><td class="num">9종 각 7.8968%</td><td class="num">99.5000%</td></tr>
+<tr><td>모든 주간 공통</td><td>SS 전설 (8종)</td><td class="num" colspan="2">주간 픽업 미적용 (미지정 각 0.0625% / 지정 0.2500% · 외 7종 각 0.0357%)</td><td class="num">0.5000%</td></tr>
 </tbody></table>
 
 <h2>3. 10회 뽑기 S 이상 보장 (조건부 확률)</h2>
-<p>10회 뽑기의 1~9회차에 S(영웅) 이상이 한 번도 나오지 않고 100회 천장 차례가 아닌 경우 10회차는 아래 조건부 확률로 추첨합니다. 주간 지역 픽업 활성 시 S 영웅 99.5000%는 픽업 2종 각 15.4397% · 비픽업 8종 각 8.5776%로 배분합니다. 소프트 천장(SS 미획득 70~98회 누적) 구간에서 10회 S+ 보장이 발동하면 SS는 해당 회차의 소프트 천장 확률을 적용하고 S는 <code>100% - SS</code> 확률을 적용합니다.</p>
+<p>10회 뽑기의 1~9회차에 S(영웅) 이상이 한 번도 나오지 않고 100회 천장 차례가 아닌 경우 10회차는 아래 조건부 확률로 추첨합니다. 주간 지역 픽업 활성 시 S 영웅 99.5000%는 픽업 2종 지역 각 14.2143% · 비픽업 9종 각 7.8968%(남아시아 3종 주간 각 13.3657% · 비픽업 8종 각 7.4254%)로 배분합니다. 소프트 천장(SS 미획득 70~98회 누적) 구간에서 10회 S+ 보장이 발동하면 SS는 해당 회차의 소프트 천장 확률을 적용하고 S는 <code>100% - SS</code> 확률을 적용합니다.</p>
 <table>
 <thead><tr><th>등급</th><th class="num">종류</th><th class="num">조건부 등급 확률</th><th class="num">개별 1종 확률 (기본 / 지정 픽업)</th></tr></thead>
 <tbody>
-<tr><td>S 영웅</td><td class="num">10종</td><td class="num">99.5000%</td><td class="num">9.9500% (주간 픽업 시 2종 각 15.4397% / 8종 각 8.5776%)</td></tr>
-<tr><td>SS 전설</td><td class="num">7종</td><td class="num">0.5000%</td><td class="num">0.0714% (지정 0.2500% / 비지정 0.0417%)</td></tr>
-<tr><th>합계</th><th class="num">17종</th><th class="num">100.0000%</th><th class="num">-</th></tr>
+<tr><td>S 영웅</td><td class="num">11종</td><td class="num">99.5000%</td><td class="num">9.0455% (주간 픽업 시 2종 각 14.2143% / 9종 각 7.8968%)</td></tr>
+<tr><td>SS 전설</td><td class="num">8종</td><td class="num">0.5000%</td><td class="num">0.0625% (지정 0.2500% / 비지정 0.0357%)</td></tr>
+<tr><th>합계</th><th class="num">19종</th><th class="num">100.0000%</th><th class="num">-</th></tr>
 </tbody></table>
 
 <h2>3-1. 첫 300보석 단차 미보유 A등급 확정 (계정 1회)</h2>
@@ -152,7 +166,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr><td>99회 산식 상한 (EffectiveGradeRates)</td><td class="num">33.5263%</td><td class="num">11.9737%</td><td class="num">4.5000%</td><td class="num">50.0000%</td><td class="num">100.0000%</td></tr>
 <tr class="pick"><td>99회 누적 후 100회차 (확정 천장 우선)</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">100.0000%</td><td class="num">100.0000%</td></tr>
 </tbody></table>
-<p>SS(전설) 등급을 얻지 못한 횟수가 99회 누적되면 다음 100회차 뽑기에서 SS(전설) 등급이 100.0000% 확률로 확정 등장합니다. 위시리스트 미지정 시 SS 7종 각 14.2857%, 위시리스트 지정 시 지정 전설 1종 100.0000%(비지정 6종 각 0.0000%)입니다.</p>
+<p>SS(전설) 등급을 얻지 못한 횟수가 99회 누적되면 다음 100회차 뽑기에서 SS(전설) 등급이 100.0000% 확률로 확정 등장합니다. 위시리스트 미지정 시 SS 8종 각 12.5000%, 위시리스트 지정 시 지정 전설 1종 100.0000%(비지정 7종 각 0.0000%)입니다.</p>
 <p>100회 천장은 10회 S 이상 보장보다 우선 적용합니다. 하루 2회 무료 광고 뽑기도 천장 횟수에 포함하며 SS 등급을 얻으면 누적 횟수는 0으로 초기화합니다.</p>
 
 <h2>5. 중복 획득 처리 및 50·100·200회 반복 마일스톤</h2>
@@ -172,7 +186,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <table>
 <thead><tr><th>누적 횟수</th><th class="num">확정 혼석</th><th class="num">가면 조각</th><th>조각 대상 선정 방식</th></tr></thead>
 <tbody>
-<tr><td>50회</td><td class="num">150</td><td class="num">1개</td><td>보유 중인 <strong>S/SS 등급 가면 중 가중 추첨</strong> (각 가면 기본 뽑기 개별 확률 비례: S 각 0.4500% : SS 각 0.0714%, 약 6.3:1). 보유 S/SS가 없으면 현재 장착 가면(미장착 시 첫 보유 가면) 확정 지급.</td></tr>
+<tr><td>50회</td><td class="num">150</td><td class="num">1개</td><td>보유 중인 <strong>S/SS 등급 가면 중 가중 추첨</strong> (각 가면 기본 뽑기 개별 확률 비례: S 각 0.4091% : SS 각 0.0625%, 약 6.5:1). 보유 S/SS가 없으면 현재 장착 가면(미장착 시 첫 보유 가면) 확정 지급.</td></tr>
 <tr><td>100회</td><td class="num">300</td><td class="num">1개</td><td>확정 지급 — 현재 장착 가면 (미장착 시 첫 보유 가면).</td></tr>
 <tr><td>200회</td><td class="num">600</td><td class="num">2개</td><td>확정 지급 — 지정 위시리스트 SS 가면을 보유 중이면 해당 가면, 미지정·미보유 시 현재 장착 가면.</td></tr>
 </tbody></table>
@@ -183,7 +197,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <li><strong>보석 묶음</strong>(<code>ld_gem_150</code>~<code>ld_gem_15500</code>): 150 / 600 / 1,300 / 4,100 / 7,200 / 15,500보석 확정 지급 (상품별 최초 구매 2배).</li>
 <li><strong>스타터 패키지</strong>(<code>ld_starter_pack</code>): 보석 600, 희귀 등급 무기 깃펜 1개, 혼석 50, 골드 5,000 확정 지급.</li>
 <li><strong>펫 칸 확장</strong>(<code>ld_pet_slot_4</code>, <code>ld_pet_slot_5</code>, <code>ld_pet_slot_bundle</code>), <strong>광고 제거 월정액</strong>(<code>ld_ad_free_monthly</code>, 30일 광고 제거 + 매일 보너스 50보석), <strong>광고 영구 제거</strong>(<code>ld_ad_free_forever</code>): 모두 확정 지급.</li>
-<li><strong>시즌 패스</strong>(<code>ld_season_pass</code>): 4주(28일) 시즌 기준 <strong>30단계 고정 보상 트랙(비확률형)</strong>. 유료 트랙 1~30단계 합계 확정 보상: 보석 600(5·10·15·20·25·30단계 각 100), 혼석 1,200(22개 단계), 시즌 지역 가면 조각 1개(20단계, 장착·보유·도감 우선순위로 확정 지정), 시즌 외형 4종(1단계 코어 불꽃 · 12단계 프레임 · 15단계 가면 틴트 · 30단계 타격 이펙트). 별도의 무료 30단계 트랙은 과금 없이 공적 점수로 해금하며 골드 30,000 · 혼석 600 · 지역 가면 조각 3개 · 기본 프레임 1종과 15·25단계 무기 상자(12종 무기 균등 1/12)를 지급합니다.</li>
+<li><strong>시즌 패스</strong>(<code>ld_season_pass</code>): 4주(28일) 시즌 기준 <strong>30단계 고정 보상 트랙(비확률형)</strong>. 유료 트랙 1~30단계 합계 확정 보상: 보석 600(5·10·15·20·25·30단계 각 100), 혼석 1,200(22개 단계), 시즌 지역 가면 조각 1개(20단계, 장착·보유·도감 우선순위로 확정 지정), 시즌 외형 4종(1단계 코어 불꽃 · 12단계 프레임 · 15단계 가면 틴트 · 30단계 타격 이펙트). 별도의 무료 30단계 트랙은 과금 없이 공적 점수로 해금하며 골드 30,000 · 혼석 600 · 지역 가면 조각 3개 · 기본 프레임 1종과 15·25단계 무기 상자(13종 무기 균등 1/13)를 지급합니다.</li>
 <li><strong>챕터 성장 펀드</strong>(<code>ld_growth_fund</code> / 1,500보석): 1~10장 클리어 단계별 혼석·골드·장착 가면 조각 확정 지급.</li>
 <li><strong>일일 상점 보석 교환 품목</strong>: 장착 가면 조각 1개(<code>daily_equipped_mask_shards</code>, 1일 1회, 할인 제외: B 150 / A 350 / S 900 / SS 2,500보석), 골드 묶음(<code>daily_gold_5000</code>, 100보석 → 5,000골드 또는 방치 30분 골드 중 큰 값) 모두 확정 지급.</li>
 </ul>
@@ -193,92 +207,98 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <table>
 <thead><tr><th>품목 ID</th><th>품목명 (기준가)</th><th>추첨 풀 및 확률 규칙</th></tr></thead>
 <tbody>
-<tr><td><code>daily_owned_mask_shards</code></td><td>보유 탈 조각 1개<br><span class="note">(4,000 × ceil(장/2) 골드 · 1일 1회, 6장부터 1일 2회)</span></td><td>현재 보유 중인 가면 중에서 기본 뽑기 개별 확률(B 5.0000% : A 1.7857% : S 0.4500% : SS 0.0714%) 가중 추첨. SA2 최대치 가면은 혼석 15/35/90/300 환원.</td></tr>
-<tr><td><code>daily_weapon_1</code></td><td>보조무기 1개<br><span class="note">(1,800 골드)</span></td><td>등급 확률 <strong>B 일반 70.0000% / A 희귀 30.0000%</strong>, 무기 종류는 전체 12종 중 균등 1/12(8.3333%).</td></tr>
+<tr><td><code>daily_owned_mask_shards</code></td><td>보유 탈 조각 1개<br><span class="note">(4,000 × ceil(장/2) 골드 · 1일 1회, 6장부터 1일 2회)</span></td><td>현재 보유 중인 가면 중에서 기본 뽑기 개별 확률(B 4.3750% : A 1.6667% : S 0.4091% : SS 0.0625%) 가중 추첨. SA2 최대치 가면은 혼석 15/35/90/300 환원.</td></tr>
+<tr><td><code>daily_weapon_1</code></td><td>보조무기 1개<br><span class="note">(1,800 골드)</span></td><td>등급 확률 <strong>B 일반 70.0000% / A 희귀 30.0000%</strong>, 무기 종류는 전체 13종 중 균등 1/13(7.6923%).</td></tr>
 <tr><td><code>daily_pet_shard_1</code></td><td>보유 펫 조각 1개<br><span class="note">(3,000 골드)</span></td><td>현재 보유 중인 펫 중 <strong>균등 추첨(1/N)</strong> (보유 펫 1마리 이상 필요). 5성 최대치 펫은 조각 1개당 혼석 B 10 / A 20 / S 45 / SS 90 자동 환원.</td></tr>
 <tr><td><code>daily_body_shard_1</code></td><td>보유 몸통 조각 1개<br><span class="note">(3,000 골드)</span></td><td>현재 보유 중인 몸통 중 <strong>균등 추첨(1/N)</strong> (보유 몸통 1종 이상 필요). 5성 최대치 몸통은 조각 1개당 혼석 B 10 / A 20 / S 45 / SS 90 자동 환원.</td></tr>
 </tbody></table>
 
 <div class="en">
 <h1>Mask Keeper Summon Drop Rates</h1>
-<p class="note">Package: com.exchip.maskidle · Version: 1.1.0 (unchanged since 1.0.1) · Effective date: December 11, 2026 · Source: GachaRates.BuildTable(), Gacha.cs, GachaExtRules.cs, ShopCatalog.cs, ShopDaily.cs (shared constants and functions with live summons and the in-game rate popup)</p>
+<p class="note">Package: com.exchip.maskidle · Version: 1.2.0 (50 masks expansion) · Effective date: December 14, 2026 · Source: GachaRates.BuildTable(), Gacha.cs, GachaExtRules.cs, ShopCatalog.cs, ShopDaily.cs (shared constants and functions with live summons and the in-game rate popup)</p>
 
 <h2>1. Base grade rates</h2>
-<p>Mask summons draw one of 45 masks using Gems (300 per pull, 2,700 per 10-pull) or up to 2 daily free rewarded ad pulls. Displayed percentages are rounded to four decimal places. Uniform (1/N) rates inside B, A, and S apply only when weekly regional pickup is inactive; when weekly pickup is active, B/A/S follow the 1.8× weighted formula in section 2-2.</p>
+<p>Mask summons draw one of 50 masks using Gems (300 per pull, 2,700 per 10-pull) or up to 2 daily free rewarded ad pulls. Displayed percentages are rounded to four decimal places. Uniform (1/N) rates inside B, A, and S apply only when weekly regional pickup is inactive; when weekly pickup is active, B/A/S follow the 1.8× weighted formula in section 2-2.</p>
 <table>
 <thead><tr><th>Grade</th><th class="num">Masks</th><th class="num">Grade rate</th><th class="num">Per mask (uniform)</th></tr></thead>
 <tbody>
-<tr><td>B Common</td><td class="num">14</td><td class="num">70.0000%</td><td class="num">5.0000%</td></tr>
-<tr><td>A Rare</td><td class="num">14</td><td class="num">25.0000%</td><td class="num">1.7857%</td></tr>
-<tr><td>S Epic</td><td class="num">10</td><td class="num">4.5000%</td><td class="num">0.4500%</td></tr>
-<tr><td>SS Legendary</td><td class="num">7</td><td class="num">0.5000%</td><td class="num">0.0714%</td></tr>
-<tr><th>Total</th><th class="num">45</th><th class="num">100.0000%</th><th class="num">-</th></tr>
+<tr><td>B Common</td><td class="num">16</td><td class="num">70.0000%</td><td class="num">4.3750%</td></tr>
+<tr><td>A Rare</td><td class="num">15</td><td class="num">25.0000%</td><td class="num">1.6667%</td></tr>
+<tr><td>S Epic</td><td class="num">11</td><td class="num">4.5000%</td><td class="num">0.4091%</td></tr>
+<tr><td>SS Legendary</td><td class="num">8</td><td class="num">0.5000%</td><td class="num">0.0625%</td></tr>
+<tr><th>Total</th><th class="num">50</th><th class="num">100.0000%</th><th class="num">-</th></tr>
 </tbody></table>
 
-<h2>2. Individual rates (45 masks, no wishlist or weekly pickup)</h2>
+<h2>2. Individual rates (50 masks, no wishlist or weekly pickup)</h2>
 <table>
 <thead><tr><th>Grade</th><th>Mask</th><th class="num">Base rate</th><th class="num">10-pull S+ slot</th><th class="num">100-pull pity</th></tr></thead>
 <tbody>
-<tr data-mask-id-en="hahoe"><td>B Common</td><td>Hahoe Noble Mask</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="kitsune"><td>B Common</td><td>Fox Mask</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="hyottoko"><td>B Common</td><td>Hyottoko Mask</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="khon"><td>B Common</td><td>Khon Monkey Mask</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="topeng"><td>B Common</td><td>Topeng Mask</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="phitakhon"><td>B Common</td><td>Phi Ta Khon Mask</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="arlecchino"><td>B Common</td><td>Harlequin</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="gille"><td>B Common</td><td>Gille de Binche</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="careto"><td>B Common</td><td>Careto Tin Mask</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="luchador"><td>B Common</td><td>Luchador</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="jaguar"><td>B Common</td><td>Jaguar Mask</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="marimonda"><td>B Common</td><td>Marimonda Mask</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="jomon"><td>B Common</td><td>Jomon Goggle Mask</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="humbaba"><td>B Common</td><td>Humbaba Clay Mask</td><td class="num">5.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="jingju"><td>A Rare</td><td>Opera Face</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="chwibari"><td>A Rare</td><td>Bongsan Chwibari</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="cheoyong"><td>A Rare</td><td>Silla Cheoyong Mask</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="barong"><td>A Rare</td><td>Barong</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="masskara"><td>A Rare</td><td>MassKara Mask</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="garuda"><td>A Rare</td><td>Balinese Garuda Mask</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="plague"><td>A Rare</td><td>Plague Doctor</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="kukeri"><td>A Rare</td><td>Kukeri</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="greenman"><td>A Rare</td><td>Green Man Mask</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="calavera"><td>A Rare</td><td>Calavera</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="venado"><td>A Rare</td><td>Venado Antler Mask</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="mardigras"><td>A Rare</td><td>Mardi Gras Jester</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="comedy"><td>A Rare</td><td>Comedy Mask</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="hippika"><td>A Rare</td><td>Roman Cavalry Mask</td><td class="num">1.7857%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="liondance"><td>S Epic</td><td>Lion Dance Head</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="nuo"><td>S Epic</td><td>Guizhou Nuo Mask</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="raksha"><td>S Epic</td><td>Raksha</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="pecha"><td>S Epic</td><td>Bengali Owl Mask</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="krampus"><td>S Epic</td><td>Krampus</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="mamuthone"><td>S Epic</td><td>Sardinian Mamuthone</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="diablada"><td>S Epic</td><td>Diablada</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="ayahuma"><td>S Epic</td><td>Aya Huma Mask</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="phoenicia"><td>S Epic</td><td>Phoenician Glass Mask</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="agamemnon"><td>S Epic</td><td>Mask of Agamemnon</td><td class="num">0.4500%</td><td class="num">9.9500%</td><td class="num">0.0000%</td></tr>
-<tr data-mask-id-en="tengu"><td>SS Legendary</td><td>Daitengu Mask</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
-<tr data-mask-id-en="chhau"><td>SS Legendary</td><td>Purulia Chhau Mask</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
-<tr data-mask-id-en="bauta"><td>SS Legendary</td><td>Venetian Bauta</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
-<tr data-mask-id-en="quetzal"><td>SS Legendary</td><td>Quetzalcoatl Plumed Mask</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
-<tr data-mask-id-en="pharaoh"><td>SS Legendary</td><td>Golden Pharaoh</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
-<tr data-mask-id-en="tezcatl"><td>SS Legendary</td><td>Turquoise Skull</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
-<tr data-mask-id-en="sanxingdui"><td>SS Legendary</td><td>Bronze Eye Mask</td><td class="num">0.0714%</td><td class="num">0.0714%</td><td class="num">14.2857%</td></tr>
+<tr data-mask-id-en="hahoe"><td>B Common</td><td>Hahoe Noble Mask</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="kitsune"><td>B Common</td><td>Fox Mask</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="hyottoko"><td>B Common</td><td>Hyottoko Mask</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="gaksi"><td>B Common</td><td>Hahoe Bride Mask</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="khon"><td>B Common</td><td>Khon Monkey Mask</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="topeng"><td>B Common</td><td>Topeng Mask</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="phitakhon"><td>B Common</td><td>Phi Ta Khon Mask</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="arlecchino"><td>B Common</td><td>Harlequin</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="gille"><td>B Common</td><td>Gille de Binche</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="careto"><td>B Common</td><td>Careto Tin Mask</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="pulcinella"><td>B Common</td><td>Neapolitan Pulcinella</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="luchador"><td>B Common</td><td>Luchador</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="jaguar"><td>B Common</td><td>Jaguar Mask</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="marimonda"><td>B Common</td><td>Marimonda Mask</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="jomon"><td>B Common</td><td>Jomon Goggle Mask</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="humbaba"><td>B Common</td><td>Humbaba Clay Mask</td><td class="num">4.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="jingju"><td>A Rare</td><td>Opera Face</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="chwibari"><td>A Rare</td><td>Bongsan Chwibari</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="cheoyong"><td>A Rare</td><td>Silla Cheoyong Mask</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="barong"><td>A Rare</td><td>Barong</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="masskara"><td>A Rare</td><td>MassKara Mask</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="garuda"><td>A Rare</td><td>Balinese Garuda Mask</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="plague"><td>A Rare</td><td>Plague Doctor</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="kukeri"><td>A Rare</td><td>Kukeri</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="greenman"><td>A Rare</td><td>Green Man Mask</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="calavera"><td>A Rare</td><td>Calavera</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="venado"><td>A Rare</td><td>Venado Antler Mask</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="mardigras"><td>A Rare</td><td>Mardi Gras Jester</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="tlaloc"><td>A Rare</td><td>Teotihuacan Rain Mask</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="comedy"><td>A Rare</td><td>Comedy Mask</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="hippika"><td>A Rare</td><td>Roman Cavalry Mask</td><td class="num">1.6667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="liondance"><td>S Epic</td><td>Lion Dance Head</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="nuo"><td>S Epic</td><td>Guizhou Nuo Mask</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="raksha"><td>S Epic</td><td>Raksha</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="pecha"><td>S Epic</td><td>Bengali Owl Mask</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="rangda_ward"><td>S Epic</td><td>Balinese Temple Mask</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="krampus"><td>S Epic</td><td>Krampus</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="mamuthone"><td>S Epic</td><td>Sardinian Mamuthone</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="diablada"><td>S Epic</td><td>Diablada</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="ayahuma"><td>S Epic</td><td>Aya Huma Mask</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="phoenicia"><td>S Epic</td><td>Phoenician Glass Mask</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="agamemnon"><td>S Epic</td><td>Mask of Agamemnon</td><td class="num">0.4091%</td><td class="num">9.0455%</td><td class="num">0.0000%</td></tr>
+<tr data-mask-id-en="tengu"><td>SS Legendary</td><td>Daitengu Mask</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id-en="chhau"><td>SS Legendary</td><td>Purulia Chhau Mask</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id-en="bauta"><td>SS Legendary</td><td>Venetian Bauta</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id-en="quetzal"><td>SS Legendary</td><td>Quetzalcoatl Plumed Mask</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id-en="pharaoh"><td>SS Legendary</td><td>Golden Pharaoh</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id-en="tezcatl"><td>SS Legendary</td><td>Turquoise Skull</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id-en="sanxingdui"><td>SS Legendary</td><td>Bronze Eye Mask</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
+<tr data-mask-id-en="khepri"><td>SS Legendary</td><td>Solar Scarab Mask</td><td class="num">0.0625%</td><td class="num">0.0625%</td><td class="num">12.5000%</td></tr>
 </tbody></table>
 
 <h2>2-1. Legendary Wishlist pickup rates (SS grade)</h2>
-<p>Selecting one SS mask on the Summon tab keeps total grade rates unchanged (base SS 0.5000%). Non-pity SS draws give 50% weight (base 0.2500%) to the selected mask and 0.0417% each to the other 6 SS masks; pull 100 pity guarantees the selected mask at 100.0000%. The table below uses the first SS mask as an example, and the same split applies to any SS mask chosen.</p>
+<p>Selecting one SS mask on the Summon tab keeps total grade rates unchanged (base SS 0.5000%). Non-pity SS draws give 50% weight (base 0.2500%) to the selected mask and 0.0357% each to the other 7 SS masks; pull 100 pity guarantees the selected mask at 100.0000%. The table below uses the first SS mask as an example, and the same split applies to any SS mask chosen.</p>
 <table>
 <thead><tr><th>Role</th><th>Example mask</th><th class="num">Base rate</th><th class="num">10-pull S+ slot</th><th class="num">100-pull pity</th></tr></thead>
 <tbody>
 <tr data-wish-mask-id-en="tengu" class="pick"><td>Selected SS (1)</td><td>Daitengu Mask</td><td class="num">0.2500%</td><td class="num">0.2500%</td><td class="num">100.0000%</td></tr>
-<tr data-wish-mask-id-en="chhau"><td>Other SS</td><td>Purulia Chhau Mask</td><td class="num">0.0417%</td><td class="num">0.0417%</td><td class="num">0.0000%</td></tr>
-<tr data-wish-mask-id-en="bauta"><td>Other SS</td><td>Venetian Bauta</td><td class="num">0.0417%</td><td class="num">0.0417%</td><td class="num">0.0000%</td></tr>
-<tr data-wish-mask-id-en="quetzal"><td>Other SS</td><td>Quetzalcoatl Plumed Mask</td><td class="num">0.0417%</td><td class="num">0.0417%</td><td class="num">0.0000%</td></tr>
-<tr data-wish-mask-id-en="pharaoh"><td>Other SS</td><td>Golden Pharaoh</td><td class="num">0.0417%</td><td class="num">0.0417%</td><td class="num">0.0000%</td></tr>
-<tr data-wish-mask-id-en="tezcatl"><td>Other SS</td><td>Turquoise Skull</td><td class="num">0.0417%</td><td class="num">0.0417%</td><td class="num">0.0000%</td></tr>
-<tr data-wish-mask-id-en="sanxingdui"><td>Other SS</td><td>Bronze Eye Mask</td><td class="num">0.0417%</td><td class="num">0.0417%</td><td class="num">0.0000%</td></tr>
-<tr><th>SS Total</th><th>7 masks</th><th class="num">0.5000%</th><th class="num">0.5000%</th><th class="num">100.0000%</th></tr>
+<tr data-wish-mask-id-en="chhau"><td>Other SS</td><td>Purulia Chhau Mask</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr data-wish-mask-id-en="bauta"><td>Other SS</td><td>Venetian Bauta</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr data-wish-mask-id-en="quetzal"><td>Other SS</td><td>Quetzalcoatl Plumed Mask</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr data-wish-mask-id-en="pharaoh"><td>Other SS</td><td>Golden Pharaoh</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr data-wish-mask-id-en="tezcatl"><td>Other SS</td><td>Turquoise Skull</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr data-wish-mask-id-en="sanxingdui"><td>Other SS</td><td>Bronze Eye Mask</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr data-wish-mask-id-en="khepri"><td>Other SS</td><td>Solar Scarab Mask</td><td class="num">0.0357%</td><td class="num">0.0357%</td><td class="num">0.0000%</td></tr>
+<tr><th>SS Total</th><th>8 masks</th><th class="num">0.5000%</th><th class="num">0.5000%</th><th class="num">100.0000%</th></tr>
 </tbody></table>
 
 <h2>2-2. Weekly Regional Pickup (1.8× weight within B/A/S)</h2>
@@ -287,25 +307,33 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <table>
 <thead><tr><th>Active weekly region</th><th>Grade (N masks)</th><th class="num">Pickup (k masks)</th><th class="num">Non-pickup (N-k)</th><th class="num">Grade total</th></tr></thead>
 <tbody>
-<tr><td rowspan="4">East Asia / South Asia / Europe / Americas<br><span class="note">(3 B, 3 A, 2 S)</span></td><td>B Common (14)</td><td class="num">3 × 7.6829%</td><td class="num">11 × 4.2683%</td><td class="num">70.0000%</td></tr>
-<tr><td>A Rare (14)</td><td class="num">3 × 2.7439%</td><td class="num">11 × 1.5244%</td><td class="num">25.0000%</td></tr>
-<tr><td>S Epic (10)</td><td class="num">2 × 0.6983%</td><td class="num">8 × 0.3879%</td><td class="num">4.5000%</td></tr>
-<tr><td>S Epic (10-pull S+ slot)</td><td class="num">2 × 15.4397%</td><td class="num">8 × 8.5776%</td><td class="num">99.5000%</td></tr>
-<tr><td rowspan="4">Ancient<br><span class="note">(2 B, 2 A, 2 S)</span></td><td>B Common (14)</td><td class="num">2 × 8.0769%</td><td class="num">12 × 4.4872%</td><td class="num">70.0000%</td></tr>
-<tr><td>A Rare (14)</td><td class="num">2 × 2.8846%</td><td class="num">12 × 1.6026%</td><td class="num">25.0000%</td></tr>
-<tr><td>S Epic (10)</td><td class="num">2 × 0.6983%</td><td class="num">8 × 0.3879%</td><td class="num">4.5000%</td></tr>
-<tr><td>S Epic (10-pull S+ slot)</td><td class="num">2 × 15.4397%</td><td class="num">8 × 8.5776%</td><td class="num">99.5000%</td></tr>
-<tr><td>All weeks</td><td>SS Legendary (7)</td><td class="num" colspan="2">Unaffected (0.0714% uniform, or 0.2500% pick / 0.0417% others)</td><td class="num">0.5000%</td></tr>
+<tr><td rowspan="4">East Asia / Europe<br><span class="note">(4 B, 3 A, 2 S)</span></td><td>B Common (16)</td><td class="num">4 × 6.5625%</td><td class="num">12 × 3.6458%</td><td class="num">70.0000%</td></tr>
+<tr><td>A Rare (15)</td><td class="num">3 × 2.5862%</td><td class="num">12 × 1.4368%</td><td class="num">25.0000%</td></tr>
+<tr><td>S Epic (11)</td><td class="num">2 × 0.6429%</td><td class="num">9 × 0.3571%</td><td class="num">4.5000%</td></tr>
+<tr><td>S Epic (10-pull S+ slot)</td><td class="num">2 × 14.2143%</td><td class="num">9 × 7.8968%</td><td class="num">99.5000%</td></tr>
+<tr><td rowspan="4">South Asia<br><span class="note">(3 B, 3 A, 3 S)</span></td><td>B Common (16)</td><td class="num">3 × 6.8478%</td><td class="num">13 × 3.8043%</td><td class="num">70.0000%</td></tr>
+<tr><td>A Rare (15)</td><td class="num">3 × 2.5862%</td><td class="num">12 × 1.4368%</td><td class="num">25.0000%</td></tr>
+<tr><td>S Epic (11)</td><td class="num">3 × 0.6045%</td><td class="num">8 × 0.3358%</td><td class="num">4.5000%</td></tr>
+<tr><td>S Epic (10-pull S+ slot)</td><td class="num">3 × 13.3657%</td><td class="num">8 × 7.4254%</td><td class="num">99.5000%</td></tr>
+<tr><td rowspan="4">Americas<br><span class="note">(3 B, 4 A, 2 S)</span></td><td>B Common (16)</td><td class="num">3 × 6.8478%</td><td class="num">13 × 3.8043%</td><td class="num">70.0000%</td></tr>
+<tr><td>A Rare (15)</td><td class="num">4 × 2.4725%</td><td class="num">11 × 1.3736%</td><td class="num">25.0000%</td></tr>
+<tr><td>S Epic (11)</td><td class="num">2 × 0.6429%</td><td class="num">9 × 0.3571%</td><td class="num">4.5000%</td></tr>
+<tr><td>S Epic (10-pull S+ slot)</td><td class="num">2 × 14.2143%</td><td class="num">9 × 7.8968%</td><td class="num">99.5000%</td></tr>
+<tr><td rowspan="4">Ancient<br><span class="note">(2 B, 2 A, 2 S)</span></td><td>B Common (16)</td><td class="num">2 × 7.1591%</td><td class="num">14 × 3.9773%</td><td class="num">70.0000%</td></tr>
+<tr><td>A Rare (15)</td><td class="num">2 × 2.7108%</td><td class="num">13 × 1.5060%</td><td class="num">25.0000%</td></tr>
+<tr><td>S Epic (11)</td><td class="num">2 × 0.6429%</td><td class="num">9 × 0.3571%</td><td class="num">4.5000%</td></tr>
+<tr><td>S Epic (10-pull S+ slot)</td><td class="num">2 × 14.2143%</td><td class="num">9 × 7.8968%</td><td class="num">99.5000%</td></tr>
+<tr><td>All weeks</td><td>SS Legendary (8)</td><td class="num" colspan="2">Unaffected (0.0625% uniform, or 0.2500% pick / 0.0357% others)</td><td class="num">0.5000%</td></tr>
 </tbody></table>
 
 <h2>3. 10-pull S+ guarantee (conditional)</h2>
-<p>If pulls 1 through 9 of a 10-pull contain no S or SS mask and pull 100 pity does not trigger, pull 10 uses the conditional rates below. When weekly regional pickup is active, the 99.5000% S Epic share splits into 15.4397% each for the 2 pickup masks and 8.5776% each for the 8 other S masks. If soft pity (70-98 misses) is active on pull 10, SS uses the active soft-pity SS rate and S uses <code>100% - SS</code>.</p>
+<p>If pulls 1 through 9 of a 10-pull contain no S or SS mask and pull 100 pity does not trigger, pull 10 uses the conditional rates below. When weekly regional pickup is active, the 99.5000% S Epic share splits into 14.2143% each for 2 pickup masks and 7.8968% each for 9 non-pickup masks (13.3657% × 3 / 7.4254% × 8 during South Asia week). If soft pity (70-98 misses) is active on pull 10, SS uses the active soft-pity SS rate and S uses <code>100% - SS</code>.</p>
 <table>
 <thead><tr><th>Grade</th><th class="num">Masks</th><th class="num">Conditional rate</th><th class="num">Per mask (uniform / pickup or wishlist)</th></tr></thead>
 <tbody>
-<tr><td>S Epic</td><td class="num">10</td><td class="num">99.5000%</td><td class="num">9.9500% (weekly pickup: 2 × 15.4397% / 8 × 8.5776%)</td></tr>
-<tr><td>SS Legendary</td><td class="num">7</td><td class="num">0.5000%</td><td class="num">0.0714% (pick 0.2500% / others 0.0417%)</td></tr>
-<tr><th>Total</th><th class="num">17</th><th class="num">100.0000%</th><th class="num">-</th></tr>
+<tr><td>S Epic</td><td class="num">11</td><td class="num">99.5000%</td><td class="num">9.0455% (weekly pickup: 2 × 14.2143% / 9 × 7.8968%)</td></tr>
+<tr><td>SS Legendary</td><td class="num">8</td><td class="num">0.5000%</td><td class="num">0.0625% (pick 0.2500% / others 0.0357%)</td></tr>
+<tr><th>Total</th><th class="num">19</th><th class="num">100.0000%</th><th class="num">-</th></tr>
 </tbody></table>
 
 <h2>3-1. First 300-Gem single pull post-FTUE (unowned A-grade guarantee)</h2>
@@ -334,7 +362,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr><td>99 formula cap (EffectiveGradeRates)</td><td class="num">33.5263%</td><td class="num">11.9737%</td><td class="num">4.5000%</td><td class="num">50.0000%</td><td class="num">100.0000%</td></tr>
 <tr class="pick"><td>Pull 100 after 99 misses (hard pity)</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">100.0000%</td><td class="num">100.0000%</td></tr>
 </tbody></table>
-<p>After 99 pulls without an SS mask, pull 100 guarantees an SS mask at 100.0000% (7 masks, 14.2857% each without wishlist; 100.0000% for the selected SS mask and 0.0000% for the other 6 when wishlist is active).</p>
+<p>After 99 pulls without an SS mask, pull 100 guarantees an SS mask at 100.0000% (8 masks, 12.5000% each without wishlist; 100.0000% for the selected SS mask and 0.0000% for the other 7 when wishlist is active).</p>
 <p>100-pull pity takes priority over the 10-pull S+ guarantee. All 2 daily free rewarded ad pulls count toward pity, and drawing any SS mask resets the counter to 0.</p>
 
 <h2>5. Duplicate masks and 50/100/200 repeating milestones</h2>
@@ -354,7 +382,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <table>
 <thead><tr><th>Milestone</th><th class="num">Soul Stones</th><th class="num">Mask shards</th><th>Target mask selection</th></tr></thead>
 <tbody>
-<tr><td>50 pulls</td><td class="num">150</td><td class="num">1</td><td><strong>Weighted random over owned S and SS masks</strong> using base summon individual weights (S 0.4500% vs SS 0.0714%, ~6.3:1). Falls back to the equipped mask (or first owned mask) if no S/SS mask is owned.</td></tr>
+<tr><td>50 pulls</td><td class="num">150</td><td class="num">1</td><td><strong>Weighted random over owned S and SS masks</strong> using base summon individual weights (S 0.4091% vs SS 0.0625%, ~6.5:1). Falls back to the equipped mask (or first owned mask) if no S/SS mask is owned.</td></tr>
 <tr><td>100 pulls</td><td class="num">300</td><td class="num">1</td><td>Fixed: currently equipped mask (fallback: first owned mask).</td></tr>
 <tr><td>200 pulls</td><td class="num">600</td><td class="num">2</td><td>Fixed: selected SS Wishlist mask if owned; otherwise the currently equipped mask.</td></tr>
 </tbody></table>
@@ -363,22 +391,22 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <h3>6-1. Fixed-content paid and Gem items (non-random)</h3>
 <ul>
 <li><strong>Gem packs</strong> (<code>ld_gem_150</code> to <code>ld_gem_15500</code>): 150 / 600 / 1,300 / 4,100 / 7,200 / 15,500 Gems (first-buy 2× bonus per SKU).</li>
-<li><strong>Starter Pack</strong> (<code>ld_starter_pack</code>): 600 Gems, Rare weapon Quill, 50 Soul Stones, and 5,000 Gold.</li>
-<li><strong>Pet Slots</strong> (<code>ld_pet_slot_4</code>, <code>ld_pet_slot_5</code>, <code>ld_pet_slot_bundle</code>), <strong>Ad-Free Monthly</strong> (<code>ld_ad_free_monthly</code>, 30 days ad removal + 50 daily bonus Gems), and <strong>Ad-Free Forever</strong> (<code>ld_ad_free_forever</code>): fixed entitlements.</li>
-<li><strong>Season Pass</strong> (<code>ld_season_pass</code>): fixed <strong>30-tier</strong> paid track over a 4-week (28-day) season, with zero random drops on the paid track. Totals across tiers 1-30: 600 Gems (100 at tiers 5, 10, 15, 20, 25, 30), 1,200 Soul Stones (22 tiers), 1 season-region mask shard at tier 20 (deterministic priority: equipped, owned, catalog), and 4 seasonal cosmetics (Core Flame at tier 1, Profile Frame at tier 12, Mask Tint at tier 15, Hit Spark at tier 30). The separate free 30-tier track requires no purchase and grants 30,000 Gold, 600 Soul Stones, 3 region mask shards, 1 basic frame, plus T15 Rare and T25 Epic weapon boxes drawn uniformly (1/12) from 12 weapons.</li>
-<li><strong>Chapter Growth Fund</strong> (<code>ld_growth_fund</code> / 1,500 Gems): fixed 10-chapter clear rewards (Soul Stones, Gold, equipped mask shards).</li>
-<li><strong>Gem-priced daily shop items</strong>: 1 equipped mask shard (<code>daily_equipped_mask_shards</code>, 1/day, no discount: 150 / 350 / 900 / 2,500 Gems by grade) and Gold pack (<code>daily_gold_5000</code>, 100 Gems for max of 5,000 Gold or 30 min idle Gold).</li>
+<li><strong>Starter Pack</strong> (<code>ld_starter_pack</code>): 600 Gems, Rare weapon Quill, 50 Soul Stones, 5,000 Gold (all fixed).</li>
+<li><strong>Pet Slot Expansions</strong> (<code>ld_pet_slot_4</code>, <code>ld_pet_slot_5</code>, <code>ld_pet_slot_bundle</code>), <strong>Ad-Free Monthly</strong> (<code>ld_ad_free_monthly</code>, 30 days ad-free + 50 daily bonus Gems), and <strong>Ad-Free Forever</strong> (<code>ld_ad_free_forever</code>): all fixed.</li>
+<li><strong>Season Pass</strong> (<code>ld_season_pass</code>): 28-day season with a <strong>30-tier fixed reward track (non-random)</strong>. Paid track tiers 1-30 grant 600 Gems (100 each at tiers 5, 10, 15, 20, 25, 30), 1,200 Soul Stones across 22 tiers, 1 seasonal regional mask shard (tier 20, deterministic equipped/owned/codex priority), and 4 seasonal cosmetics (tier 1 Core Flame, tier 12 Frame, tier 15 Mask Tint, tier 30 Hit Effect). A separate free 30-tier track unlocks via gameplay merit points and awards 30,000 Gold, 600 Soul Stones, 3 regional mask shards, 1 basic frame, and weapon crates at tiers 15 and 25 (uniform 1/13 across 13 sub-weapons).</li>
+<li><strong>Chapter Growth Fund</strong> (<code>ld_growth_fund</code>, 1,500 Gems): fixed Soul Stones, Gold, and equipped mask shards on clearing Chapters 1-10.</li>
+<li><strong>Gem-priced Daily Shop items</strong>: 1 equipped mask shard (<code>daily_equipped_mask_shards</code>, 1/day, pre-discount: B 150 / A 350 / S 900 / SS 2,500 Gems) and Gold pack (<code>daily_gold_5000</code>, 100 Gems for max(5,000 Gold, 30 min idle Gold)), both fixed.</li>
 </ul>
 
-<h3>6-2. Gold-priced daily shop random pools (free in-game currency only)</h3>
-<p>The four rotating daily shop offers below are purchased strictly with in-game Gold and cannot be bought with real money or Gems.</p>
+<h3>6-2. Gold-only random Daily Shop items (free in-game currency only)</h3>
+<p>The 4 rotating random offers below appear in Daily Shop slots 1-5 and can only be purchased with free in-game Gold, never with real money or Gems.</p>
 <table>
-<thead><tr><th>Offer ID</th><th>Offer (base cost)</th><th>Pool and drop rule</th></tr></thead>
+<thead><tr><th>Offer ID</th><th>Offer (base price)</th><th>Pool and drop rules</th></tr></thead>
 <tbody>
-<tr><td><code>daily_owned_mask_shards</code></td><td>1 owned mask shard<br><span class="note">(4,000 × ceil(Ch/2) Gold · 1/day, 2/day from Ch.6)</span></td><td>Weighted random over owned masks using base summon per-mask rates (B 5.0000% : A 1.7857% : S 0.4500% : SS 0.0714%). SA2 MAX converts to 15/35/90/300 Soul Stones.</td></tr>
-<tr><td><code>daily_weapon_1</code></td><td>1 sub-weapon<br><span class="note">(1,800 Gold)</span></td><td>Grade <strong>B Common 70.0000% / A Rare 30.0000%</strong>; weapon type uniform 1/12 (8.3333%) across 12 weapons.</td></tr>
-<tr><td><code>daily_pet_shard_1</code></td><td>1 owned pet shard<br><span class="note">(3,000 Gold)</span></td><td><strong>Uniform random (1/N)</strong> over currently owned pets (requires at least 1 owned pet). At 5-Star MAX, converts to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</td></tr>
-<tr><td><code>daily_body_shard_1</code></td><td>1 owned body shard<br><span class="note">(3,000 Gold)</span></td><td><strong>Uniform random (1/N)</strong> over currently owned bodies (requires at least 1 owned body). At 5-Star MAX, converts to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</td></tr>
+<tr><td><code>daily_owned_mask_shards</code></td><td>1 Owned Mask Shard<br><span class="note">(4,000 × ceil(chapter/2) Gold · 1/day, 2/day from Ch.6)</span></td><td>Weighted random over currently owned masks proportional to base summon rates (B 4.3750% : A 1.6667% : S 0.4091% : SS 0.0625%). SA2 MAX masks convert to 15/35/90/300 Soul Stones.</td></tr>
+<tr><td><code>daily_weapon_1</code></td><td>1 Sub-Weapon<br><span class="note">(1,800 Gold)</span></td><td>Grade roll <strong>70.0000% B Common / 30.0000% A Rare</strong>; weapon type is uniform 1/13 (7.6923%) across all 13 sub-weapons.</td></tr>
+<tr><td><code>daily_pet_shard_1</code></td><td>1 Owned Pet Shard<br><span class="note">(3,000 Gold)</span></td><td><strong>Uniform random (1/N)</strong> across owned pets (requires at least 1 owned pet). Max 5-Star pets convert to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</td></tr>
+<tr><td><code>daily_body_shard_1</code></td><td>1 Owned Body Shard<br><span class="note">(3,000 Gold)</span></td><td><strong>Uniform random (1/N)</strong> across owned bodies (requires at least 1 owned body). Max 5-Star bodies convert to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</td></tr>
 </tbody></table>
 </div>
 </body>
