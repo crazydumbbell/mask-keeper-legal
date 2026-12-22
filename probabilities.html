@@ -19,7 +19,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 </head>
 <body>
 <h1>가면 키우기 확률형 아이템 안내</h1>
-<p class="note">대상 패키지: com.exchip.maskidle · 버전: 1.4.3 (1.4.0 이후 동일) · 시행일: 2026년 12월 18일 · 생성 기준: GachaRates.BuildTable() / Gacha.cs / GachaExtRules.cs / MixedGachaRules.cs / MixedGachaRates.cs / ShopCatalog.cs / ShopDaily.cs (게임 안 확률 팝업 및 실제 추첨과 동일 상수·함수 사용)</p>
+<p class="note">대상 패키지: com.exchip.maskidle · 버전: 1.4.4 (펫 38종·보조무기 15종·의복 15종 반영) · 시행일: 2026년 12월 22일 · 생성 기준: GachaRates.BuildTable() / Gacha.cs / GachaExtRules.cs / MixedGachaRules.cs / MixedGachaRates.cs / ShopCatalog.cs / ShopDaily.cs (게임 안 확률 팝업 및 실제 추첨과 동일 상수·함수 사용)</p>
 
 <h2>1. 가면 뽑기 등급별 기본 확률</h2>
 <p>보석(1회 300, 10회 2,700) 또는 하루 2회 무료 보상형 광고로 가면 55종 중 하나를 뽑습니다. 모든 표기 확률은 소수점 다섯째 자리에서 반올림한 값입니다. 등급 내 균등(1/N)은 주간 지역 픽업과 지정 전설 픽업이 모두 비활성인 기본 상태 기준이며, 라이브 주간 지역 픽업 적용 시 B/A/S 등급은 2-2절의 1.8× 가중 확률을 따릅니다.</p>
@@ -208,7 +208,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <li><strong>보석 묶음</strong>(<code>ld_gem_150</code>~<code>ld_gem_15500</code>): 150 / 640 / 1,380 / 4,500 / 7,800 / 16,500보석 확정 지급 (상품별 최초 구매 2배).</li>
 <li><strong>스타터 패키지</strong>(<code>ld_starter_pack</code>): 보석 600, 희귀 등급 무기 깃펜 1개, 혼석 50, 골드 5,000 확정 지급.</li>
 <li><strong>펫 칸 확장</strong>(<code>ld_pet_slot_4</code> +200보석, <code>ld_pet_slot_5</code> +200보석, <code>ld_pet_slot_bundle</code> +400보석), <strong>광고 제거 월정액</strong>(<code>ld_ad_free_monthly</code>, 30일 광고 제거 + 매일 보너스 50보석), <strong>광고 영구 제거</strong>(<code>ld_ad_free_forever</code>): 모두 확정 지급.</li>
-<li><strong>시즌 패스</strong>(<code>ld_season_pass</code>): 4주(28일) 시즌 기준 <strong>30단계 고정 보상 트랙(비확률형)</strong>. 유료 트랙 1~30단계 합계 확정 보상: 보석 2,400(5·10·15·20·25·30단계 각 400), 혼석 2,400(22개 단계), 시즌 지역 가면 조각 3개(10·20·30단계, 장착·보유·도감 우선순위로 확정 지정), 시즌 외형 4종(1단계 코어 불꽃 · 12단계 프레임 · 15단계 가면 틴트 · 30단계 타격 이펙트). 별도의 무료 30단계 트랙은 과금 없이 공적 점수로 해금하며 골드 30,000 · 혼석 600 · 지역 가면 조각 3개 · 기본 프레임 1종과 15·25단계 무기 상자(13종 무기 균등 1/13)를 지급합니다.</li>
+<li><strong>시즌 패스</strong>(<code>ld_season_pass</code>): 4주(28일) 시즌 기준 <strong>30단계 고정 보상 트랙(비확률형)</strong>. 유료 트랙 1~30단계 합계 확정 보상: 보석 2,400(5·10·15·20·25·30단계 각 400), 혼석 2,400(22개 단계), 시즌 지역 가면 조각 3개(10·20·30단계, 장착·보유·도감 우선순위로 확정 지정), 시즌 외형 4종(1단계 코어 불꽃 · 12단계 프레임 · 15단계 가면 틴트 · 30단계 타격 이펙트). 별도의 무료 30단계 트랙은 과금 없이 공적 점수로 해금하며 골드 30,000 · 혼석 600 · 지역 가면 조각 3개 · 기본 프레임 1종과 15·25단계 무기 상자(15종 무기 균등 1/15)를 지급합니다.</li>
 <li><strong>챕터 성장 펀드</strong>(<code>ld_growth_fund</code> / 2,000보석): 1~10장 클리어 단계별 혼석 3,000·골드 600,000·가면 조각 5개(2·4장 희귀+, 6·8장 영웅+, 10장 장착 가면) 확정 지급.</li>
 <li><strong>일일 상점 보석 교환 품목</strong>: 장착 가면 조각 1개(<code>daily_equipped_mask_shards</code>, 1일 1회, 할인 제외: B 150 / A 350 / S 900 / SS 2,500보석), 골드 묶음(<code>daily_gold_5000</code>, 100보석 → 10,000골드 또는 방치 120분 골드 중 큰 값) 모두 확정 지급.</li>
 </ul>
@@ -219,7 +219,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <thead><tr><th>품목 ID</th><th>품목명 (기준가)</th><th>추첨 풀 및 확률 규칙</th></tr></thead>
 <tbody>
 <tr><td><code>daily_owned_mask_shards</code></td><td>보유 탈 조각 1개<br><span class="note">(4,000 × ceil(장/2) 골드 · 1일 1회, 6장부터 1일 2회)</span></td><td>현재 보유 중인 가면 중에서 기본 뽑기 개별 확률(B 4.3750% : A 1.6667% : S 0.3214% : SS 0.0500%) 가중 추첨. SA2 최대치 가면은 혼석 15/35/90/300 환원.</td></tr>
-<tr><td><code>daily_weapon_1</code></td><td>보조무기 1개<br><span class="note">(2,000 × ceil(장/2) 골드)</span></td><td>등급 확률 <strong>B 일반 70.0000% / A 희귀 30.0000%</strong>, 무기 종류는 전체 13종 중 균등 1/13(7.6923%).</td></tr>
+<tr><td><code>daily_weapon_1</code></td><td>보조무기 1개<br><span class="note">(2,000 × ceil(장/2) 골드)</span></td><td>등급 확률 <strong>B 일반 70.0000% / A 희귀 30.0000%</strong>, 무기 종류는 전체 15종 중 균등 1/15(6.6667%).</td></tr>
 <tr><td><code>daily_pet_shard_1</code></td><td>보유 펫 조각 1개<br><span class="note">(4,000 × 장 골드 · 펫·의상 합산 1일 2회)</span></td><td>현재 보유 중인 펫 중 <strong>기본 등급 확률 비례 가중 추첨</strong> (보유 펫 1마리 이상 필요). 5성 최대치 펫은 조각 1개당 혼석 B 10 / A 20 / S 45 / SS 90 자동 환원.</td></tr>
 <tr><td><code>daily_body_shard_1</code></td><td>보유 몸통 조각 1개<br><span class="note">(4,000 × 장 골드 · 펫·의상 합산 1일 2회)</span></td><td>현재 보유 중인 몸통 중 <strong>기본 등급 확률 비례 가중 추첨</strong> (보유 몸통 1종 이상 필요). 5성 최대치 몸통은 조각 1개당 혼석 B 10 / A 20 / S 45 / SS 90 자동 환원.</td></tr>
 </tbody></table>
@@ -229,11 +229,11 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <table>
 <thead><tr><th>등급</th><th class="num">개별 품목 수</th><th class="num">기본 확률</th><th class="num">10회 S+ 보장 시</th><th class="num">80회 천장 시</th></tr></thead>
 <tbody>
-<tr><td>B 일반</td><td class="num">42종</td><td class="num">64.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr><td>A 희귀</td><td class="num">45종</td><td class="num">28.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr><td>S 영웅</td><td class="num">41종</td><td class="num">7.0000%</td><td class="num">99.0000%</td><td class="num">0.0000%</td></tr>
-<tr><td>SS 전설</td><td class="num">34종</td><td class="num">1.0000%</td><td class="num">1.0000%</td><td class="num">100.0000%</td></tr>
-<tr><th>합계</th><th class="num">162종</th><th class="num">100.0000%</th><th class="num">100.0000%</th><th class="num">100.0000%</th></tr>
+<tr><td>B 일반</td><td class="num">44종</td><td class="num">64.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>A 희귀</td><td class="num">48종</td><td class="num">28.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>S 영웅</td><td class="num">46종</td><td class="num">7.0000%</td><td class="num">99.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>SS 전설</td><td class="num">36종</td><td class="num">1.0000%</td><td class="num">1.0000%</td><td class="num">100.0000%</td></tr>
+<tr><th>합계</th><th class="num">174종</th><th class="num">100.0000%</th><th class="num">100.0000%</th><th class="num">100.0000%</th></tr>
 </tbody></table>
 <h3>7-2. 종합 소환 등급·항목별 확률</h3>
 <p class="note">각 등급 안에서 항목 비중 합계는 100.0000%이며, 펫·의복·보조무기·가면 항목 안에서는 해당 등급 풀 균등(1/N)입니다. 보조무기는 13종 전체가 4개 등급 모두에 균등 포함됩니다.</p>
@@ -245,22 +245,22 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr><td>B 일반</td><td>소탕권</td><td class="num">10%</td><td class="num">1종</td><td class="num">6.4000%</td><td class="num">6.4000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>B 일반</td><td>펫</td><td class="num">15%</td><td class="num">8종</td><td class="num">9.6000%</td><td class="num">1.2000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>B 일반</td><td>의복</td><td class="num">10%</td><td class="num">2종</td><td class="num">6.4000%</td><td class="num">3.2000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr><td>B 일반</td><td>보조무기</td><td class="num">15%</td><td class="num">13종</td><td class="num">9.6000%</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>B 일반</td><td>보조무기</td><td class="num">15%</td><td class="num">15종</td><td class="num">9.6000%</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>B 일반</td><td>가면</td><td class="num">10%</td><td class="num">16종</td><td class="num">6.4000%</td><td class="num">0.4000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>A 희귀</td><td>혼석</td><td class="num">25%</td><td class="num">1종</td><td class="num">7.0000%</td><td class="num">7.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>A 희귀</td><td>소탕권</td><td class="num">10%</td><td class="num">1종</td><td class="num">2.8000%</td><td class="num">2.8000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr><td>A 희귀</td><td>펫</td><td class="num">20%</td><td class="num">11종</td><td class="num">5.6000%</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>A 희귀</td><td>펫</td><td class="num">20%</td><td class="num">12종</td><td class="num">5.6000%</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>A 희귀</td><td>의복</td><td class="num">15%</td><td class="num">4종</td><td class="num">4.2000%</td><td class="num">1.0500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr><td>A 희귀</td><td>보조무기</td><td class="num">15%</td><td class="num">13종</td><td class="num">4.2000%</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>A 희귀</td><td>보조무기</td><td class="num">15%</td><td class="num">15종</td><td class="num">4.2000%</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>A 희귀</td><td>가면</td><td class="num">15%</td><td class="num">15종</td><td class="num">4.2000%</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>S 영웅</td><td>혼석</td><td class="num">20%</td><td class="num">1종</td><td class="num">1.4000%</td><td class="num">1.4000%</td><td class="num">19.8000%</td><td class="num">0.0000%</td></tr>
-<tr><td>S 영웅</td><td>펫</td><td class="num">25%</td><td class="num">11종</td><td class="num">1.7500%</td><td class="num">0.1591%</td><td class="num">24.7500%</td><td class="num">0.0000%</td></tr>
-<tr><td>S 영웅</td><td>의복</td><td class="num">20%</td><td class="num">2종</td><td class="num">1.4000%</td><td class="num">0.7000%</td><td class="num">19.8000%</td><td class="num">0.0000%</td></tr>
-<tr><td>S 영웅</td><td>보조무기</td><td class="num">20%</td><td class="num">13종</td><td class="num">1.4000%</td><td class="num">0.1077%</td><td class="num">19.8000%</td><td class="num">0.0000%</td></tr>
+<tr><td>S 영웅</td><td>펫</td><td class="num">25%</td><td class="num">12종</td><td class="num">1.7500%</td><td class="num">0.1458%</td><td class="num">24.7500%</td><td class="num">0.0000%</td></tr>
+<tr><td>S 영웅</td><td>의복</td><td class="num">20%</td><td class="num">4종</td><td class="num">1.4000%</td><td class="num">0.3500%</td><td class="num">19.8000%</td><td class="num">0.0000%</td></tr>
+<tr><td>S 영웅</td><td>보조무기</td><td class="num">20%</td><td class="num">15종</td><td class="num">1.4000%</td><td class="num">0.0933%</td><td class="num">19.8000%</td><td class="num">0.0000%</td></tr>
 <tr><td>S 영웅</td><td>가면</td><td class="num">15%</td><td class="num">14종</td><td class="num">1.0500%</td><td class="num">0.0750%</td><td class="num">14.8500%</td><td class="num">0.0000%</td></tr>
 <tr><td>SS 전설</td><td>펫</td><td class="num">35%</td><td class="num">6종</td><td class="num">0.3500%</td><td class="num">0.0583%</td><td class="num">0.3500%</td><td class="num">35.0000%</td></tr>
 <tr><td>SS 전설</td><td>의복</td><td class="num">25%</td><td class="num">5종</td><td class="num">0.2500%</td><td class="num">0.0500%</td><td class="num">0.2500%</td><td class="num">25.0000%</td></tr>
-<tr><td>SS 전설</td><td>보조무기</td><td class="num">25%</td><td class="num">13종</td><td class="num">0.2500%</td><td class="num">0.0192%</td><td class="num">0.2500%</td><td class="num">25.0000%</td></tr>
+<tr><td>SS 전설</td><td>보조무기</td><td class="num">25%</td><td class="num">15종</td><td class="num">0.2500%</td><td class="num">0.0167%</td><td class="num">0.2500%</td><td class="num">25.0000%</td></tr>
 <tr><td>SS 전설</td><td>가면</td><td class="num">15%</td><td class="num">10종</td><td class="num">0.1500%</td><td class="num">0.0150%</td><td class="num">0.1500%</td><td class="num">15.0000%</td></tr>
 </tbody></table>
 <p class="note">전체 등급 합산 항목별 기본 확률: 혼석 24.4000% · 엽전 9.6000% · 소탕권 9.2000% · 펫 17.3000% · 의복 12.2500% · 보조무기 15.4500% · 가면 11.8000% (합계 100.0000%).</p>
@@ -278,7 +278,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr><td>79회 산식 상한 (EffectiveGradeRates)</td><td class="num">29.9130%</td><td class="num">13.0870%</td><td class="num">7.0000%</td><td class="num">50.0000%</td><td class="num">100.0000%</td></tr>
 <tr class="pick"><td>79회 누적 후 80회차 (확정 천장 우선)</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">100.0000%</td><td class="num">100.0000%</td></tr>
 </tbody></table>
-<h3>7-4. 종합 소환 개별 아이템 획득 확률 (162종)</h3>
+<h3>7-4. 종합 소환 개별 아이템 획득 확률 (174종)</h3>
 <table>
 <thead><tr><th>등급</th><th>항목</th><th>아이템</th><th class="num">기본 확률</th><th class="num">10회 S+ 보장 시</th><th class="num">80회 천장 시</th></tr></thead>
 <tbody>
@@ -295,19 +295,21 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr data-mixed-item-id="Pet:Common:silver_compass"><td>B 일반</td><td>펫</td><td>은빛 나침반</td><td class="num">1.2000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Body:Common:body_rag"><td>B 일반</td><td>의복</td><td>해진 망토</td><td class="num">3.2000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Body:Common:body_noble"><td>B 일반</td><td>의복</td><td>귀족 외투</td><td class="num">3.2000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Common:bell"><td>B 일반</td><td>보조무기</td><td>정령 방울</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Common:talisman"><td>B 일반</td><td>보조무기</td><td>룬 카드</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Common:coin_dart"><td>B 일반</td><td>보조무기</td><td>동전 원반</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Common:gourd"><td>B 일반</td><td>보조무기</td><td>물약병</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Common:ink_brush"><td>B 일반</td><td>보조무기</td><td>깃펜</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Common:rope"><td>B 일반</td><td>보조무기</td><td>사슬</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Common:fan"><td>B 일반</td><td>보조무기</td><td>깃털 부채</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Common:drum"><td>B 일반</td><td>보조무기</td><td>북</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Common:censer"><td>B 일반</td><td>보조무기</td><td>청동 향로</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Common:silver_bell"><td>B 일반</td><td>보조무기</td><td>은빛 제사 방울</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Common:spear_head"><td>B 일반</td><td>보조무기</td><td>창날</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Common:mirror"><td>B 일반</td><td>보조무기</td><td>청동 거울</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Common:sky_golden_bell"><td>B 일반</td><td>보조무기</td><td>천명 금방울</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:bell"><td>B 일반</td><td>보조무기</td><td>정령 방울</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:talisman"><td>B 일반</td><td>보조무기</td><td>룬 카드</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:coin_dart"><td>B 일반</td><td>보조무기</td><td>동전 원반</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:gourd"><td>B 일반</td><td>보조무기</td><td>물약병</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:ink_brush"><td>B 일반</td><td>보조무기</td><td>깃펜</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:rope"><td>B 일반</td><td>보조무기</td><td>사슬</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:fan"><td>B 일반</td><td>보조무기</td><td>깃털 부채</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:drum"><td>B 일반</td><td>보조무기</td><td>북</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:censer"><td>B 일반</td><td>보조무기</td><td>청동 향로</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:silver_bell"><td>B 일반</td><td>보조무기</td><td>은빛 제사 방울</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:spear_head"><td>B 일반</td><td>보조무기</td><td>창날</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:mirror"><td>B 일반</td><td>보조무기</td><td>청동 거울</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:sky_golden_bell"><td>B 일반</td><td>보조무기</td><td>천명 금방울</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:wind_chime_bell"><td>B 일반</td><td>보조무기</td><td>풍경 쌍방울</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Common:jade_flute"><td>B 일반</td><td>보조무기</td><td>옥피리</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Mask:Common:hahoe"><td>B 일반</td><td>가면</td><td>하회 양반탈</td><td class="num">0.4000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Mask:Common:kitsune"><td>B 일반</td><td>가면</td><td>여우 가면</td><td class="num">0.4000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Mask:Common:hyottoko"><td>B 일반</td><td>가면</td><td>횻토코 가면</td><td class="num">0.4000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
@@ -326,34 +328,37 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr data-mixed-item-id="Mask:Common:humbaba"><td>B 일반</td><td>가면</td><td>훔바바 점토 가면</td><td class="num">0.4000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="SoulStone:Rare:soul_stone_250"><td>A 희귀</td><td>혼석</td><td>혼석 250</td><td class="num">7.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="SweepTicket:Rare:sweep_ticket_2"><td>A 희귀</td><td>소탕권</td><td>소탕권 2장</td><td class="num">2.8000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Rare:ghost_cat"><td>A 희귀</td><td>펫</td><td>검은 고양이</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Rare:deer_spirit"><td>A 희귀</td><td>펫</td><td>사슴령</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Rare:snake"><td>A 희귀</td><td>펫</td><td>큰 뱀</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Rare:rabbit_moon"><td>A 희귀</td><td>펫</td><td>달토끼</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Rare:terra_armadillo"><td>A 희귀</td><td>펫</td><td>아르마딜로</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Rare:ink_octopus"><td>A 희귀</td><td>펫</td><td>먹물 문어</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Rare:tide_manta"><td>A 희귀</td><td>펫</td><td>파도 가오리</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Rare:aegis_tome"><td>A 희귀</td><td>펫</td><td>수호 고서</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Rare:jade_peacock"><td>A 희귀</td><td>펫</td><td>비취 공작</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Rare:myth_baku"><td>A 희귀</td><td>펫</td><td>신수 박</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Rare:myth_sun_serpent"><td>A 희귀</td><td>펫</td><td>깃털 태양뱀</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Rare:ghost_cat"><td>A 희귀</td><td>펫</td><td>검은 고양이</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Rare:deer_spirit"><td>A 희귀</td><td>펫</td><td>사슴령</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Rare:snake"><td>A 희귀</td><td>펫</td><td>큰 뱀</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Rare:rabbit_moon"><td>A 희귀</td><td>펫</td><td>달토끼</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Rare:terra_armadillo"><td>A 희귀</td><td>펫</td><td>아르마딜로</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Rare:ink_octopus"><td>A 희귀</td><td>펫</td><td>먹물 문어</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Rare:tide_manta"><td>A 희귀</td><td>펫</td><td>파도 가오리</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Rare:aegis_tome"><td>A 희귀</td><td>펫</td><td>수호 고서</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Rare:jade_peacock"><td>A 희귀</td><td>펫</td><td>비취 공작</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Rare:obsidian_hummingbird"><td>A 희귀</td><td>펫</td><td>흑요석 벌새</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Rare:myth_baku"><td>A 희귀</td><td>펫</td><td>신수 박</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Rare:myth_sun_serpent"><td>A 희귀</td><td>펫</td><td>깃털 태양뱀</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Body:Rare:body_guard"><td>A 희귀</td><td>의복</td><td>경비병 조끼</td><td class="num">1.0500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Body:Rare:body_monk"><td>A 희귀</td><td>의복</td><td>순례자 로브</td><td class="num">1.0500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Body:Rare:body_sangun"><td>A 희귀</td><td>의복</td><td>산군 갑주</td><td class="num">1.0500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Body:Rare:body_starcloak"><td>A 희귀</td><td>의복</td><td>별빛 망토</td><td class="num">1.0500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Rare:bell"><td>A 희귀</td><td>보조무기</td><td>정령 방울</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Rare:talisman"><td>A 희귀</td><td>보조무기</td><td>룬 카드</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Rare:coin_dart"><td>A 희귀</td><td>보조무기</td><td>동전 원반</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Rare:gourd"><td>A 희귀</td><td>보조무기</td><td>물약병</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Rare:ink_brush"><td>A 희귀</td><td>보조무기</td><td>깃펜</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Rare:rope"><td>A 희귀</td><td>보조무기</td><td>사슬</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Rare:fan"><td>A 희귀</td><td>보조무기</td><td>깃털 부채</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Rare:drum"><td>A 희귀</td><td>보조무기</td><td>북</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Rare:censer"><td>A 희귀</td><td>보조무기</td><td>청동 향로</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Rare:silver_bell"><td>A 희귀</td><td>보조무기</td><td>은빛 제사 방울</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Rare:spear_head"><td>A 희귀</td><td>보조무기</td><td>창날</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Rare:mirror"><td>A 희귀</td><td>보조무기</td><td>청동 거울</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Rare:sky_golden_bell"><td>A 희귀</td><td>보조무기</td><td>천명 금방울</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:bell"><td>A 희귀</td><td>보조무기</td><td>정령 방울</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:talisman"><td>A 희귀</td><td>보조무기</td><td>룬 카드</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:coin_dart"><td>A 희귀</td><td>보조무기</td><td>동전 원반</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:gourd"><td>A 희귀</td><td>보조무기</td><td>물약병</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:ink_brush"><td>A 희귀</td><td>보조무기</td><td>깃펜</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:rope"><td>A 희귀</td><td>보조무기</td><td>사슬</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:fan"><td>A 희귀</td><td>보조무기</td><td>깃털 부채</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:drum"><td>A 희귀</td><td>보조무기</td><td>북</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:censer"><td>A 희귀</td><td>보조무기</td><td>청동 향로</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:silver_bell"><td>A 희귀</td><td>보조무기</td><td>은빛 제사 방울</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:spear_head"><td>A 희귀</td><td>보조무기</td><td>창날</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:mirror"><td>A 희귀</td><td>보조무기</td><td>청동 거울</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:sky_golden_bell"><td>A 희귀</td><td>보조무기</td><td>천명 금방울</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:wind_chime_bell"><td>A 희귀</td><td>보조무기</td><td>풍경 쌍방울</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Rare:jade_flute"><td>A 희귀</td><td>보조무기</td><td>옥피리</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Mask:Rare:jingju"><td>A 희귀</td><td>가면</td><td>경극 얼굴</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Mask:Rare:chwibari"><td>A 희귀</td><td>가면</td><td>봉산 취발이탈</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Mask:Rare:cheoyong"><td>A 희귀</td><td>가면</td><td>신라 처용탈</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
@@ -370,32 +375,37 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr data-mixed-item-id="Mask:Rare:comedy"><td>A 희귀</td><td>가면</td><td>희극 가면</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Mask:Rare:hippika"><td>A 희귀</td><td>가면</td><td>로마 기병 투구가면</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="SoulStone:Epic:soul_stone_500"><td>S 영웅</td><td>혼석</td><td>혼석 500</td><td class="num">1.4000%</td><td class="num">19.8000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Epic:crow"><td>S 영웅</td><td>펫</td><td>까마귀</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Epic:toad"><td>S 영웅</td><td>펫</td><td>두꺼비</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Epic:tiger_cub"><td>S 영웅</td><td>펫</td><td>새끼 범</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Epic:slate_rhino"><td>S 영웅</td><td>펫</td><td>외뿔 코뿔소</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Epic:cinder_hermit"><td>S 영웅</td><td>펫</td><td>화산 소라게</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Epic:amber_lyre"><td>S 영웅</td><td>펫</td><td>호박 리라</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Epic:brass_sundial"><td>S 영웅</td><td>펫</td><td>황동 해시계</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Epic:myth_haetae"><td>S 영웅</td><td>펫</td><td>해태</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Epic:myth_naga"><td>S 영웅</td><td>펫</td><td>황금 나가</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Epic:myth_pegasus"><td>S 영웅</td><td>펫</td><td>하늘 천마</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Pet:Epic:myth_fenrir"><td>S 영웅</td><td>펫</td><td>서리 늑대왕</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Body:Epic:body_shaman"><td>S 영웅</td><td>의복</td><td>주술사 옷</td><td class="num">0.7000%</td><td class="num">9.9000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Body:Epic:body_ghostking"><td>S 영웅</td><td>의복</td><td>망령왕 외투</td><td class="num">0.7000%</td><td class="num">9.9000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Epic:bell"><td>S 영웅</td><td>보조무기</td><td>정령 방울</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Epic:talisman"><td>S 영웅</td><td>보조무기</td><td>룬 카드</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Epic:coin_dart"><td>S 영웅</td><td>보조무기</td><td>동전 원반</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Epic:gourd"><td>S 영웅</td><td>보조무기</td><td>물약병</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Epic:ink_brush"><td>S 영웅</td><td>보조무기</td><td>깃펜</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Epic:rope"><td>S 영웅</td><td>보조무기</td><td>사슬</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Epic:fan"><td>S 영웅</td><td>보조무기</td><td>깃털 부채</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Epic:drum"><td>S 영웅</td><td>보조무기</td><td>북</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Epic:censer"><td>S 영웅</td><td>보조무기</td><td>청동 향로</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Epic:silver_bell"><td>S 영웅</td><td>보조무기</td><td>은빛 제사 방울</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Epic:spear_head"><td>S 영웅</td><td>보조무기</td><td>창날</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Epic:mirror"><td>S 영웅</td><td>보조무기</td><td>청동 거울</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Epic:sky_golden_bell"><td>S 영웅</td><td>보조무기</td><td>천명 금방울</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Epic:crow"><td>S 영웅</td><td>펫</td><td>까마귀</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Epic:toad"><td>S 영웅</td><td>펫</td><td>두꺼비</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Epic:tiger_cub"><td>S 영웅</td><td>펫</td><td>새끼 범</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Epic:slate_rhino"><td>S 영웅</td><td>펫</td><td>외뿔 코뿔소</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Epic:cinder_hermit"><td>S 영웅</td><td>펫</td><td>화산 소라게</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Epic:amber_lyre"><td>S 영웅</td><td>펫</td><td>호박 리라</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Epic:brass_sundial"><td>S 영웅</td><td>펫</td><td>황동 해시계</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Epic:alpine_ibex"><td>S 영웅</td><td>펫</td><td>설산 산양</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Epic:myth_haetae"><td>S 영웅</td><td>펫</td><td>해태</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Epic:myth_naga"><td>S 영웅</td><td>펫</td><td>황금 나가</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Epic:myth_pegasus"><td>S 영웅</td><td>펫</td><td>하늘 천마</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Pet:Epic:myth_fenrir"><td>S 영웅</td><td>펫</td><td>서리 늑대왕</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Body:Epic:body_shaman"><td>S 영웅</td><td>의복</td><td>주술사 옷</td><td class="num">0.3500%</td><td class="num">4.9500%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Body:Epic:body_ghostking"><td>S 영웅</td><td>의복</td><td>망령왕 외투</td><td class="num">0.3500%</td><td class="num">4.9500%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Body:Epic:body_cloud_cloak"><td>S 영웅</td><td>의복</td><td>구름 도포 망토</td><td class="num">0.3500%</td><td class="num">4.9500%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Body:Epic:body_astral"><td>S 영웅</td><td>의복</td><td>성좌 예복</td><td class="num">0.3500%</td><td class="num">4.9500%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:bell"><td>S 영웅</td><td>보조무기</td><td>정령 방울</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:talisman"><td>S 영웅</td><td>보조무기</td><td>룬 카드</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:coin_dart"><td>S 영웅</td><td>보조무기</td><td>동전 원반</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:gourd"><td>S 영웅</td><td>보조무기</td><td>물약병</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:ink_brush"><td>S 영웅</td><td>보조무기</td><td>깃펜</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:rope"><td>S 영웅</td><td>보조무기</td><td>사슬</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:fan"><td>S 영웅</td><td>보조무기</td><td>깃털 부채</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:drum"><td>S 영웅</td><td>보조무기</td><td>북</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:censer"><td>S 영웅</td><td>보조무기</td><td>청동 향로</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:silver_bell"><td>S 영웅</td><td>보조무기</td><td>은빛 제사 방울</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:spear_head"><td>S 영웅</td><td>보조무기</td><td>창날</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:mirror"><td>S 영웅</td><td>보조무기</td><td>청동 거울</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:sky_golden_bell"><td>S 영웅</td><td>보조무기</td><td>천명 금방울</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:wind_chime_bell"><td>S 영웅</td><td>보조무기</td><td>풍경 쌍방울</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id="Weapon:Epic:jade_flute"><td>S 영웅</td><td>보조무기</td><td>옥피리</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Mask:Epic:liondance"><td>S 영웅</td><td>가면</td><td>사자춤 머리</td><td class="num">0.0750%</td><td class="num">1.0607%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Mask:Epic:nuo"><td>S 영웅</td><td>가면</td><td>나희 목각 가면</td><td class="num">0.0750%</td><td class="num">1.0607%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id="Mask:Epic:raksha"><td>S 영웅</td><td>가면</td><td>락샤</td><td class="num">0.0750%</td><td class="num">1.0607%</td><td class="num">0.0000%</td></tr>
@@ -421,19 +431,21 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr data-mixed-item-id="Body:Legendary:body_thunder_coat"><td>SS 전설</td><td>의복</td><td>천둥 외투</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">5.0000%</td></tr>
 <tr data-mixed-item-id="Body:Legendary:body_moon_robe"><td>SS 전설</td><td>의복</td><td>달빛 도포</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">5.0000%</td></tr>
 <tr data-mixed-item-id="Body:Legendary:body_sunmoon_cloak"><td>SS 전설</td><td>의복</td><td>일월 성황 망토</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">5.0000%</td></tr>
-<tr data-mixed-item-id="Weapon:Legendary:bell"><td>SS 전설</td><td>보조무기</td><td>정령 방울</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id="Weapon:Legendary:talisman"><td>SS 전설</td><td>보조무기</td><td>룬 카드</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id="Weapon:Legendary:coin_dart"><td>SS 전설</td><td>보조무기</td><td>동전 원반</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id="Weapon:Legendary:gourd"><td>SS 전설</td><td>보조무기</td><td>물약병</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id="Weapon:Legendary:ink_brush"><td>SS 전설</td><td>보조무기</td><td>깃펜</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id="Weapon:Legendary:rope"><td>SS 전설</td><td>보조무기</td><td>사슬</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id="Weapon:Legendary:fan"><td>SS 전설</td><td>보조무기</td><td>깃털 부채</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id="Weapon:Legendary:drum"><td>SS 전설</td><td>보조무기</td><td>북</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id="Weapon:Legendary:censer"><td>SS 전설</td><td>보조무기</td><td>청동 향로</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id="Weapon:Legendary:silver_bell"><td>SS 전설</td><td>보조무기</td><td>은빛 제사 방울</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id="Weapon:Legendary:spear_head"><td>SS 전설</td><td>보조무기</td><td>창날</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id="Weapon:Legendary:mirror"><td>SS 전설</td><td>보조무기</td><td>청동 거울</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id="Weapon:Legendary:sky_golden_bell"><td>SS 전설</td><td>보조무기</td><td>천명 금방울</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:bell"><td>SS 전설</td><td>보조무기</td><td>정령 방울</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:talisman"><td>SS 전설</td><td>보조무기</td><td>룬 카드</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:coin_dart"><td>SS 전설</td><td>보조무기</td><td>동전 원반</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:gourd"><td>SS 전설</td><td>보조무기</td><td>물약병</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:ink_brush"><td>SS 전설</td><td>보조무기</td><td>깃펜</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:rope"><td>SS 전설</td><td>보조무기</td><td>사슬</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:fan"><td>SS 전설</td><td>보조무기</td><td>깃털 부채</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:drum"><td>SS 전설</td><td>보조무기</td><td>북</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:censer"><td>SS 전설</td><td>보조무기</td><td>청동 향로</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:silver_bell"><td>SS 전설</td><td>보조무기</td><td>은빛 제사 방울</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:spear_head"><td>SS 전설</td><td>보조무기</td><td>창날</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:mirror"><td>SS 전설</td><td>보조무기</td><td>청동 거울</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:sky_golden_bell"><td>SS 전설</td><td>보조무기</td><td>천명 금방울</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:wind_chime_bell"><td>SS 전설</td><td>보조무기</td><td>풍경 쌍방울</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id="Weapon:Legendary:jade_flute"><td>SS 전설</td><td>보조무기</td><td>옥피리</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
 <tr data-mixed-item-id="Mask:Legendary:tengu"><td>SS 전설</td><td>가면</td><td>대텐구 가면</td><td class="num">0.0150%</td><td class="num">0.0150%</td><td class="num">1.5000%</td></tr>
 <tr data-mixed-item-id="Mask:Legendary:baekho"><td>SS 전설</td><td>가면</td><td>백두 백호탈</td><td class="num">0.0150%</td><td class="num">0.0150%</td><td class="num">1.5000%</td></tr>
 <tr data-mixed-item-id="Mask:Legendary:chhau"><td>SS 전설</td><td>가면</td><td>푸룰리아 차우 가면</td><td class="num">0.0150%</td><td class="num">0.0150%</td><td class="num">1.5000%</td></tr>
@@ -455,7 +467,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 
 <div class="en">
 <h1>Mask Keeper Summon Drop Rates</h1>
-<p class="note">Package: com.exchip.maskidle · Version: 1.4.3 (unchanged since 1.4.0) · Effective date: December 18, 2026 · Source: GachaRates.BuildTable(), Gacha.cs, GachaExtRules.cs, MixedGachaRules.cs, MixedGachaRates.cs, ShopCatalog.cs, ShopDaily.cs (shared constants and functions with live summons and the in-game rate popup)</p>
+<p class="note">Package: com.exchip.maskidle · Version: 1.4.4 (38 pets, 15 sub-weapons, and 15 cloaks) · Effective date: December 22, 2026 · Source: GachaRates.BuildTable(), Gacha.cs, GachaExtRules.cs, MixedGachaRules.cs, MixedGachaRates.cs, ShopCatalog.cs, ShopDaily.cs (shared constants and functions with live summons and the in-game rate popup)</p>
 
 <h2>1. Base grade rates</h2>
 <p>Mask summons draw one of 55 masks using Gems (300 per pull, 2,700 per 10-pull) or up to 2 daily free rewarded ad pulls. Displayed percentages are rounded to four decimal places. Uniform (1/N) rates inside B, A, and S apply only when weekly regional pickup is inactive; when weekly pickup is active, B/A/S follow the 1.8× weighted formula in section 2-2.</p>
@@ -644,7 +656,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <li><strong>Gem packs</strong> (<code>ld_gem_150</code> to <code>ld_gem_15500</code>): 150 / 640 / 1,380 / 4,500 / 7,800 / 16,500 Gems (first-buy 2× bonus per SKU).</li>
 <li><strong>Starter Pack</strong> (<code>ld_starter_pack</code>): 600 Gems, Rare weapon Quill, 50 Soul Stones, 5,000 Gold (all fixed).</li>
 <li><strong>Pet Slot Expansions</strong> (<code>ld_pet_slot_4</code> +200 Gems, <code>ld_pet_slot_5</code> +200 Gems, <code>ld_pet_slot_bundle</code> +400 Gems), <strong>Ad-Free Monthly</strong> (<code>ld_ad_free_monthly</code>, 30 days ad-free + 50 daily bonus Gems), and <strong>Ad-Free Forever</strong> (<code>ld_ad_free_forever</code>): all fixed.</li>
-<li><strong>Season Pass</strong> (<code>ld_season_pass</code>): 28-day season with a <strong>30-tier fixed reward track (non-random)</strong>. Paid track tiers 1-30 grant 2,400 Gems (400 each at tiers 5, 10, 15, 20, 25, 30), 2,400 Soul Stones across 22 tiers, 3 seasonal regional mask shards (tiers 10, 20, 30, deterministic equipped/owned/codex priority), and 4 seasonal cosmetics (tier 1 Core Flame, tier 12 Frame, tier 15 Mask Tint, tier 30 Hit Effect). A separate free 30-tier track unlocks via gameplay merit points and awards 30,000 Gold, 600 Soul Stones, 3 regional mask shards, 1 basic frame, and weapon crates at tiers 15 and 25 (uniform 1/13 across 13 sub-weapons).</li>
+<li><strong>Season Pass</strong> (<code>ld_season_pass</code>): 28-day season with a <strong>30-tier fixed reward track (non-random)</strong>. Paid track tiers 1-30 grant 2,400 Gems (400 each at tiers 5, 10, 15, 20, 25, 30), 2,400 Soul Stones across 22 tiers, 3 seasonal regional mask shards (tiers 10, 20, 30, deterministic equipped/owned/codex priority), and 4 seasonal cosmetics (tier 1 Core Flame, tier 12 Frame, tier 15 Mask Tint, tier 30 Hit Effect). A separate free 30-tier track unlocks via gameplay merit points and awards 30,000 Gold, 600 Soul Stones, 3 regional mask shards, 1 basic frame, and weapon crates at tiers 15 and 25 (uniform 1/15 across 15 sub-weapons).</li>
 <li><strong>Chapter Growth Fund</strong> (<code>ld_growth_fund</code>, 2,000 Gems): fixed 3,000 Soul Stones, 600,000 Gold, and 5 mask shards (Ch.2/4 Rare+, Ch.6/8 Epic+, Ch.10 equipped mask) on clearing Chapters 1-10.</li>
 <li><strong>Gem-priced Daily Shop items</strong>: 1 equipped mask shard (<code>daily_equipped_mask_shards</code>, 1/day, pre-discount: B 150 / A 350 / S 900 / SS 2,500 Gems) and Gold pack (<code>daily_gold_5000</code>, 100 Gems for max(10,000 Gold, 120 min idle Gold)), both fixed.</li>
 </ul>
@@ -655,7 +667,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <thead><tr><th>Offer ID</th><th>Offer (base price)</th><th>Pool and drop rules</th></tr></thead>
 <tbody>
 <tr><td><code>daily_owned_mask_shards</code></td><td>1 Owned Mask Shard<br><span class="note">(4,000 × ceil(chapter/2) Gold · 1/day, 2/day from Ch.6)</span></td><td>Weighted random over currently owned masks proportional to base summon rates (B 4.3750% : A 1.6667% : S 0.3214% : SS 0.0500%). SA2 MAX masks convert to 15/35/90/300 Soul Stones.</td></tr>
-<tr><td><code>daily_weapon_1</code></td><td>1 Sub-Weapon<br><span class="note">(2,000 × ceil(chapter/2) Gold)</span></td><td>Grade roll <strong>70.0000% B Common / 30.0000% A Rare</strong>; weapon type is uniform 1/13 (7.6923%) across all 13 sub-weapons.</td></tr>
+<tr><td><code>daily_weapon_1</code></td><td>1 Sub-Weapon<br><span class="note">(2,000 × ceil(chapter/2) Gold)</span></td><td>Grade roll <strong>70.0000% B Common / 30.0000% A Rare</strong>; weapon type is uniform 1/15 (6.6667%) across all 15 sub-weapons.</td></tr>
 <tr><td><code>daily_pet_shard_1</code></td><td>1 Owned Pet Shard<br><span class="note">(4,000 × chapter Gold · shared 2/day cap with Body)</span></td><td><strong>Grade-weighted random</strong> across owned pets proportional to base summon grade rates (requires at least 1 owned pet). Max 5-Star pets convert to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</td></tr>
 <tr><td><code>daily_body_shard_1</code></td><td>1 Owned Body Shard<br><span class="note">(4,000 × chapter Gold · shared 2/day cap with Pet)</span></td><td><strong>Grade-weighted random</strong> across owned bodies proportional to base summon grade rates (requires at least 1 owned body). Max 5-Star bodies convert to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</td></tr>
 </tbody></table>
@@ -666,11 +678,11 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <table>
 <thead><tr><th>Grade</th><th class="num">Entries</th><th class="num">Base rate</th><th class="num">10-pull S+ slot</th><th class="num">80-pull pity</th></tr></thead>
 <tbody>
-<tr><td>B Common</td><td class="num">42</td><td class="num">64.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr><td>A Rare</td><td class="num">45</td><td class="num">28.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr><td>S Epic</td><td class="num">41</td><td class="num">7.0000%</td><td class="num">99.0000%</td><td class="num">0.0000%</td></tr>
-<tr><td>SS Legendary</td><td class="num">34</td><td class="num">1.0000%</td><td class="num">1.0000%</td><td class="num">100.0000%</td></tr>
-<tr><th>Total</th><th class="num">162</th><th class="num">100.0000%</th><th class="num">100.0000%</th><th class="num">100.0000%</th></tr>
+<tr><td>B Common</td><td class="num">44</td><td class="num">64.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>A Rare</td><td class="num">48</td><td class="num">28.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>S Epic</td><td class="num">46</td><td class="num">7.0000%</td><td class="num">99.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>SS Legendary</td><td class="num">36</td><td class="num">1.0000%</td><td class="num">1.0000%</td><td class="num">100.0000%</td></tr>
+<tr><th>Total</th><th class="num">174</th><th class="num">100.0000%</th><th class="num">100.0000%</th><th class="num">100.0000%</th></tr>
 </tbody></table>
 <h3>7-2. Grand Summon category rates by grade</h3>
 <p class="note">Category weights within each grade sum to 100.0000%, and Pets, Cloaks, Sub-Weapons, and Masks draw uniformly (1/N) within each grade pool. All 13 Sub-Weapons appear uniformly across all 4 grades.</p>
@@ -682,22 +694,22 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr><td>B Common</td><td>Sweep Tickets</td><td class="num">10%</td><td class="num">1</td><td class="num">6.4000%</td><td class="num">6.4000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>B Common</td><td>Pets</td><td class="num">15%</td><td class="num">8</td><td class="num">9.6000%</td><td class="num">1.2000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>B Common</td><td>Cloaks</td><td class="num">10%</td><td class="num">2</td><td class="num">6.4000%</td><td class="num">3.2000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr><td>B Common</td><td>Sub-Weapons</td><td class="num">15%</td><td class="num">13</td><td class="num">9.6000%</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>B Common</td><td>Sub-Weapons</td><td class="num">15%</td><td class="num">15</td><td class="num">9.6000%</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>B Common</td><td>Masks</td><td class="num">10%</td><td class="num">16</td><td class="num">6.4000%</td><td class="num">0.4000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>A Rare</td><td>Soul Stones</td><td class="num">25%</td><td class="num">1</td><td class="num">7.0000%</td><td class="num">7.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>A Rare</td><td>Sweep Tickets</td><td class="num">10%</td><td class="num">1</td><td class="num">2.8000%</td><td class="num">2.8000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr><td>A Rare</td><td>Pets</td><td class="num">20%</td><td class="num">11</td><td class="num">5.6000%</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>A Rare</td><td>Pets</td><td class="num">20%</td><td class="num">12</td><td class="num">5.6000%</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>A Rare</td><td>Cloaks</td><td class="num">15%</td><td class="num">4</td><td class="num">4.2000%</td><td class="num">1.0500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr><td>A Rare</td><td>Sub-Weapons</td><td class="num">15%</td><td class="num">13</td><td class="num">4.2000%</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>A Rare</td><td>Sub-Weapons</td><td class="num">15%</td><td class="num">15</td><td class="num">4.2000%</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>A Rare</td><td>Masks</td><td class="num">15%</td><td class="num">15</td><td class="num">4.2000%</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr><td>S Epic</td><td>Soul Stones</td><td class="num">20%</td><td class="num">1</td><td class="num">1.4000%</td><td class="num">1.4000%</td><td class="num">19.8000%</td><td class="num">0.0000%</td></tr>
-<tr><td>S Epic</td><td>Pets</td><td class="num">25%</td><td class="num">11</td><td class="num">1.7500%</td><td class="num">0.1591%</td><td class="num">24.7500%</td><td class="num">0.0000%</td></tr>
-<tr><td>S Epic</td><td>Cloaks</td><td class="num">20%</td><td class="num">2</td><td class="num">1.4000%</td><td class="num">0.7000%</td><td class="num">19.8000%</td><td class="num">0.0000%</td></tr>
-<tr><td>S Epic</td><td>Sub-Weapons</td><td class="num">20%</td><td class="num">13</td><td class="num">1.4000%</td><td class="num">0.1077%</td><td class="num">19.8000%</td><td class="num">0.0000%</td></tr>
+<tr><td>S Epic</td><td>Pets</td><td class="num">25%</td><td class="num">12</td><td class="num">1.7500%</td><td class="num">0.1458%</td><td class="num">24.7500%</td><td class="num">0.0000%</td></tr>
+<tr><td>S Epic</td><td>Cloaks</td><td class="num">20%</td><td class="num">4</td><td class="num">1.4000%</td><td class="num">0.3500%</td><td class="num">19.8000%</td><td class="num">0.0000%</td></tr>
+<tr><td>S Epic</td><td>Sub-Weapons</td><td class="num">20%</td><td class="num">15</td><td class="num">1.4000%</td><td class="num">0.0933%</td><td class="num">19.8000%</td><td class="num">0.0000%</td></tr>
 <tr><td>S Epic</td><td>Masks</td><td class="num">15%</td><td class="num">14</td><td class="num">1.0500%</td><td class="num">0.0750%</td><td class="num">14.8500%</td><td class="num">0.0000%</td></tr>
 <tr><td>SS Legendary</td><td>Pets</td><td class="num">35%</td><td class="num">6</td><td class="num">0.3500%</td><td class="num">0.0583%</td><td class="num">0.3500%</td><td class="num">35.0000%</td></tr>
 <tr><td>SS Legendary</td><td>Cloaks</td><td class="num">25%</td><td class="num">5</td><td class="num">0.2500%</td><td class="num">0.0500%</td><td class="num">0.2500%</td><td class="num">25.0000%</td></tr>
-<tr><td>SS Legendary</td><td>Sub-Weapons</td><td class="num">25%</td><td class="num">13</td><td class="num">0.2500%</td><td class="num">0.0192%</td><td class="num">0.2500%</td><td class="num">25.0000%</td></tr>
+<tr><td>SS Legendary</td><td>Sub-Weapons</td><td class="num">25%</td><td class="num">15</td><td class="num">0.2500%</td><td class="num">0.0167%</td><td class="num">0.2500%</td><td class="num">25.0000%</td></tr>
 <tr><td>SS Legendary</td><td>Masks</td><td class="num">15%</td><td class="num">10</td><td class="num">0.1500%</td><td class="num">0.0150%</td><td class="num">0.1500%</td><td class="num">15.0000%</td></tr>
 </tbody></table>
 <p class="note">Total base rate by category across all grades: Soul Stones 24.4000% · Gold 9.6000% · Sweep Tickets 9.2000% · Pets 17.3000% · Cloaks 12.2500% · Sub-Weapons 15.4500% · Masks 11.8000% (total 100.0000%).</p>
@@ -715,7 +727,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr><td>79 formula cap (EffectiveGradeRates)</td><td class="num">29.9130%</td><td class="num">13.0870%</td><td class="num">7.0000%</td><td class="num">50.0000%</td><td class="num">100.0000%</td></tr>
 <tr class="pick"><td>Pull 80 after 79 misses (hard pity)</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">100.0000%</td><td class="num">100.0000%</td></tr>
 </tbody></table>
-<h3>7-4. Grand Summon individual item rates (162 entries)</h3>
+<h3>7-4. Grand Summon individual item rates (174 entries)</h3>
 <table>
 <thead><tr><th>Grade</th><th>Category</th><th>Item</th><th class="num">Base rate</th><th class="num">10-pull S+ slot</th><th class="num">80-pull pity</th></tr></thead>
 <tbody>
@@ -732,19 +744,21 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr data-mixed-item-id-en="Pet:Common:silver_compass"><td>B Common</td><td>Pets</td><td>Silver Compass</td><td class="num">1.2000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Body:Common:body_rag"><td>B Common</td><td>Cloaks</td><td>Tattered Cloak</td><td class="num">3.2000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Body:Common:body_noble"><td>B Common</td><td>Cloaks</td><td>Noble Coat</td><td class="num">3.2000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Common:bell"><td>B Common</td><td>Sub-Weapons</td><td>Spirit Bell</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Common:talisman"><td>B Common</td><td>Sub-Weapons</td><td>Rune Card</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Common:coin_dart"><td>B Common</td><td>Sub-Weapons</td><td>Coin Disc</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Common:gourd"><td>B Common</td><td>Sub-Weapons</td><td>Potion Flask</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Common:ink_brush"><td>B Common</td><td>Sub-Weapons</td><td>Quill</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Common:rope"><td>B Common</td><td>Sub-Weapons</td><td>Chain</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Common:fan"><td>B Common</td><td>Sub-Weapons</td><td>Feather Fan</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Common:drum"><td>B Common</td><td>Sub-Weapons</td><td>Drum</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Common:censer"><td>B Common</td><td>Sub-Weapons</td><td>Bronze Censer</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Common:silver_bell"><td>B Common</td><td>Sub-Weapons</td><td>Silver Ritual Bell</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Common:spear_head"><td>B Common</td><td>Sub-Weapons</td><td>Spearhead</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Common:mirror"><td>B Common</td><td>Sub-Weapons</td><td>Bronze Mirror</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Common:sky_golden_bell"><td>B Common</td><td>Sub-Weapons</td><td>Celestial Golden Bell</td><td class="num">0.7385%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:bell"><td>B Common</td><td>Sub-Weapons</td><td>Spirit Bell</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:talisman"><td>B Common</td><td>Sub-Weapons</td><td>Rune Card</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:coin_dart"><td>B Common</td><td>Sub-Weapons</td><td>Coin Disc</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:gourd"><td>B Common</td><td>Sub-Weapons</td><td>Potion Flask</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:ink_brush"><td>B Common</td><td>Sub-Weapons</td><td>Quill</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:rope"><td>B Common</td><td>Sub-Weapons</td><td>Chain</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:fan"><td>B Common</td><td>Sub-Weapons</td><td>Feather Fan</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:drum"><td>B Common</td><td>Sub-Weapons</td><td>Drum</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:censer"><td>B Common</td><td>Sub-Weapons</td><td>Bronze Censer</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:silver_bell"><td>B Common</td><td>Sub-Weapons</td><td>Silver Ritual Bell</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:spear_head"><td>B Common</td><td>Sub-Weapons</td><td>Spearhead</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:mirror"><td>B Common</td><td>Sub-Weapons</td><td>Bronze Mirror</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:sky_golden_bell"><td>B Common</td><td>Sub-Weapons</td><td>Celestial Golden Bell</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:wind_chime_bell"><td>B Common</td><td>Sub-Weapons</td><td>Twin Wind Chime</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Common:jade_flute"><td>B Common</td><td>Sub-Weapons</td><td>Jade Flute</td><td class="num">0.6400%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Mask:Common:hahoe"><td>B Common</td><td>Masks</td><td>Hahoe Noble Mask</td><td class="num">0.4000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Mask:Common:kitsune"><td>B Common</td><td>Masks</td><td>Fox Mask</td><td class="num">0.4000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Mask:Common:hyottoko"><td>B Common</td><td>Masks</td><td>Hyottoko Mask</td><td class="num">0.4000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
@@ -763,34 +777,37 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr data-mixed-item-id-en="Mask:Common:humbaba"><td>B Common</td><td>Masks</td><td>Humbaba Clay Mask</td><td class="num">0.4000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="SoulStone:Rare:soul_stone_250"><td>A Rare</td><td>Soul Stones</td><td>250 Soul Stones</td><td class="num">7.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="SweepTicket:Rare:sweep_ticket_2"><td>A Rare</td><td>Sweep Tickets</td><td>2 Sweep Tickets</td><td class="num">2.8000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Rare:ghost_cat"><td>A Rare</td><td>Pets</td><td>Black Cat</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Rare:deer_spirit"><td>A Rare</td><td>Pets</td><td>Deer Spirit</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Rare:snake"><td>A Rare</td><td>Pets</td><td>Serpent</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Rare:rabbit_moon"><td>A Rare</td><td>Pets</td><td>Moon Rabbit</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Rare:terra_armadillo"><td>A Rare</td><td>Pets</td><td>Terra Armadillo</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Rare:ink_octopus"><td>A Rare</td><td>Pets</td><td>Ink Octopus</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Rare:tide_manta"><td>A Rare</td><td>Pets</td><td>Tide Manta</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Rare:aegis_tome"><td>A Rare</td><td>Pets</td><td>Aegis Tome</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Rare:jade_peacock"><td>A Rare</td><td>Pets</td><td>Jade Peacock</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Rare:myth_baku"><td>A Rare</td><td>Pets</td><td>Spirit Baku</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Rare:myth_sun_serpent"><td>A Rare</td><td>Pets</td><td>Plumed Sun Serpent</td><td class="num">0.5091%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Rare:ghost_cat"><td>A Rare</td><td>Pets</td><td>Black Cat</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Rare:deer_spirit"><td>A Rare</td><td>Pets</td><td>Deer Spirit</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Rare:snake"><td>A Rare</td><td>Pets</td><td>Serpent</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Rare:rabbit_moon"><td>A Rare</td><td>Pets</td><td>Moon Rabbit</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Rare:terra_armadillo"><td>A Rare</td><td>Pets</td><td>Terra Armadillo</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Rare:ink_octopus"><td>A Rare</td><td>Pets</td><td>Ink Octopus</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Rare:tide_manta"><td>A Rare</td><td>Pets</td><td>Tide Manta</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Rare:aegis_tome"><td>A Rare</td><td>Pets</td><td>Aegis Tome</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Rare:jade_peacock"><td>A Rare</td><td>Pets</td><td>Jade Peacock</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Rare:obsidian_hummingbird"><td>A Rare</td><td>Pets</td><td>Obsidian Hummingbird</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Rare:myth_baku"><td>A Rare</td><td>Pets</td><td>Spirit Baku</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Rare:myth_sun_serpent"><td>A Rare</td><td>Pets</td><td>Plumed Sun Serpent</td><td class="num">0.4667%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Body:Rare:body_guard"><td>A Rare</td><td>Cloaks</td><td>Guard Vest</td><td class="num">1.0500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Body:Rare:body_monk"><td>A Rare</td><td>Cloaks</td><td>Pilgrim Robe</td><td class="num">1.0500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Body:Rare:body_sangun"><td>A Rare</td><td>Cloaks</td><td>Mountain Lord Armor</td><td class="num">1.0500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Body:Rare:body_starcloak"><td>A Rare</td><td>Cloaks</td><td>Starlight Cloak</td><td class="num">1.0500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Rare:bell"><td>A Rare</td><td>Sub-Weapons</td><td>Spirit Bell</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Rare:talisman"><td>A Rare</td><td>Sub-Weapons</td><td>Rune Card</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Rare:coin_dart"><td>A Rare</td><td>Sub-Weapons</td><td>Coin Disc</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Rare:gourd"><td>A Rare</td><td>Sub-Weapons</td><td>Potion Flask</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Rare:ink_brush"><td>A Rare</td><td>Sub-Weapons</td><td>Quill</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Rare:rope"><td>A Rare</td><td>Sub-Weapons</td><td>Chain</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Rare:fan"><td>A Rare</td><td>Sub-Weapons</td><td>Feather Fan</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Rare:drum"><td>A Rare</td><td>Sub-Weapons</td><td>Drum</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Rare:censer"><td>A Rare</td><td>Sub-Weapons</td><td>Bronze Censer</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Rare:silver_bell"><td>A Rare</td><td>Sub-Weapons</td><td>Silver Ritual Bell</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Rare:spear_head"><td>A Rare</td><td>Sub-Weapons</td><td>Spearhead</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Rare:mirror"><td>A Rare</td><td>Sub-Weapons</td><td>Bronze Mirror</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Rare:sky_golden_bell"><td>A Rare</td><td>Sub-Weapons</td><td>Celestial Golden Bell</td><td class="num">0.3231%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:bell"><td>A Rare</td><td>Sub-Weapons</td><td>Spirit Bell</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:talisman"><td>A Rare</td><td>Sub-Weapons</td><td>Rune Card</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:coin_dart"><td>A Rare</td><td>Sub-Weapons</td><td>Coin Disc</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:gourd"><td>A Rare</td><td>Sub-Weapons</td><td>Potion Flask</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:ink_brush"><td>A Rare</td><td>Sub-Weapons</td><td>Quill</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:rope"><td>A Rare</td><td>Sub-Weapons</td><td>Chain</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:fan"><td>A Rare</td><td>Sub-Weapons</td><td>Feather Fan</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:drum"><td>A Rare</td><td>Sub-Weapons</td><td>Drum</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:censer"><td>A Rare</td><td>Sub-Weapons</td><td>Bronze Censer</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:silver_bell"><td>A Rare</td><td>Sub-Weapons</td><td>Silver Ritual Bell</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:spear_head"><td>A Rare</td><td>Sub-Weapons</td><td>Spearhead</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:mirror"><td>A Rare</td><td>Sub-Weapons</td><td>Bronze Mirror</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:sky_golden_bell"><td>A Rare</td><td>Sub-Weapons</td><td>Celestial Golden Bell</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:wind_chime_bell"><td>A Rare</td><td>Sub-Weapons</td><td>Twin Wind Chime</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Rare:jade_flute"><td>A Rare</td><td>Sub-Weapons</td><td>Jade Flute</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Mask:Rare:jingju"><td>A Rare</td><td>Masks</td><td>Opera Face</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Mask:Rare:chwibari"><td>A Rare</td><td>Masks</td><td>Bongsan Chwibari</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Mask:Rare:cheoyong"><td>A Rare</td><td>Masks</td><td>Silla Cheoyong Mask</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
@@ -807,32 +824,37 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr data-mixed-item-id-en="Mask:Rare:comedy"><td>A Rare</td><td>Masks</td><td>Comedy Mask</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Mask:Rare:hippika"><td>A Rare</td><td>Masks</td><td>Roman Cavalry Mask</td><td class="num">0.2800%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="SoulStone:Epic:soul_stone_500"><td>S Epic</td><td>Soul Stones</td><td>500 Soul Stones</td><td class="num">1.4000%</td><td class="num">19.8000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Epic:crow"><td>S Epic</td><td>Pets</td><td>Crow</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Epic:toad"><td>S Epic</td><td>Pets</td><td>Giant Toad</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Epic:tiger_cub"><td>S Epic</td><td>Pets</td><td>Tiger Cub</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Epic:slate_rhino"><td>S Epic</td><td>Pets</td><td>Slate Rhino</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Epic:cinder_hermit"><td>S Epic</td><td>Pets</td><td>Cinder Hermit</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Epic:amber_lyre"><td>S Epic</td><td>Pets</td><td>Amber Lyre</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Epic:brass_sundial"><td>S Epic</td><td>Pets</td><td>Brass Sundial</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Epic:myth_haetae"><td>S Epic</td><td>Pets</td><td>Haetae</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Epic:myth_naga"><td>S Epic</td><td>Pets</td><td>Golden Naga</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Epic:myth_pegasus"><td>S Epic</td><td>Pets</td><td>Sky Pegasus</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Pet:Epic:myth_fenrir"><td>S Epic</td><td>Pets</td><td>Frost Fenrir</td><td class="num">0.1591%</td><td class="num">2.2500%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Body:Epic:body_shaman"><td>S Epic</td><td>Cloaks</td><td>Shaman Garb</td><td class="num">0.7000%</td><td class="num">9.9000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Body:Epic:body_ghostking"><td>S Epic</td><td>Cloaks</td><td>Wraith King Coat</td><td class="num">0.7000%</td><td class="num">9.9000%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Epic:bell"><td>S Epic</td><td>Sub-Weapons</td><td>Spirit Bell</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Epic:talisman"><td>S Epic</td><td>Sub-Weapons</td><td>Rune Card</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Epic:coin_dart"><td>S Epic</td><td>Sub-Weapons</td><td>Coin Disc</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Epic:gourd"><td>S Epic</td><td>Sub-Weapons</td><td>Potion Flask</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Epic:ink_brush"><td>S Epic</td><td>Sub-Weapons</td><td>Quill</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Epic:rope"><td>S Epic</td><td>Sub-Weapons</td><td>Chain</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Epic:fan"><td>S Epic</td><td>Sub-Weapons</td><td>Feather Fan</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Epic:drum"><td>S Epic</td><td>Sub-Weapons</td><td>Drum</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Epic:censer"><td>S Epic</td><td>Sub-Weapons</td><td>Bronze Censer</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Epic:silver_bell"><td>S Epic</td><td>Sub-Weapons</td><td>Silver Ritual Bell</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Epic:spear_head"><td>S Epic</td><td>Sub-Weapons</td><td>Spearhead</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Epic:mirror"><td>S Epic</td><td>Sub-Weapons</td><td>Bronze Mirror</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Epic:sky_golden_bell"><td>S Epic</td><td>Sub-Weapons</td><td>Celestial Golden Bell</td><td class="num">0.1077%</td><td class="num">1.5231%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Epic:crow"><td>S Epic</td><td>Pets</td><td>Crow</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Epic:toad"><td>S Epic</td><td>Pets</td><td>Giant Toad</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Epic:tiger_cub"><td>S Epic</td><td>Pets</td><td>Tiger Cub</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Epic:slate_rhino"><td>S Epic</td><td>Pets</td><td>Slate Rhino</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Epic:cinder_hermit"><td>S Epic</td><td>Pets</td><td>Cinder Hermit</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Epic:amber_lyre"><td>S Epic</td><td>Pets</td><td>Amber Lyre</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Epic:brass_sundial"><td>S Epic</td><td>Pets</td><td>Brass Sundial</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Epic:alpine_ibex"><td>S Epic</td><td>Pets</td><td>Alpine Ibex</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Epic:myth_haetae"><td>S Epic</td><td>Pets</td><td>Haetae</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Epic:myth_naga"><td>S Epic</td><td>Pets</td><td>Golden Naga</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Epic:myth_pegasus"><td>S Epic</td><td>Pets</td><td>Sky Pegasus</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Pet:Epic:myth_fenrir"><td>S Epic</td><td>Pets</td><td>Frost Fenrir</td><td class="num">0.1458%</td><td class="num">2.0625%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Body:Epic:body_shaman"><td>S Epic</td><td>Cloaks</td><td>Shaman Garb</td><td class="num">0.3500%</td><td class="num">4.9500%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Body:Epic:body_ghostking"><td>S Epic</td><td>Cloaks</td><td>Wraith King Coat</td><td class="num">0.3500%</td><td class="num">4.9500%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Body:Epic:body_cloud_cloak"><td>S Epic</td><td>Cloaks</td><td>Cloud Robe Cloak</td><td class="num">0.3500%</td><td class="num">4.9500%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Body:Epic:body_astral"><td>S Epic</td><td>Cloaks</td><td>Astral Vestment</td><td class="num">0.3500%</td><td class="num">4.9500%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:bell"><td>S Epic</td><td>Sub-Weapons</td><td>Spirit Bell</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:talisman"><td>S Epic</td><td>Sub-Weapons</td><td>Rune Card</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:coin_dart"><td>S Epic</td><td>Sub-Weapons</td><td>Coin Disc</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:gourd"><td>S Epic</td><td>Sub-Weapons</td><td>Potion Flask</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:ink_brush"><td>S Epic</td><td>Sub-Weapons</td><td>Quill</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:rope"><td>S Epic</td><td>Sub-Weapons</td><td>Chain</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:fan"><td>S Epic</td><td>Sub-Weapons</td><td>Feather Fan</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:drum"><td>S Epic</td><td>Sub-Weapons</td><td>Drum</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:censer"><td>S Epic</td><td>Sub-Weapons</td><td>Bronze Censer</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:silver_bell"><td>S Epic</td><td>Sub-Weapons</td><td>Silver Ritual Bell</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:spear_head"><td>S Epic</td><td>Sub-Weapons</td><td>Spearhead</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:mirror"><td>S Epic</td><td>Sub-Weapons</td><td>Bronze Mirror</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:sky_golden_bell"><td>S Epic</td><td>Sub-Weapons</td><td>Celestial Golden Bell</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:wind_chime_bell"><td>S Epic</td><td>Sub-Weapons</td><td>Twin Wind Chime</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Epic:jade_flute"><td>S Epic</td><td>Sub-Weapons</td><td>Jade Flute</td><td class="num">0.0933%</td><td class="num">1.3200%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Mask:Epic:liondance"><td>S Epic</td><td>Masks</td><td>Lion Dance Head</td><td class="num">0.0750%</td><td class="num">1.0607%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Mask:Epic:nuo"><td>S Epic</td><td>Masks</td><td>Guizhou Nuo Mask</td><td class="num">0.0750%</td><td class="num">1.0607%</td><td class="num">0.0000%</td></tr>
 <tr data-mixed-item-id-en="Mask:Epic:raksha"><td>S Epic</td><td>Masks</td><td>Raksha</td><td class="num">0.0750%</td><td class="num">1.0607%</td><td class="num">0.0000%</td></tr>
@@ -858,19 +880,21 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr data-mixed-item-id-en="Body:Legendary:body_thunder_coat"><td>SS Legendary</td><td>Cloaks</td><td>Thunder Coat</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">5.0000%</td></tr>
 <tr data-mixed-item-id-en="Body:Legendary:body_moon_robe"><td>SS Legendary</td><td>Cloaks</td><td>Moonlight Robe</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">5.0000%</td></tr>
 <tr data-mixed-item-id-en="Body:Legendary:body_sunmoon_cloak"><td>SS Legendary</td><td>Cloaks</td><td>Sun-Moon Mantle</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">5.0000%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Legendary:bell"><td>SS Legendary</td><td>Sub-Weapons</td><td>Spirit Bell</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Legendary:talisman"><td>SS Legendary</td><td>Sub-Weapons</td><td>Rune Card</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Legendary:coin_dart"><td>SS Legendary</td><td>Sub-Weapons</td><td>Coin Disc</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Legendary:gourd"><td>SS Legendary</td><td>Sub-Weapons</td><td>Potion Flask</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Legendary:ink_brush"><td>SS Legendary</td><td>Sub-Weapons</td><td>Quill</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Legendary:rope"><td>SS Legendary</td><td>Sub-Weapons</td><td>Chain</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Legendary:fan"><td>SS Legendary</td><td>Sub-Weapons</td><td>Feather Fan</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Legendary:drum"><td>SS Legendary</td><td>Sub-Weapons</td><td>Drum</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Legendary:censer"><td>SS Legendary</td><td>Sub-Weapons</td><td>Bronze Censer</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Legendary:silver_bell"><td>SS Legendary</td><td>Sub-Weapons</td><td>Silver Ritual Bell</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Legendary:spear_head"><td>SS Legendary</td><td>Sub-Weapons</td><td>Spearhead</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Legendary:mirror"><td>SS Legendary</td><td>Sub-Weapons</td><td>Bronze Mirror</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
-<tr data-mixed-item-id-en="Weapon:Legendary:sky_golden_bell"><td>SS Legendary</td><td>Sub-Weapons</td><td>Celestial Golden Bell</td><td class="num">0.0192%</td><td class="num">0.0192%</td><td class="num">1.9231%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:bell"><td>SS Legendary</td><td>Sub-Weapons</td><td>Spirit Bell</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:talisman"><td>SS Legendary</td><td>Sub-Weapons</td><td>Rune Card</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:coin_dart"><td>SS Legendary</td><td>Sub-Weapons</td><td>Coin Disc</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:gourd"><td>SS Legendary</td><td>Sub-Weapons</td><td>Potion Flask</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:ink_brush"><td>SS Legendary</td><td>Sub-Weapons</td><td>Quill</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:rope"><td>SS Legendary</td><td>Sub-Weapons</td><td>Chain</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:fan"><td>SS Legendary</td><td>Sub-Weapons</td><td>Feather Fan</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:drum"><td>SS Legendary</td><td>Sub-Weapons</td><td>Drum</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:censer"><td>SS Legendary</td><td>Sub-Weapons</td><td>Bronze Censer</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:silver_bell"><td>SS Legendary</td><td>Sub-Weapons</td><td>Silver Ritual Bell</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:spear_head"><td>SS Legendary</td><td>Sub-Weapons</td><td>Spearhead</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:mirror"><td>SS Legendary</td><td>Sub-Weapons</td><td>Bronze Mirror</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:sky_golden_bell"><td>SS Legendary</td><td>Sub-Weapons</td><td>Celestial Golden Bell</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:wind_chime_bell"><td>SS Legendary</td><td>Sub-Weapons</td><td>Twin Wind Chime</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
+<tr data-mixed-item-id-en="Weapon:Legendary:jade_flute"><td>SS Legendary</td><td>Sub-Weapons</td><td>Jade Flute</td><td class="num">0.0167%</td><td class="num">0.0167%</td><td class="num">1.6667%</td></tr>
 <tr data-mixed-item-id-en="Mask:Legendary:tengu"><td>SS Legendary</td><td>Masks</td><td>Daitengu Mask</td><td class="num">0.0150%</td><td class="num">0.0150%</td><td class="num">1.5000%</td></tr>
 <tr data-mixed-item-id-en="Mask:Legendary:baekho"><td>SS Legendary</td><td>Masks</td><td>Baekdu White Tiger</td><td class="num">0.0150%</td><td class="num">0.0150%</td><td class="num">1.5000%</td></tr>
 <tr data-mixed-item-id-en="Mask:Legendary:chhau"><td>SS Legendary</td><td>Masks</td><td>Purulia Chhau Mask</td><td class="num">0.0150%</td><td class="num">0.0150%</td><td class="num">1.5000%</td></tr>
