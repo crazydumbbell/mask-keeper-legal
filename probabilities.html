@@ -12,17 +12,17 @@ h1{font-size:1.5em}h2{font-size:1.15em;margin-top:2em}h3{font-size:1.02em;margin
 table{width:100%;border-collapse:collapse;margin:1em 0;font-size:0.93em}
 th,td{border:1px solid #ddd;padding:7px 9px;text-align:left}
 th{background:#f6f6f6}.num{text-align:right;font-variant-numeric:tabular-nums}
-.note{color:#555;font-size:0.92em}.pick{background:#fff8e6;font-weight:600}
+.note{color:#555;font-size:0.92em}.pick{background:#fff8e6;font-weight:600}.epic-pick{background:#9e380c;color:#ebe3d3;font-weight:600}
 .en{border-top:1px solid #ddd;margin-top:3em;padding-top:1em}
 ul{padding-left:1.3em}li{margin:0.35em 0}
 </style>
 </head>
 <body>
 <h1>가면 키우기 확률형 아이템 안내</h1>
-<p class="note">대상 패키지: com.exchip.maskidle · 버전: 1.4.8 (1.4.4 이후 동일) · 시행일: 2026년 12월 22일 · 생성 기준: GachaRates.BuildTable() / Gacha.cs / GachaExtRules.cs / MixedGachaRules.cs / MixedGachaRates.cs / ShopCatalog.cs / ShopDaily.cs (게임 안 확률 팝업 및 실제 추첨과 동일 상수·함수 사용)</p>
+<p class="note">대상 패키지: com.exchip.maskidle · 버전: 1.4.9 (S 영웅 위시리스트 20% 픽업 반영) · 시행일: 2026년 12월 28일 · 생성 기준: GachaRates.BuildTable() / Gacha.cs / GachaExtRules.cs / MixedGachaRules.cs / MixedGachaRates.cs / ShopCatalog.cs / ShopDaily.cs (게임 안 확률 팝업 및 실제 추첨과 동일 상수·함수 사용)</p>
 
 <h2>1. 가면 뽑기 등급별 기본 확률</h2>
-<p>보석(1회 300, 10회 2,700) 또는 하루 2회 무료 보상형 광고로 가면 55종 중 하나를 뽑습니다. 모든 표기 확률은 소수점 다섯째 자리에서 반올림한 값입니다. 등급 내 균등(1/N)은 주간 지역 픽업과 지정 전설 픽업이 모두 비활성인 기본 상태 기준이며, 라이브 주간 지역 픽업 적용 시 B/A/S 등급은 2-2절의 1.8× 가중 확률을 따릅니다.</p>
+<p>보석(1회 300, 10회 2,700) 또는 하루 2회 무료 보상형 광고로 가면 55종 중 하나를 뽑습니다. 모든 표기 확률은 소수점 다섯째 자리에서 반올림한 값입니다. 등급 내 균등(1/N)은 주간 지역 픽업과 지정 픽업(SS/S 위시리스트)이 모두 비활성인 기본 상태 기준이며, 라이브 주간 지역 픽업 적용 시 B/A/S 등급은 2-3절의 1.8× 가중 확률을 따릅니다(S 영웅 위시리스트 병행 시 2-2절 기준).</p>
 <table>
 <thead><tr><th>등급</th><th class="num">종류</th><th class="num">등급 확률</th><th class="num">개별 1종 확률 (기본 균등)</th></tr></thead>
 <tbody>
@@ -112,8 +112,39 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr><th>SS 합계</th><th>10종</th><th class="num">0.5000%</th><th class="num">0.5000%</th><th class="num">100.0000%</th></tr>
 </tbody></table>
 
-<h2>2-2. 주간 지역 픽업 (B/A/S 등급 내 1.8× 가중치)</h2>
-<p>매주 5개 지역(동아시아 · 남아시아 · 유럽 · 아메리카 · 고대)이 ISO 주차 기준(<code>weekIndex % 5</code>)으로 순환하며 해당 주 픽업 지역에 속한 B/A/S 등급 가면에 <strong>1.8× 가중치</strong>를 부여합니다. 등급 합계 확률과 SS 전설 확률(균등 또는 위시리스트 50%/100%)은 변하지 않습니다.</p>
+<h2>2-2. 지정 영웅 픽업(S 위시리스트) 적용 시 S 영웅 확률</h2>
+<p>뽑기 탭 위시리스트 시트의 <strong>S 영웅</strong> 탭에서 S(영웅) 가면 1종을 지정하면 등급 합계 확률(기본 S 4.5000% · 10회 S+ 보장 S 99.5000%)은 변하지 않습니다. 지정 1종은 주간 지역 픽업 여부와 관계없이 등급 내 비중 <strong>20%</strong>(기본 0.9000% · 10회 S+ 19.9000%)로 고정하며, 나머지 13종이 <strong>80%</strong> 비중을 주간 지역 픽업 가중치(1.8× vs 1.0×) 비율대로 나눠 가집니다. 주간 픽업 미적용 시 나머지 13종은 각 기본 0.2769% · 10회 S+ 6.1231%입니다. 아래는 첫 영웅 가면을 지정한 예시입니다.</p>
+<table>
+<thead><tr><th>구분</th><th>예시 가면</th><th class="num">등급 내 비중</th><th class="num">기본 확률</th><th class="num">10회 S+ 보장 시</th></tr></thead>
+<tbody>
+<tr data-epic-wish-mask-id="liondance" class="epic-pick"><td>지정 영웅 (1종)</td><td>사자춤 머리</td><td class="num">20.0000%</td><td class="num">0.9000%</td><td class="num">19.9000%</td></tr>
+<tr data-epic-wish-mask-id="nuo"><td>비지정 영웅</td><td>나희 목각 가면</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id="raksha"><td>비지정 영웅</td><td>락샤</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id="pecha"><td>비지정 영웅</td><td>벵골 부엉이 가면</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id="rangda_ward"><td>비지정 영웅</td><td>발리 바롱 수호탈</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id="krampus"><td>비지정 영웅</td><td>크람푸스</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id="mamuthone"><td>비지정 영웅</td><td>사르데냐 마무토네</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id="fjord_glacier"><td>비지정 영웅</td><td>피오르드 빙하탈</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id="diablada"><td>비지정 영웅</td><td>디아블라다</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id="ayahuma"><td>비지정 영웅</td><td>아야 우마 가면</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id="amazon_dart"><td>비지정 영웅</td><td>아마존 독개구리탈</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id="phoenicia"><td>비지정 영웅</td><td>페니키아 유리 가면</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id="agamemnon"><td>비지정 영웅</td><td>미케네 황금 가면</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id="silk_automaton"><td>비지정 영웅</td><td>사마르칸트 태엽탈</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr><th>S 합계</th><th>14종</th><th class="num">100.0000%</th><th class="num">4.5000%</th><th class="num">99.5000%</th></tr>
+</tbody></table>
+<p class="note">주간 지역 1.8× 픽업과 S 위시리스트 동시 활성 시 조합별 배분 (지정 1종 20% 고정, 나머지 13종 80%를 <code>1.8× / 1.0×</code> 비례 배분):</p>
+<table>
+<thead><tr><th>조합</th><th class="num">잔여 픽업 수</th><th class="num">가중합</th><th class="num">지정 1종 (비중 / 기본 / 10회 S+)</th><th class="num">나머지 픽업 (비중 / 기본 / 10회 S+)</th><th class="num">나머지 비픽업 (비중 / 기본 / 10회 S+)</th></tr></thead>
+<tbody>
+<tr><td>동아시아 주간 · 지정 ∈ 동아시아</td><td class="num">1</td><td class="num">13.8</td><td class="num">20.0000% / 0.9000% / 19.9000%</td><td class="num">10.4348% / 0.4696% / 10.3826%</td><td class="num">5.7971% / 0.2609% / 5.7681%</td></tr>
+<tr><td>동아시아 주간 · 지정 ∉ 동아시아</td><td class="num">2</td><td class="num">14.6</td><td class="num">20.0000% / 0.9000% / 19.9000%</td><td class="num">9.8630% / 0.4438% / 9.8137%</td><td class="num">5.4795% / 0.2466% / 5.4521%</td></tr>
+<tr><td>타 4개 지역 주간 · 지정 ∈ 픽업</td><td class="num">2</td><td class="num">14.6</td><td class="num">20.0000% / 0.9000% / 19.9000%</td><td class="num">9.8630% / 0.4438% / 9.8137%</td><td class="num">5.4795% / 0.2466% / 5.4521%</td></tr>
+<tr><td>타 4개 지역 주간 · 지정 ∉ 픽업</td><td class="num">3</td><td class="num">15.4</td><td class="num">20.0000% / 0.9000% / 19.9000%</td><td class="num">9.3506% / 0.4208% / 9.3039%</td><td class="num">5.1948% / 0.2338% / 5.1688%</td></tr>
+</tbody></table>
+
+<h2>2-3. 주간 지역 픽업 (B/A/S 등급 내 1.8× 가중치)</h2>
+<p>매주 5개 지역(동아시아 · 남아시아 · 유럽 · 아메리카 · 고대)이 ISO 주차 기준(<code>weekIndex % 5</code>)으로 순환하며 해당 주 픽업 지역에 속한 B/A/S 등급 가면에 <strong>1.8× 가중치</strong>를 부여합니다. 등급 합계 확률과 SS 전설 확률(균등 또는 위시리스트 50%/100%)은 변하지 않으며, S 영웅 위시리스트를 지정하면 2-2절대로 지정 1종 20% 고정·나머지 13종 80%를 주간 1.8× 비율로 배분합니다.</p>
 <p class="note">등급 내 개별 비중 공식: 픽업 지역 가면 = <code>1.8 / (1.8 × k + (N - k))</code> = <code>1.8 / (N + 0.8k)</code>, 비픽업 가면 = <code>1.0 / (N + 0.8k)</code> (N = 등급 총 가면 수, k = 해당 주 픽업 지역 가면 수). 기본 균등(1/N)은 주간 지역 픽업이 비활성인 경우에만 적용합니다.</p>
 <table>
 <thead><tr><th>활성 주간 지역</th><th>등급 (총 N종)</th><th class="num">픽업 k종 (각 확률)</th><th class="num">비픽업 N-k종 (각 확률)</th><th class="num">등급 합계</th></tr></thead>
@@ -142,11 +173,11 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 </tbody></table>
 
 <h2>3. 10회 뽑기 S 이상 보장 (조건부 확률)</h2>
-<p>10회 뽑기의 1~9회차에 S(영웅) 이상이 한 번도 나오지 않고 100회 천장 차례가 아닌 경우 10회차는 아래 조건부 확률로 추첨합니다. 주간 지역 픽업 활성 시 S 영웅 99.5000%는 픽업 2종 지역 각 11.4808% · 비픽업 12종 각 6.3782%(남아시아 3종 주간 각 10.9207% · 비픽업 11종 각 6.0671%)로 배분합니다. 소프트 천장(SS 미획득 70~98회 누적) 구간에서 10회 S+ 보장이 발동하면 SS는 해당 회차의 소프트 천장 확률을 적용하고 S는 <code>100% - SS</code> 확률을 적용하며, 위시리스트 지정 시 SS 당첨은 지정 전설 100%로 확정됩니다.</p>
+<p>10회 뽑기의 1~9회차에 S(영웅) 이상이 한 번도 나오지 않고 100회 천장 차례가 아닌 경우 10회차는 아래 조건부 확률로 추첨합니다. 주간 지역 픽업 활성 시 S 영웅 99.5000%는 픽업 2종 지역 각 11.4808% · 비픽업 12종 각 6.3782%(남아시아 3종 주간 각 10.9207% · 비픽업 11종 각 6.0671%)로 배분합니다. S 영웅 위시리스트 지정 시 지정 1종은 주간 픽업과 무관하게 <strong>19.9000%</strong>(20%)로 고정하며, 주간 픽업 미적용 시 나머지 13종은 각 6.1231%(주간 픽업 병행 시 2-2절 조합 표 기준)입니다. 소프트 천장(SS 미획득 70~98회 누적) 구간에서 10회 S+ 보장이 발동하면 SS는 해당 회차의 소프트 천장 확률을 적용하고 S는 <code>100% - SS</code> 확률을 적용하며, 위시리스트 지정 시 SS 당첨은 지정 전설 100%로 확정됩니다.</p>
 <table>
 <thead><tr><th>등급</th><th class="num">종류</th><th class="num">조건부 등급 확률</th><th class="num">개별 1종 확률 (기본 / 지정 픽업)</th></tr></thead>
 <tbody>
-<tr><td>S 영웅</td><td class="num">14종</td><td class="num">99.5000%</td><td class="num">7.1071% (주간 픽업 시 2종 각 11.4808% / 12종 각 6.3782%)</td></tr>
+<tr><td>S 영웅</td><td class="num">14종</td><td class="num">99.5000%</td><td class="num">7.1071% (주간 픽업 시 2종 각 11.4808% / 12종 각 6.3782% · S 위시 지정 19.9000% / 외 13종 각 6.1231%)</td></tr>
 <tr><td>SS 전설</td><td class="num">10종</td><td class="num">0.5000%</td><td class="num">0.0500% (지정 0.2500% / 비지정 0.0278%)</td></tr>
 <tr><th>합계</th><th class="num">24종</th><th class="num">100.0000%</th><th class="num">-</th></tr>
 </tbody></table>
@@ -181,10 +212,10 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <p>100회 천장은 10회 S 이상 보장보다 우선 적용합니다. 하루 2회 무료 광고 뽑기도 천장 횟수에 포함하며 SS 등급을 얻으면 누적 횟수는 0으로 초기화합니다.</p>
 
 <h2>5. 중복 획득 처리 및 50·100·200회 반복 마일스톤</h2>
-<h3>5-1. 중복 가면 조각 및 SA2 최대치 혼석 환원</h3>
-<p>이미 보유 중인 가면을 다시 뽑으면 해당 가면의 별 조각 +1개로 전환합니다. 해당 가면이 초각성 최대치(<strong>5성 · 각성 A5 · 초각성 SA2</strong>)에 도달한 이후 획득하는 중복 가면과 초과 조각은 조각으로 쌓이지 않고 즉시 등급별 혼석으로 자동 환원합니다. SA2 도달 시점에 남아 있던 잔여 조각도 같은 비율로 일괄 환원합니다.</p>
+<h3>5-1. 중복 가면 조각 및 D3 MAX 혼석 환원</h3>
+<p>이미 보유 중인 가면을 다시 뽑으면 해당 가면의 별 조각 +1개로 전환합니다. 해당 가면이 신격 최대치(<strong>D3 MAX · 5성 · Lv.60 · 신격 3단계</strong>)에 도달한 이후 획득하는 중복 가면과 초과 조각은 조각으로 쌓이지 않고 즉시 등급별 혼석으로 자동 환원합니다. D3 도달 시점에 남아 있던 잔여 조각도 같은 비율로 일괄 환원합니다.</p>
 <table>
-<thead><tr><th>가면 등급</th><th class="num">SA2 MAX 초과 조각 1개당 혼석 환원</th></tr></thead>
+<thead><tr><th>가면 등급</th><th class="num">D3 MAX 초과 조각 1개당 혼석 환원</th></tr></thead>
 <tbody>
 <tr><td>B 일반</td><td class="num">15 혼석</td></tr>
 <tr><td>A 희귀</td><td class="num">35 혼석</td></tr>
@@ -193,7 +224,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 </tbody></table>
 
 <h3>5-2. 50 · 100 · 200회 누적 뽑기 반복 마일스톤</h3>
-<p>보석 1회·10회 뽑기와 하루 2회 무료 광고 뽑기 모두 200회 주기 누적 횟수에 합산합니다. 보석은 지급하지 않으며 3단계 보상을 모두 수령하면 누적에서 200회를 차감하고 초과 뽑기는 다음 주기로 이월해 반복합니다(예: 195회에서 10회 뽑기 후 3단계 수령 시 5/200으로 이월). 마일스톤 조각 대상 가면이 SA2 최대치이면 위 표의 등급별 혼석으로 자동 환원합니다.</p>
+<p>보석 1회·10회 뽑기와 하루 2회 무료 광고 뽑기 모두 200회 주기 누적 횟수에 합산합니다. 보석은 지급하지 않으며 3단계 보상을 모두 수령하면 누적에서 200회를 차감하고 초과 뽑기는 다음 주기로 이월해 반복합니다(예: 195회에서 10회 뽑기 후 3단계 수령 시 5/200으로 이월). 마일스톤 조각 대상 가면이 D3 MAX (5성·Lv.60·신격 3단계)이면 위 표의 등급별 혼석으로 자동 환원합니다.</p>
 <table>
 <thead><tr><th>누적 횟수</th><th class="num">확정 혼석</th><th class="num">가면 조각</th><th>조각 대상 선정 방식</th></tr></thead>
 <tbody>
@@ -218,7 +249,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <table>
 <thead><tr><th>품목 ID</th><th>품목명 (기준가)</th><th>추첨 풀 및 확률 규칙</th></tr></thead>
 <tbody>
-<tr><td><code>daily_owned_mask_shards</code></td><td>보유 탈 조각 1개<br><span class="note">(4,000 × ceil(장/2) 골드 · 1일 1회, 6장부터 1일 2회)</span></td><td>현재 보유 중인 가면 중에서 기본 뽑기 개별 확률(B 4.3750% : A 1.6667% : S 0.3214% : SS 0.0500%) 가중 추첨. SA2 최대치 가면은 혼석 15/35/90/300 환원.</td></tr>
+<tr><td><code>daily_owned_mask_shards</code></td><td>보유 탈 조각 1개<br><span class="note">(4,000 × ceil(장/2) 골드 · 1일 1회, 6장부터 1일 2회)</span></td><td>현재 보유 중인 가면 중에서 기본 뽑기 개별 확률(B 4.3750% : A 1.6667% : S 0.3214% : SS 0.0500%) 가중 추첨. D3 MAX (5성·Lv.60·신격 3단계) 가면은 혼석 15/35/90/300 환원.</td></tr>
 <tr><td><code>daily_weapon_1</code></td><td>보조무기 1개<br><span class="note">(2,000 × ceil(장/2) 골드)</span></td><td>등급 확률 <strong>B 일반 70.0000% / A 희귀 30.0000%</strong>, 무기 종류는 전체 15종 중 균등 1/15(6.6667%).</td></tr>
 <tr><td><code>daily_pet_shard_1</code></td><td>보유 펫 조각 1개<br><span class="note">(4,000 × 장 골드 · 펫·의상 합산 1일 2회)</span></td><td>현재 보유 중인 펫 중 <strong>기본 등급 확률 비례 가중 추첨</strong> (보유 펫 1마리 이상 필요). 5성 최대치 펫은 조각 1개당 혼석 B 10 / A 20 / S 45 / SS 90 자동 환원.</td></tr>
 <tr><td><code>daily_body_shard_1</code></td><td>보유 몸통 조각 1개<br><span class="note">(4,000 × 장 골드 · 펫·의상 합산 1일 2회)</span></td><td>현재 보유 중인 몸통 중 <strong>기본 등급 확률 비례 가중 추첨</strong> (보유 몸통 1종 이상 필요). 5성 최대치 몸통은 조각 1개당 혼석 B 10 / A 20 / S 45 / SS 90 자동 환원.</td></tr>
@@ -461,16 +492,16 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <ul>
 <li><strong>펫·의복</strong>: 미보유 시 신규 해금 및 도감 등록, 보유 중 중복 시 별 조각 +1개 지급. 5성 최대치 초과 조각은 등급별 혼석(B 10 / A 20 / S 45 / SS 90)으로 자동 환원합니다.</li>
 <li><strong>보조무기</strong>: 획득 등급의 무기 보유 수량이 누적되며 도감에 등록됩니다.</li>
-<li><strong>가면</strong>: 미보유 시 신규 해금 및 도감 등록, 중복 시 별 조각 +1개 지급. SA2 최대치 초과 조각은 등급별 혼석(B 15 / A 35 / S 90 / SS 300)으로 자동 환원합니다.</li>
+<li><strong>가면</strong>: 미보유 시 신규 해금 및 도감 등록, 중복 시 별 조각 +1개 지급. D3 MAX (5성·Lv.60·신격 3단계) 초과 조각은 등급별 혼석(B 15 / A 35 / S 90 / SS 300)으로 자동 환원합니다.</li>
 <li><strong>혼석 · 엽전 · 소탕권</strong>: 혼석은 B 120 / A 250 / S 500개 즉시 지급, B 엽전은 최고 클리어 스테이지 방치 45분 기준 즉시 지급, 소탕권은 B 1장 / A 2장이 보너스 소탕권에 누적됩니다.</li>
 </ul>
 
 <div class="en">
 <h1>Mask Keeper Summon Drop Rates</h1>
-<p class="note">Package: com.exchip.maskidle · Version: 1.4.8 (unchanged since 1.4.4) · Effective date: December 22, 2026 · Source: GachaRates.BuildTable(), Gacha.cs, GachaExtRules.cs, MixedGachaRules.cs, MixedGachaRates.cs, ShopCatalog.cs, ShopDaily.cs (shared constants and functions with live summons and the in-game rate popup)</p>
+<p class="note">Package: com.exchip.maskidle · Version: 1.4.9 (S Epic wishlist 20% pickup) · Effective date: December 28, 2026 · Source: GachaRates.BuildTable(), Gacha.cs, GachaExtRules.cs, MixedGachaRules.cs, MixedGachaRates.cs, ShopCatalog.cs, ShopDaily.cs (shared constants and functions with live summons and the in-game rate popup)</p>
 
 <h2>1. Base grade rates</h2>
-<p>Mask summons draw one of 55 masks using Gems (300 per pull, 2,700 per 10-pull) or up to 2 daily free rewarded ad pulls. Displayed percentages are rounded to four decimal places. Uniform (1/N) rates inside B, A, and S apply only when weekly regional pickup is inactive; when weekly pickup is active, B/A/S follow the 1.8× weighted formula in section 2-2.</p>
+<p>Mask summons draw one of 55 masks using Gems (300 per pull, 2,700 per 10-pull) or up to 2 daily free rewarded ad pulls. Displayed percentages are rounded to four decimal places. Uniform (1/N) rates inside B, A, and S apply only when weekly regional pickup and S wishlist are inactive; when weekly pickup is active, B/A/S follow the 1.8× weighted formula in section 2-3 (with S wishlist fixed 20% split in section 2-2).</p>
 <table>
 <thead><tr><th>Grade</th><th class="num">Masks</th><th class="num">Grade rate</th><th class="num">Per mask (uniform)</th></tr></thead>
 <tbody>
@@ -560,8 +591,39 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tr><th>SS Total</th><th>10 masks</th><th class="num">0.5000%</th><th class="num">0.5000%</th><th class="num">100.0000%</th></tr>
 </tbody></table>
 
-<h2>2-2. Weekly Regional Pickup (1.8× weight within B/A/S)</h2>
-<p>Each week, one of the 5 regions (East Asia, South Asia, Europe, Americas, Ancient) rotates in by ISO week index (<code>weekIndex % 5</code>). Masks from the active region receive a <strong>1.8× weight</strong> inside B, A, and S grades. Total grade rates and SS Legendary rates (uniform or 50%/100% wishlist) do not change.</p>
+<h2>2-2. Epic Wishlist pickup rates (S grade, 20% fixed)</h2>
+<p>Selecting one S Epic mask in the <strong>S Epic</strong> tab keeps total grade rates unchanged (base S 4.5000% / 10-pull S+ slot S 99.5000%). The selected mask receives a fixed <strong>20%</strong> in-grade weight (base 0.9000%, 10-pull S+ 19.9000%) regardless of weekly regional pickup. The other 13 S masks share the remaining <strong>80%</strong> proportionally to weekly pickup weights (1.8× vs 1.0×), or uniformly at base 0.2769% / 10-pull S+ 6.1231% when weekly pickup is inactive. The table below uses the first S mask as an example.</p>
+<table>
+<thead><tr><th>Role</th><th>Example mask</th><th class="num">In-grade share</th><th class="num">Base rate</th><th class="num">10-pull S+ slot</th></tr></thead>
+<tbody>
+<tr data-epic-wish-mask-id-en="liondance" class="epic-pick"><td>Selected S (1)</td><td>Lion Dance Head</td><td class="num">20.0000%</td><td class="num">0.9000%</td><td class="num">19.9000%</td></tr>
+<tr data-epic-wish-mask-id-en="nuo"><td>Other S</td><td>Guizhou Nuo Mask</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id-en="raksha"><td>Other S</td><td>Raksha</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id-en="pecha"><td>Other S</td><td>Bengali Owl Mask</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id-en="rangda_ward"><td>Other S</td><td>Balinese Temple Mask</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id-en="krampus"><td>Other S</td><td>Krampus</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id-en="mamuthone"><td>Other S</td><td>Sardinian Mamuthone</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id-en="fjord_glacier"><td>Other S</td><td>Fjord Frost Mask</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id-en="diablada"><td>Other S</td><td>Diablada</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id-en="ayahuma"><td>Other S</td><td>Aya Huma Mask</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id-en="amazon_dart"><td>Other S</td><td>Amazon Dart Mask</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id-en="phoenicia"><td>Other S</td><td>Phoenician Glass Mask</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id-en="agamemnon"><td>Other S</td><td>Mask of Agamemnon</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr data-epic-wish-mask-id-en="silk_automaton"><td>Other S</td><td>Silk Automaton</td><td class="num">6.1538%</td><td class="num">0.2769%</td><td class="num">6.1231%</td></tr>
+<tr><th>S Total</th><th>14 masks</th><th class="num">100.0000%</th><th class="num">4.5000%</th><th class="num">99.5000%</th></tr>
+</tbody></table>
+<p class="note">Combined weekly 1.8× pickup + S wishlist split (selected mask fixed at 20%, remaining 13 share 80% by <code>1.8× / 1.0×</code>):</p>
+<table>
+<thead><tr><th>Scenario</th><th class="num">k_rem</th><th class="num">Denom</th><th class="num">Selected (share / base / 10-pull S+)</th><th class="num">Other pickup (share / base / 10-pull S+)</th><th class="num">Other non-pickup (share / base / 10-pull S+)</th></tr></thead>
+<tbody>
+<tr><td>East Asia week · pick in region</td><td class="num">1</td><td class="num">13.8</td><td class="num">20.0000% / 0.9000% / 19.9000%</td><td class="num">10.4348% / 0.4696% / 10.3826%</td><td class="num">5.7971% / 0.2609% / 5.7681%</td></tr>
+<tr><td>East Asia week · pick outside</td><td class="num">2</td><td class="num">14.6</td><td class="num">20.0000% / 0.9000% / 19.9000%</td><td class="num">9.8630% / 0.4438% / 9.8137%</td><td class="num">5.4795% / 0.2466% / 5.4521%</td></tr>
+<tr><td>Other 4 regions · pick in region</td><td class="num">2</td><td class="num">14.6</td><td class="num">20.0000% / 0.9000% / 19.9000%</td><td class="num">9.8630% / 0.4438% / 9.8137%</td><td class="num">5.4795% / 0.2466% / 5.4521%</td></tr>
+<tr><td>Other 4 regions · pick outside</td><td class="num">3</td><td class="num">15.4</td><td class="num">20.0000% / 0.9000% / 19.9000%</td><td class="num">9.3506% / 0.4208% / 9.3039%</td><td class="num">5.1948% / 0.2338% / 5.1688%</td></tr>
+</tbody></table>
+
+<h2>2-3. Weekly Regional Pickup (1.8× weight within B/A/S)</h2>
+<p>Each week, one of the 5 regions (East Asia, South Asia, Europe, Americas, Ancient) rotates in by ISO week index (<code>weekIndex % 5</code>). Masks from the active region receive a <strong>1.8× weight</strong> inside B, A, and S grades. Total grade rates and SS Legendary rates (uniform or 50%/100% wishlist) do not change; when an S Epic wishlist mask is active, it stays fixed at 20% while the other 13 share 80% by weekly 1.8× weights (section 2-2).</p>
 <p class="note">Within-grade weight formula: pickup mask = <code>1.8 / (1.8 × k + (N - k))</code> = <code>1.8 / (N + 0.8k)</code>; non-pickup mask = <code>1.0 / (N + 0.8k)</code>, where N is total masks in the grade and k is the pickup region count in that grade. Uniform 1/N applies only when weekly regional pickup is inactive.</p>
 <table>
 <thead><tr><th>Active weekly region</th><th>Grade (N masks)</th><th class="num">Pickup (k masks)</th><th class="num">Non-pickup (N-k)</th><th class="num">Grade total</th></tr></thead>
@@ -590,11 +652,11 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 </tbody></table>
 
 <h2>3. 10-pull S+ guarantee (conditional)</h2>
-<p>If pulls 1 through 9 of a 10-pull contain no S or SS mask and pull 100 pity does not trigger, pull 10 uses the conditional rates below. When weekly regional pickup is active, the 99.5000% S Epic share splits into 11.4808% each for 2 pickup masks and 6.3782% each for 12 non-pickup masks (10.9207% × 3 / 6.0671% × 11 during South Asia week). If soft pity (70-98 misses) is active on pull 10, SS uses the active soft-pity SS rate and S uses <code>100% - SS</code>; when a Legendary wishlist is active during soft pity (pulls 71-99), any SS draw guarantees the selected mask at 100%.</p>
+<p>If pulls 1 through 9 of a 10-pull contain no S or SS mask and pull 100 pity does not trigger, pull 10 uses the conditional rates below. When weekly regional pickup is active, the 99.5000% S Epic share splits into 11.4808% each for 2 pickup masks and 6.3782% each for 12 non-pickup masks (10.9207% × 3 / 6.0671% × 11 during South Asia week). When an S Epic wishlist mask is selected, that mask stays fixed at <strong>19.9000%</strong> (20%) regardless of weekly pickup; without weekly pickup, the remaining 13 S masks receive 6.1231% each (see section 2-2 for weekly pickup combinations). If soft pity (70-98 misses) is active on pull 10, SS uses the active soft-pity SS rate and S uses <code>100% - SS</code>; when a Legendary wishlist is active during soft pity (pulls 71-99), any SS draw guarantees the selected mask at 100%.</p>
 <table>
 <thead><tr><th>Grade</th><th class="num">Masks</th><th class="num">Conditional rate</th><th class="num">Per mask (uniform / pickup or wishlist)</th></tr></thead>
 <tbody>
-<tr><td>S Epic</td><td class="num">14</td><td class="num">99.5000%</td><td class="num">7.1071% (weekly pickup: 2 × 11.4808% / 12 × 6.3782%)</td></tr>
+<tr><td>S Epic</td><td class="num">14</td><td class="num">99.5000%</td><td class="num">7.1071% (weekly pickup: 2 × 11.4808% / 12 × 6.3782%; S pick 19.9000% / 13 others 6.1231%)</td></tr>
 <tr><td>SS Legendary</td><td class="num">10</td><td class="num">0.5000%</td><td class="num">0.0500% (pick 0.2500% / others 0.0278%)</td></tr>
 <tr><th>Total</th><th class="num">24</th><th class="num">100.0000%</th><th class="num">-</th></tr>
 </tbody></table>
@@ -629,10 +691,10 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <p>100-pull pity takes priority over the 10-pull S+ guarantee. All 2 daily free rewarded ad pulls count toward pity, and drawing any SS mask resets the counter to 0.</p>
 
 <h2>5. Duplicate masks and 50/100/200 repeating milestones</h2>
-<h3>5-1. Duplicate shards and SA2 MAX Soul Stone overflow</h3>
-<p>Drawing a mask you already own grants +1 Star Shard for that mask. Once a mask reaches <strong>SA2 MAX (5-Star, Awakening A5, Super Awakening SA2)</strong>, further duplicates and excess shards from any source convert directly into Soul Stones per shard instead of accumulating. Leftover shards already held when reaching SA2 convert at the same rates.</p>
+<h3>5-1. Duplicate shards and D3 MAX Soul Stone overflow</h3>
+<p>Drawing a mask you already own grants +1 Star Shard for that mask. Once a mask reaches <strong>D3 MAX (5-Star, Lv.60, Deity 3)</strong>, further duplicates and excess shards from any source convert directly into Soul Stones per shard instead of accumulating. Leftover shards already held when reaching D3 convert at the same rates.</p>
 <table>
-<thead><tr><th>Mask grade</th><th class="num">Soul Stones per excess shard (SA2 MAX)</th></tr></thead>
+<thead><tr><th>Mask grade</th><th class="num">Soul Stones per excess shard (D3 MAX)</th></tr></thead>
 <tbody>
 <tr><td>B Common</td><td class="num">15 Soul Stones</td></tr>
 <tr><td>A Rare</td><td class="num">35 Soul Stones</td></tr>
@@ -641,7 +703,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 </tbody></table>
 
 <h3>5-2. 50 / 100 / 200 repeating pull milestones</h3>
-<p>Every summon pull (Gem 1-pulls, 10-pulls, and 2 daily free ad pulls) advances a 200-pull milestone cycle. Milestones grant 0 Gems; claiming all three tiers deducts 200 pulls and carries any overflow into the next cycle (for example, a 10-pull at 195/200 leaves 5/200 after claiming tier 3). Excess shards on an SA2 MAX target mask convert into Soul Stones using the table above.</p>
+<p>Every summon pull (Gem 1-pulls, 10-pulls, and 2 daily free ad pulls) advances a 200-pull milestone cycle. Milestones grant 0 Gems; claiming all three tiers deducts 200 pulls and carries any overflow into the next cycle (for example, a 10-pull at 195/200 leaves 5/200 after claiming tier 3). Excess shards on a D3 MAX (5-Star, Lv.60, Deity 3) target mask convert into Soul Stones using the table above.</p>
 <table>
 <thead><tr><th>Milestone</th><th class="num">Soul Stones</th><th class="num">Mask shards</th><th>Target mask selection</th></tr></thead>
 <tbody>
@@ -666,7 +728,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <table>
 <thead><tr><th>Offer ID</th><th>Offer (base price)</th><th>Pool and drop rules</th></tr></thead>
 <tbody>
-<tr><td><code>daily_owned_mask_shards</code></td><td>1 Owned Mask Shard<br><span class="note">(4,000 × ceil(chapter/2) Gold · 1/day, 2/day from Ch.6)</span></td><td>Weighted random over currently owned masks proportional to base summon rates (B 4.3750% : A 1.6667% : S 0.3214% : SS 0.0500%). SA2 MAX masks convert to 15/35/90/300 Soul Stones.</td></tr>
+<tr><td><code>daily_owned_mask_shards</code></td><td>1 Owned Mask Shard<br><span class="note">(4,000 × ceil(chapter/2) Gold · 1/day, 2/day from Ch.6)</span></td><td>Weighted random over currently owned masks proportional to base summon rates (B 4.3750% : A 1.6667% : S 0.3214% : SS 0.0500%). D3 MAX (5-Star, Lv.60, Deity 3) masks convert to 15/35/90/300 Soul Stones.</td></tr>
 <tr><td><code>daily_weapon_1</code></td><td>1 Sub-Weapon<br><span class="note">(2,000 × ceil(chapter/2) Gold)</span></td><td>Grade roll <strong>70.0000% B Common / 30.0000% A Rare</strong>; weapon type is uniform 1/15 (6.6667%) across all 15 sub-weapons.</td></tr>
 <tr><td><code>daily_pet_shard_1</code></td><td>1 Owned Pet Shard<br><span class="note">(4,000 × chapter Gold · shared 2/day cap with Body)</span></td><td><strong>Grade-weighted random</strong> across owned pets proportional to base summon grade rates (requires at least 1 owned pet). Max 5-Star pets convert to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</td></tr>
 <tr><td><code>daily_body_shard_1</code></td><td>1 Owned Body Shard<br><span class="note">(4,000 × chapter Gold · shared 2/day cap with Pet)</span></td><td><strong>Grade-weighted random</strong> across owned bodies proportional to base summon grade rates (requires at least 1 owned body). Max 5-Star bodies convert to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</td></tr>
@@ -910,7 +972,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <ul>
 <li><strong>Pets &amp; Cloaks</strong>: Unowned items unlock and register in the Codex; duplicates grant +1 Star Shard. Max 5-Star overflow converts to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</li>
 <li><strong>Sub-Weapons</strong>: Stacks owned count at the rolled grade and registers in the Codex.</li>
-<li><strong>Masks</strong>: Unowned masks unlock and register in the Codex; duplicates grant +1 Star Shard. SA2 MAX overflow converts to B 15 / A 35 / S 90 / SS 300 Soul Stones per shard.</li>
+<li><strong>Masks</strong>: Unowned masks unlock and register in the Codex; duplicates grant +1 Star Shard. D3 MAX (5-Star, Lv.60, Deity 3) overflow converts to B 15 / A 35 / S 90 / SS 300 Soul Stones per shard.</li>
 <li><strong>Soul Stones, Gold &amp; Sweep Tickets</strong>: Soul Stones grant B 120 / A 250 / S 500 immediately; Common Gold grants 45 minutes of idle Gold scaled to highest cleared stage; Sweep Tickets add B 1 / A 2 bonus sweep tickets.</li>
 </ul>
 </div>
