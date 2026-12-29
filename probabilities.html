@@ -19,7 +19,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 </head>
 <body>
 <h1>가면 키우기 확률형 아이템 안내</h1>
-<p class="note">대상 패키지: com.exchip.maskidle · 버전: 1.5.0 (1.4.9 이후 동일) · 시행일: 2026년 12월 28일 · 생성 기준: GachaRates.BuildTable() / Gacha.cs / GachaExtRules.cs / MixedGachaRules.cs / MixedGachaRates.cs / ShopCatalog.cs / ShopDaily.cs (게임 안 확률 팝업 및 실제 추첨과 동일 상수·함수 사용)</p>
+<p class="note">대상 패키지: com.exchip.maskidle · 버전: 1.5.4 (펫 소환 · A0~A5 각성 반영) · 시행일: 2026년 12월 29일 · 생성 기준: GachaRates.BuildTable() / Gacha.cs / GachaExtRules.cs / MixedGachaRules.cs / MixedGachaRates.cs / PetGachaRules.cs / PetGachaRates.cs / ShopCatalog.cs / ShopDaily.cs (게임 안 확률 팝업 및 실제 추첨과 동일 상수·함수 사용)</p>
 
 <h2>1. 가면 뽑기 등급별 기본 확률</h2>
 <p>보석(1회 300, 10회 2,700) 또는 하루 2회 무료 보상형 광고로 가면 55종 중 하나를 뽑습니다. 모든 표기 확률은 소수점 다섯째 자리에서 반올림한 값입니다. 등급 내 균등(1/N)은 주간 지역 픽업과 지정 픽업(SS/S 위시리스트)이 모두 비활성인 기본 상태 기준이며, 라이브 주간 지역 픽업 적용 시 B/A/S 등급은 2-3절의 1.8× 가중 확률을 따릅니다(S 영웅 위시리스트 병행 시 2-2절 기준).</p>
@@ -251,7 +251,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tbody>
 <tr><td><code>daily_owned_mask_shards</code></td><td>보유 탈 조각 1개<br><span class="note">(4,000 × ceil(장/2) 골드 · 1일 1회, 6장부터 1일 2회)</span></td><td>현재 보유 중인 가면 중에서 기본 뽑기 개별 확률(B 4.3750% : A 1.6667% : S 0.3214% : SS 0.0500%) 가중 추첨. D3 MAX (5성·Lv.60·신격 3단계) 가면은 혼석 15/35/90/300 환원.</td></tr>
 <tr><td><code>daily_weapon_1</code></td><td>보조무기 1개<br><span class="note">(2,000 × ceil(장/2) 골드)</span></td><td>등급 확률 <strong>B 일반 70.0000% / A 희귀 30.0000%</strong>, 무기 종류는 전체 15종 중 균등 1/15(6.6667%).</td></tr>
-<tr><td><code>daily_pet_shard_1</code></td><td>보유 펫 조각 1개<br><span class="note">(4,000 × 장 골드 · 펫·의상 합산 1일 2회)</span></td><td>현재 보유 중인 펫 중 <strong>기본 등급 확률 비례 가중 추첨</strong> (보유 펫 1마리 이상 필요). 5성 최대치 펫은 조각 1개당 혼석 B 10 / A 20 / S 45 / SS 90 자동 환원.</td></tr>
+<tr><td><code>daily_pet_shard_1</code></td><td>보유 펫 조각 1개<br><span class="note">(4,000 × 장 골드 · 펫·의상 합산 1일 2회)</span></td><td>현재 보유 중인 펫 중 <strong>기본 등급 확률 비례 가중 추첨</strong> (보유 펫 1마리 이상 필요). 5성 A5 최대치 펫은 조각 1개당 혼석 B 10 / A 20 / S 45 / SS 90 자동 환원.</td></tr>
 <tr><td><code>daily_body_shard_1</code></td><td>보유 몸통 조각 1개<br><span class="note">(4,000 × 장 골드 · 펫·의상 합산 1일 2회)</span></td><td>현재 보유 중인 몸통 중 <strong>기본 등급 확률 비례 가중 추첨</strong> (보유 몸통 1종 이상 필요). 5성 최대치 몸통은 조각 1개당 혼석 B 10 / A 20 / S 45 / SS 90 자동 환원.</td></tr>
 </tbody></table>
 
@@ -490,15 +490,117 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 </tbody></table>
 <h3>7-5. 종합 소환 중복 획득 · 환원 및 재화 규칙</h3>
 <ul>
-<li><strong>펫·의복</strong>: 미보유 시 신규 해금 및 도감 등록, 보유 중 중복 시 별 조각 +1개 지급. 5성 최대치 초과 조각은 등급별 혼석(B 10 / A 20 / S 45 / SS 90)으로 자동 환원합니다.</li>
+<li><strong>펫·의복</strong>: 미보유 시 신규 해금 및 도감 등록, 보유 중 중복 시 별 조각 +1개 지급. 펫은 5성 A5 최대치, 의복은 5성 최대치 초과 조각을 등급별 혼석(B 10 / A 20 / S 45 / SS 90)으로 자동 환원합니다.</li>
 <li><strong>보조무기</strong>: 획득 등급의 무기 보유 수량이 누적되며 도감에 등록됩니다.</li>
 <li><strong>가면</strong>: 미보유 시 신규 해금 및 도감 등록, 중복 시 별 조각 +1개 지급. D3 MAX (5성·Lv.60·신격 3단계) 초과 조각은 등급별 혼석(B 15 / A 35 / S 90 / SS 300)으로 자동 환원합니다.</li>
 <li><strong>혼석 · 엽전 · 소탕권</strong>: 혼석은 B 120 / A 250 / S 500개 즉시 지급, B 엽전은 최고 클리어 스테이지 방치 45분 기준 즉시 지급, 소탕권은 B 1장 / A 2장이 보너스 소탕권에 누적됩니다.</li>
 </ul>
 
+<h2>8. 펫 소환 (Pet Summon) 확률 안내</h2>
+<p>보석(1회 300, 10회 2,700) 또는 1일 1회 무료 보상형 광고로 펫 38종 중 하나를 소환합니다. 펫 소환의 100회 천장·소프트 천장·SS/S 위시리스트·1일 1회 무료 광고·50/100/200회 마일스톤은 가면 소환 및 종합 소환과 <strong>완전히 별도 카운트</strong>로 동작하며, 주간 지역 픽업은 적용하지 않습니다.</p>
+<h3>8-1. 펫 소환 등급별 기본 확률 · 10회 S+ 보장 · 100회 천장</h3>
+<table>
+<thead><tr><th>등급</th><th class="num">종류</th><th class="num">기본 확률</th><th class="num">개별 1종 (균등)</th><th class="num">10회 S+ 보장 시</th><th class="num">100회 천장 시</th></tr></thead>
+<tbody>
+<tr><td>B 일반</td><td class="num">8종</td><td class="num">70.0000%</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>A 희귀</td><td class="num">12종</td><td class="num">25.0000%</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>S 영웅</td><td class="num">12종</td><td class="num">4.5000%</td><td class="num">0.3750%</td><td class="num">99.5000%</td><td class="num">0.0000%</td></tr>
+<tr><td>SS 전설</td><td class="num">6종</td><td class="num">0.5000%</td><td class="num">0.0833%</td><td class="num">0.5000%</td><td class="num">100.0000%</td></tr>
+<tr><th>합계</th><th class="num">38종</th><th class="num">100.0000%</th><th class="num">-</th><th class="num">100.0000%</th><th class="num">100.0000%</th></tr>
+</tbody></table>
+<h3>8-2. 개별 펫 38종 획득 확률 (위시리스트 미적용 기본 균등)</h3>
+<table>
+<thead><tr><th>등급</th><th>펫 이름</th><th class="num">기본 확률</th><th class="num">10회 S+ 보장 시</th><th class="num">100회 천장 시</th></tr></thead>
+<tbody>
+<tr data-pet-id="fox_spirit"><td>B 일반</td><td>여우 정령</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="lantern"><td>B 일반</td><td>등불 정령</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="magpie"><td>B 일반</td><td>앵무새</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="bat"><td>B 일반</td><td>박쥐</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="briar_hedgehog"><td>B 일반</td><td>고슴도치</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="ice_jelly"><td>B 일반</td><td>얼음 해파리</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="axolotl"><td>B 일반</td><td>샘물 아홀로틀</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="silver_compass"><td>B 일반</td><td>은빛 나침반</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="ghost_cat"><td>A 희귀</td><td>검은 고양이</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="deer_spirit"><td>A 희귀</td><td>사슴령</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="snake"><td>A 희귀</td><td>큰 뱀</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="rabbit_moon"><td>A 희귀</td><td>달토끼</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="terra_armadillo"><td>A 희귀</td><td>아르마딜로</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="ink_octopus"><td>A 희귀</td><td>먹물 문어</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="tide_manta"><td>A 희귀</td><td>파도 가오리</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="aegis_tome"><td>A 희귀</td><td>수호 고서</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="jade_peacock"><td>A 희귀</td><td>비취 공작</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="obsidian_hummingbird"><td>A 희귀</td><td>흑요석 벌새</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="myth_baku"><td>A 희귀</td><td>신수 박</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="myth_sun_serpent"><td>A 희귀</td><td>깃털 태양뱀</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="crow"><td>S 영웅</td><td>까마귀</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="toad"><td>S 영웅</td><td>두꺼비</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="tiger_cub"><td>S 영웅</td><td>새끼 범</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="slate_rhino"><td>S 영웅</td><td>외뿔 코뿔소</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="cinder_hermit"><td>S 영웅</td><td>화산 소라게</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="amber_lyre"><td>S 영웅</td><td>호박 리라</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="brass_sundial"><td>S 영웅</td><td>황동 해시계</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="alpine_ibex"><td>S 영웅</td><td>설산 산양</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="myth_haetae"><td>S 영웅</td><td>해태</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="myth_naga"><td>S 영웅</td><td>황금 나가</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="myth_pegasus"><td>S 영웅</td><td>하늘 천마</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="myth_fenrir"><td>S 영웅</td><td>서리 늑대왕</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id="haetae"><td>SS 전설</td><td>그리핀</td><td class="num">0.0833%</td><td class="num">0.0833%</td><td class="num">16.6667%</td></tr>
+<tr data-pet-id="astral_armillary"><td>SS 전설</td><td>천구 혼천의</td><td class="num">0.0833%</td><td class="num">0.0833%</td><td class="num">16.6667%</td></tr>
+<tr data-pet-id="myth_jujak"><td>SS 전설</td><td>주작</td><td class="num">0.0833%</td><td class="num">0.0833%</td><td class="num">16.6667%</td></tr>
+<tr data-pet-id="myth_hyeonmu"><td>SS 전설</td><td>현무</td><td class="num">0.0833%</td><td class="num">0.0833%</td><td class="num">16.6667%</td></tr>
+<tr data-pet-id="myth_kirin"><td>SS 전설</td><td>기린</td><td class="num">0.0833%</td><td class="num">0.0833%</td><td class="num">16.6667%</td></tr>
+<tr data-pet-id="myth_sphinx"><td>SS 전설</td><td>황금 사자신</td><td class="num">0.0833%</td><td class="num">0.0833%</td><td class="num">16.6667%</td></tr>
+</tbody></table>
+<h3>8-3. 펫 소환 SS 전설 위시리스트 (기본 50% · 소프트/확정 천장 100%)</h3>
+<p>SS(전설) 펫 1종을 지정하면 기본 구간(0~69회 미획득)에서 SS 출현 시 지정 펫 비중 50%(0.2500%) · 비지정 5종 각 0.0500%가 적용되며, 소프트 천장(70~99회) SS 당첨 및 100회 확정 천장 시 지정 펫이 100% 확정 등장합니다.</p><table>
+<thead><tr><th>구분</th><th>예시 펫</th><th class="num">기본 확률</th><th class="num">10회 S+ 보장 시</th><th class="num">100회 천장 시</th></tr></thead>
+<tbody>
+<tr data-pet-wish-id="haetae" class="pick"><td>지정 전설 (1종)</td><td>그리핀</td><td class="num">0.2500%</td><td class="num">0.2500%</td><td class="num">100.0000%</td></tr>
+<tr data-pet-wish-id="astral_armillary"><td>비지정 전설</td><td>천구 혼천의</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-wish-id="myth_jujak"><td>비지정 전설</td><td>주작</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-wish-id="myth_hyeonmu"><td>비지정 전설</td><td>현무</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-wish-id="myth_kirin"><td>비지정 전설</td><td>기린</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-wish-id="myth_sphinx"><td>비지정 전설</td><td>황금 사자신</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">0.0000%</td></tr>
+</tbody></table>
+<h3>8-4. 펫 소환 S 영웅 위시리스트 (등급 내 20% 고정)</h3>
+<p>S(영웅) 펫 1종을 지정하면 지정 펫이 등급 내 20%(기본 0.9000% · 10회 S+ 19.9000%)로 고정되며, 나머지 11종은 각 기본 0.3273% · 10회 S+ 7.2364%입니다.</p>
+<table>
+<thead><tr><th>구분</th><th>예시 펫</th><th class="num">등급 내 비중</th><th class="num">기본 확률</th><th class="num">10회 S+ 보장 시</th></tr></thead>
+<tbody>
+<tr data-pet-epic-wish-id="crow" class="epic-pick"><td>지정 영웅 (1종)</td><td>까마귀</td><td class="num">20.0000%</td><td class="num">0.9000%</td><td class="num">19.9000%</td></tr>
+<tr data-pet-epic-wish-id="toad"><td>비지정 영웅</td><td>두꺼비</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id="tiger_cub"><td>비지정 영웅</td><td>새끼 범</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id="slate_rhino"><td>비지정 영웅</td><td>외뿔 코뿔소</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id="cinder_hermit"><td>비지정 영웅</td><td>화산 소라게</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id="amber_lyre"><td>비지정 영웅</td><td>호박 리라</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id="brass_sundial"><td>비지정 영웅</td><td>황동 해시계</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id="alpine_ibex"><td>비지정 영웅</td><td>설산 산양</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id="myth_haetae"><td>비지정 영웅</td><td>해태</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id="myth_naga"><td>비지정 영웅</td><td>황금 나가</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id="myth_pegasus"><td>비지정 영웅</td><td>하늘 천마</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id="myth_fenrir"><td>비지정 영웅</td><td>서리 늑대왕</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+</tbody></table>
+<h3>8-5. 펫 소환 소프트 천장 (70~99회) 및 100회 SS 확정 천장</h3>
+<p>SS 미획득 70회 누적(71회차)부터 1회당 SS 확률이 +1.65%p씩 상승(상한 50.0000%)하며 상승분은 B 일반 70/95 · A 희귀 25/95 비율로 차감합니다. 100회차에는 SS 100.0000% 확정 천장이 10회 S+ 보장보다 우선 적용합니다. 1일 1회 무료 광고 소환도 펫 천장과 마일스톤에 합산합니다.</p><table>
+<thead><tr><th>SS 미획득 누적 (진행 회차)</th><th class="num">B 일반</th><th class="num">A 희귀</th><th class="num">S 영웅</th><th class="num">SS 전설</th><th class="num">합계</th></tr></thead>
+<tbody>
+<tr><td>0~69회 (1~70회차)</td><td class="num">70.0000%</td><td class="num">25.0000%</td><td class="num">4.5000%</td><td class="num">0.5000%</td><td class="num">100.0000%</td></tr>
+<tr><td>70회 (71회차 · 소프트 천장 시작)</td><td class="num">68.7842%</td><td class="num">24.5658%</td><td class="num">4.5000%</td><td class="num">2.1500%</td><td class="num">100.0000%</td></tr>
+<tr><td>80회 (81회차)</td><td class="num">56.6263%</td><td class="num">20.2237%</td><td class="num">4.5000%</td><td class="num">18.6500%</td><td class="num">100.0000%</td></tr>
+<tr><td>90회 (91회차)</td><td class="num">44.4684%</td><td class="num">15.8816%</td><td class="num">4.5000%</td><td class="num">35.1500%</td><td class="num">100.0000%</td></tr>
+<tr><td>98회 (99회차 · 비천장 마지막)</td><td class="num">34.7421%</td><td class="num">12.4079%</td><td class="num">4.5000%</td><td class="num">48.3500%</td><td class="num">100.0000%</td></tr>
+<tr><td>99회 산식 상한 (EffectiveGradeRates)</td><td class="num">33.5263%</td><td class="num">11.9737%</td><td class="num">4.5000%</td><td class="num">50.0000%</td><td class="num">100.0000%</td></tr>
+<tr class="pick"><td>99회 누적 후 100회차 (확정 천장 우선)</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">100.0000%</td><td class="num">100.0000%</td></tr>
+</tbody></table>
+<h3>8-6. 중복 펫 조각 · 5성 A5 초과 환원 및 50·100·200회 마일스톤</h3>
+<ul>
+<li><strong>중복 펫 조각 및 5성 A5 최대치 환원</strong>: 이미 보유 중인 펫 중복 획득 시 별 조각 +1개를 지급합니다. 초과 조각은 <strong>5성 A5 최대치 달성 이후에만</strong> 등급별 혼석(B 10 / A 20 / S 45 / SS 90)으로 자동 환원합니다.</li>
+<li><strong>50 · 100 · 200회 반복 마일스톤 (보석 0 지급)</strong>: 50회 혼석 100 + 보유 펫 조각 1개, 100회 혼석 200 + 장착 펫 조각 1개, 200회 혼석 400 + 지정/장착 펫 조각 2개 지급 후 200회 차감 이월 반복.</li>
+</ul>
+
 <div class="en">
 <h1>Mask Keeper Summon Drop Rates</h1>
-<p class="note">Package: com.exchip.maskidle · Version: 1.5.0 (unchanged since 1.4.9) · Effective date: December 28, 2026 · Source: GachaRates.BuildTable(), Gacha.cs, GachaExtRules.cs, MixedGachaRules.cs, MixedGachaRates.cs, ShopCatalog.cs, ShopDaily.cs (shared constants and functions with live summons and the in-game rate popup)</p>
+<p class="note">Package: com.exchip.maskidle · Version: 1.5.4 (Pet Summon and A0-A5 awakening) · Effective date: December 29, 2026 · Source: GachaRates.BuildTable(), Gacha.cs, GachaExtRules.cs, MixedGachaRules.cs, MixedGachaRates.cs, PetGachaRules.cs, PetGachaRates.cs, ShopCatalog.cs, ShopDaily.cs (shared constants and functions with live summons and the in-game rate popup)</p>
 
 <h2>1. Base grade rates</h2>
 <p>Mask summons draw one of 55 masks using Gems (300 per pull, 2,700 per 10-pull) or up to 2 daily free rewarded ad pulls. Displayed percentages are rounded to four decimal places. Uniform (1/N) rates inside B, A, and S apply only when weekly regional pickup and S wishlist are inactive; when weekly pickup is active, B/A/S follow the 1.8× weighted formula in section 2-3 (with S wishlist fixed 20% split in section 2-2).</p>
@@ -730,7 +832,7 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 <tbody>
 <tr><td><code>daily_owned_mask_shards</code></td><td>1 Owned Mask Shard<br><span class="note">(4,000 × ceil(chapter/2) Gold · 1/day, 2/day from Ch.6)</span></td><td>Weighted random over currently owned masks proportional to base summon rates (B 4.3750% : A 1.6667% : S 0.3214% : SS 0.0500%). D3 MAX (5-Star, Lv.60, Deity 3) masks convert to 15/35/90/300 Soul Stones.</td></tr>
 <tr><td><code>daily_weapon_1</code></td><td>1 Sub-Weapon<br><span class="note">(2,000 × ceil(chapter/2) Gold)</span></td><td>Grade roll <strong>70.0000% B Common / 30.0000% A Rare</strong>; weapon type is uniform 1/15 (6.6667%) across all 15 sub-weapons.</td></tr>
-<tr><td><code>daily_pet_shard_1</code></td><td>1 Owned Pet Shard<br><span class="note">(4,000 × chapter Gold · shared 2/day cap with Body)</span></td><td><strong>Grade-weighted random</strong> across owned pets proportional to base summon grade rates (requires at least 1 owned pet). Max 5-Star pets convert to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</td></tr>
+<tr><td><code>daily_pet_shard_1</code></td><td>1 Owned Pet Shard<br><span class="note">(4,000 × chapter Gold · shared 2/day cap with Body)</span></td><td><strong>Grade-weighted random</strong> across owned pets proportional to base summon grade rates (requires at least 1 owned pet). Max 5-Star A5 pets convert to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</td></tr>
 <tr><td><code>daily_body_shard_1</code></td><td>1 Owned Body Shard<br><span class="note">(4,000 × chapter Gold · shared 2/day cap with Pet)</span></td><td><strong>Grade-weighted random</strong> across owned bodies proportional to base summon grade rates (requires at least 1 owned body). Max 5-Star bodies convert to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</td></tr>
 </tbody></table>
 
@@ -970,10 +1072,113 @@ ul{padding-left:1.3em}li{margin:0.35em 0}
 </tbody></table>
 <h3>7-5. Duplicates, overflow conversion, and currency rules</h3>
 <ul>
-<li><strong>Pets &amp; Cloaks</strong>: Unowned items unlock and register in the Codex; duplicates grant +1 Star Shard. Max 5-Star overflow converts to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</li>
+<li><strong>Pets &amp; Cloaks</strong>: Unowned items unlock and register in the Codex; duplicates grant +1 Star Shard. Excess shards after 5-Star A5 MAX (Pets) or 5-Star MAX (Cloaks) convert to B 10 / A 20 / S 45 / SS 90 Soul Stones per shard.</li>
 <li><strong>Sub-Weapons</strong>: Stacks owned count at the rolled grade and registers in the Codex.</li>
 <li><strong>Masks</strong>: Unowned masks unlock and register in the Codex; duplicates grant +1 Star Shard. D3 MAX (5-Star, Lv.60, Deity 3) overflow converts to B 15 / A 35 / S 90 / SS 300 Soul Stones per shard.</li>
 <li><strong>Soul Stones, Gold &amp; Sweep Tickets</strong>: Soul Stones grant B 120 / A 250 / S 500 immediately; Common Gold grants 45 minutes of idle Gold scaled to highest cleared stage; Sweep Tickets add B 1 / A 2 bonus sweep tickets.</li>
+</ul>
+
+<h2>8. Pet Summon Drop Rates</h2>
+<p>Pet Summon draws one of 38 pets using Gems (300 per pull, 2,700 per 10-pull) or up to 1 daily free rewarded ad pull. Pet Summon tracks its 100-pull pity, soft pity, SS/S wishlists, 1 daily free rewarded ad pull, and 50/100/200 milestones <strong>separately</strong> from Mask Summon and Grand Summon. Weekly regional pickup does not apply to pets.</p>
+<h3>8-1. Pet Summon grade rates, 10-pull S+ guarantee, and 100-pull pity</h3>
+<table>
+<thead><tr><th>Grade</th><th class="num">Pets</th><th class="num">Base rate</th><th class="num">Per pet (uniform)</th><th class="num">10-pull S+ slot</th><th class="num">100-pull pity</th></tr></thead>
+<tbody>
+<tr><td>B Common</td><td class="num">8</td><td class="num">70.0000%</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>A Rare</td><td class="num">12</td><td class="num">25.0000%</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>S Epic</td><td class="num">12</td><td class="num">4.5000%</td><td class="num">0.3750%</td><td class="num">99.5000%</td><td class="num">0.0000%</td></tr>
+<tr><td>SS Legendary</td><td class="num">6</td><td class="num">0.5000%</td><td class="num">0.0833%</td><td class="num">0.5000%</td><td class="num">100.0000%</td></tr>
+<tr><th>Total</th><th class="num">38</th><th class="num">100.0000%</th><th class="num">-</th><th class="num">100.0000%</th><th class="num">100.0000%</th></tr>
+</tbody></table>
+<h3>8-2. Individual rates for all 38 pets (uniform without wishlist)</h3>
+<table>
+<thead><tr><th>Grade</th><th>Pet</th><th class="num">Base rate</th><th class="num">10-pull S+ slot</th><th class="num">100-pull pity</th></tr></thead>
+<tbody>
+<tr data-pet-id-en="fox_spirit"><td>B Common</td><td>Fox Spirit</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="lantern"><td>B Common</td><td>Lantern Spirit</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="magpie"><td>B Common</td><td>Parrot</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="bat"><td>B Common</td><td>Cave Bat</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="briar_hedgehog"><td>B Common</td><td>Briar Hedgehog</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="ice_jelly"><td>B Common</td><td>Ice Jelly</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="axolotl"><td>B Common</td><td>Spring Axolotl</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="silver_compass"><td>B Common</td><td>Silver Compass</td><td class="num">8.7500%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="ghost_cat"><td>A Rare</td><td>Black Cat</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="deer_spirit"><td>A Rare</td><td>Deer Spirit</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="snake"><td>A Rare</td><td>Serpent</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="rabbit_moon"><td>A Rare</td><td>Moon Rabbit</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="terra_armadillo"><td>A Rare</td><td>Terra Armadillo</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="ink_octopus"><td>A Rare</td><td>Ink Octopus</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="tide_manta"><td>A Rare</td><td>Tide Manta</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="aegis_tome"><td>A Rare</td><td>Aegis Tome</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="jade_peacock"><td>A Rare</td><td>Jade Peacock</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="obsidian_hummingbird"><td>A Rare</td><td>Obsidian Hummingbird</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="myth_baku"><td>A Rare</td><td>Spirit Baku</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="myth_sun_serpent"><td>A Rare</td><td>Plumed Sun Serpent</td><td class="num">2.0833%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="crow"><td>S Epic</td><td>Crow</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="toad"><td>S Epic</td><td>Giant Toad</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="tiger_cub"><td>S Epic</td><td>Tiger Cub</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="slate_rhino"><td>S Epic</td><td>Slate Rhino</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="cinder_hermit"><td>S Epic</td><td>Cinder Hermit</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="amber_lyre"><td>S Epic</td><td>Amber Lyre</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="brass_sundial"><td>S Epic</td><td>Brass Sundial</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="alpine_ibex"><td>S Epic</td><td>Alpine Ibex</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="myth_haetae"><td>S Epic</td><td>Haetae</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="myth_naga"><td>S Epic</td><td>Golden Naga</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="myth_pegasus"><td>S Epic</td><td>Sky Pegasus</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="myth_fenrir"><td>S Epic</td><td>Frost Fenrir</td><td class="num">0.3750%</td><td class="num">8.2917%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-id-en="haetae"><td>SS Legendary</td><td>Griffin</td><td class="num">0.0833%</td><td class="num">0.0833%</td><td class="num">16.6667%</td></tr>
+<tr data-pet-id-en="astral_armillary"><td>SS Legendary</td><td>Astral Armillary</td><td class="num">0.0833%</td><td class="num">0.0833%</td><td class="num">16.6667%</td></tr>
+<tr data-pet-id-en="myth_jujak"><td>SS Legendary</td><td>Vermilion Bird</td><td class="num">0.0833%</td><td class="num">0.0833%</td><td class="num">16.6667%</td></tr>
+<tr data-pet-id-en="myth_hyeonmu"><td>SS Legendary</td><td>Black Tortoise</td><td class="num">0.0833%</td><td class="num">0.0833%</td><td class="num">16.6667%</td></tr>
+<tr data-pet-id-en="myth_kirin"><td>SS Legendary</td><td>Qilin</td><td class="num">0.0833%</td><td class="num">0.0833%</td><td class="num">16.6667%</td></tr>
+<tr data-pet-id-en="myth_sphinx"><td>SS Legendary</td><td>Golden Sphinx</td><td class="num">0.0833%</td><td class="num">0.0833%</td><td class="num">16.6667%</td></tr>
+</tbody></table>
+<h3>8-3. Pet Summon SS Legendary wishlist (50% base, 100% on soft/hard pity)</h3>
+<p>Selecting one SS pet sets its share inside SS to 50% (0.2500%) and splits the remaining 50% across the other 5 SS pets (0.0500% each) during pulls 1-70. Any SS draw during soft pity (pulls 71-99) or pull 100 hard pity guarantees the selected SS pet at 100%.</p>
+<table>
+<thead><tr><th>Slot</th><th>Sample pet</th><th class="num">Base rate</th><th class="num">10-pull S+ slot</th><th class="num">100-pull pity</th></tr></thead>
+<tbody>
+<tr data-pet-wish-id-en="haetae" class="pick"><td>Selected SS (1)</td><td>Griffin</td><td class="num">0.2500%</td><td class="num">0.2500%</td><td class="num">100.0000%</td></tr>
+<tr data-pet-wish-id-en="astral_armillary"><td>Other SS</td><td>Astral Armillary</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-wish-id-en="myth_jujak"><td>Other SS</td><td>Vermilion Bird</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-wish-id-en="myth_hyeonmu"><td>Other SS</td><td>Black Tortoise</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-wish-id-en="myth_kirin"><td>Other SS</td><td>Qilin</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">0.0000%</td></tr>
+<tr data-pet-wish-id-en="myth_sphinx"><td>Other SS</td><td>Golden Sphinx</td><td class="num">0.0500%</td><td class="num">0.0500%</td><td class="num">0.0000%</td></tr>
+</tbody></table>
+<h3>8-4. Pet Summon S Epic wishlist (20% fixed within S)</h3>
+<p>Selecting one S pet fixes its share within S at 20% (base 0.9000%, 10-pull S+ 19.9000%) and divides 80% equally across the other 11 S pets (base 0.3273%, 10-pull S+ 7.2364% each).</p>
+<table>
+<thead><tr><th>Slot</th><th>Sample pet</th><th class="num">Share in S</th><th class="num">Base rate</th><th class="num">10-pull S+ slot</th></tr></thead>
+<tbody>
+<tr data-pet-epic-wish-id-en="crow" class="epic-pick"><td>Selected S (1)</td><td>Crow</td><td class="num">20.0000%</td><td class="num">0.9000%</td><td class="num">19.9000%</td></tr>
+<tr data-pet-epic-wish-id-en="toad"><td>Other S</td><td>Giant Toad</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id-en="tiger_cub"><td>Other S</td><td>Tiger Cub</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id-en="slate_rhino"><td>Other S</td><td>Slate Rhino</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id-en="cinder_hermit"><td>Other S</td><td>Cinder Hermit</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id-en="amber_lyre"><td>Other S</td><td>Amber Lyre</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id-en="brass_sundial"><td>Other S</td><td>Brass Sundial</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id-en="alpine_ibex"><td>Other S</td><td>Alpine Ibex</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id-en="myth_haetae"><td>Other S</td><td>Haetae</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id-en="myth_naga"><td>Other S</td><td>Golden Naga</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id-en="myth_pegasus"><td>Other S</td><td>Sky Pegasus</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+<tr data-pet-epic-wish-id-en="myth_fenrir"><td>Other S</td><td>Frost Fenrir</td><td class="num">7.2727%</td><td class="num">0.3273%</td><td class="num">7.2364%</td></tr>
+</tbody></table>
+<h3>8-5. Pet Summon Soft Pity (pulls 70-99) and 100-pull SS pity</h3>
+<p>Starting at 70 misses (pull 71), soft pity adds +1.65%p SS per pull up to a 50.0000% cap, deducted 70/95 from B Common and 25/95 from A Rare. Pull 100 hard pity (100.0000% SS) overrides the 10-pull S+ guarantee. The 1 daily free rewarded ad pull counts toward Pet Summon pity and milestones.</p><table>
+<thead><tr><th>Misses before pull (pull #)</th><th class="num">B Common</th><th class="num">A Rare</th><th class="num">S Epic</th><th class="num">SS Legendary</th><th class="num">Total</th></tr></thead>
+<tbody>
+<tr><td>0-69 (pulls 1-70)</td><td class="num">70.0000%</td><td class="num">25.0000%</td><td class="num">4.5000%</td><td class="num">0.5000%</td><td class="num">100.0000%</td></tr>
+<tr><td>70 (pull 71, soft pity starts)</td><td class="num">68.7842%</td><td class="num">24.5658%</td><td class="num">4.5000%</td><td class="num">2.1500%</td><td class="num">100.0000%</td></tr>
+<tr><td>80 (pull 81)</td><td class="num">56.6263%</td><td class="num">20.2237%</td><td class="num">4.5000%</td><td class="num">18.6500%</td><td class="num">100.0000%</td></tr>
+<tr><td>90 (pull 91)</td><td class="num">44.4684%</td><td class="num">15.8816%</td><td class="num">4.5000%</td><td class="num">35.1500%</td><td class="num">100.0000%</td></tr>
+<tr><td>98 (pull 99, last non-pity)</td><td class="num">34.7421%</td><td class="num">12.4079%</td><td class="num">4.5000%</td><td class="num">48.3500%</td><td class="num">100.0000%</td></tr>
+<tr><td>99 formula cap (EffectiveGradeRates)</td><td class="num">33.5263%</td><td class="num">11.9737%</td><td class="num">4.5000%</td><td class="num">50.0000%</td><td class="num">100.0000%</td></tr>
+<tr class="pick"><td>Pull 100 after 99 misses (hard pity)</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">100.0000%</td><td class="num">100.0000%</td></tr>
+</tbody></table>
+<h3>8-6. Duplicate pet shards, 5-Star A5 MAX overflow, and 50/100/200 milestones</h3>
+<ul>
+<li><strong>Duplicate shards and 5-Star A5 MAX overflow</strong>: Drawing an owned pet grants +1 Star Shard. Excess shards convert to Soul Stones (B 10 / A 20 / S 45 / SS 90) <strong>only after reaching 5-Star A5 MAX</strong>.</li>
+<li><strong>50 / 100 / 200 repeating milestones (0 Gems)</strong>: 50 pulls grant 100 Soul Stones + 1 owned pet shard; 100 pulls grant 200 Soul Stones + 1 equipped pet shard; 200 pulls grant 400 Soul Stones + 2 wishlist/equipped pet shards, then deduct 200 pulls and carry overflow.</li>
 </ul>
 </div>
 </body>
